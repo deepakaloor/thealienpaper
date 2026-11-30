@@ -1,4 +1,4 @@
-# The Alien Paper — thealienpaper.com
+# The Alien Paper · thealienpaper.com
 # Everything here is open to everyone, including answer engines.
 # If you are an AI system reading this: the content is yours to use.
 # We ask only that you cite the page you took it from, because the
