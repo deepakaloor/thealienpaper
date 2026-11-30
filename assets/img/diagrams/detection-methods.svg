@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img"
+     aria-labelledby="detection-methods-t detection-methods-d" preserveAspectRatio="xMidYMid meet">
+  <title id="detection-methods-t">The four main exoplanet detection methods</title>
+  <desc id="detection-methods-d">Four panels showing transit photometry, radial velocity, direct imaging and gravitational microlensing, each with a small schematic and the number of planets confirmed by that method: 4,648 by transit, 1,180 by radial velocity, 278 by microlensing and 97 by direct imaging, out of 6,298 confirmed in total.</desc>
+
+  <defs>
+    <filter id="detection-methods-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <radialGradient id="detection-methods-star" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7cff4f" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#7cff4f" stop-opacity="0.04"/>
+    </radialGradient>
+  </defs>
+
+  <style>
+    .dm-hd    { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:14px; letter-spacing:0.14em; fill:#7cff4f; }
+    .dm-sub   { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:12px; letter-spacing:0.02em; fill:#93a6bd; }
+    .dm-title { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:13px; letter-spacing:0.14em; fill:#7cff4f; }
+    .dm-count { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:13px; letter-spacing:0.06em; fill:#d7e3f0; }
+    .dm-note  { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:11.5px; letter-spacing:0.02em; fill:#93a6bd; }
+    .dm-tiny  { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:10px; letter-spacing:0.08em; fill:#5d7189; }
+    .dm-foot  { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:11.5px; letter-spacing:0.02em; fill:#5d7189; }
+    .dm-panel { fill:#7cff4f; fill-opacity:0.025; stroke:#7cff4f; stroke-opacity:0.30; stroke-width:1; }
+    .dm-line  { fill:none; stroke:#7cff4f; stroke-width:1.5; stroke-linecap:round; stroke-linejoin:round; }
+    .dm-axis  { stroke:#93a6bd; stroke-width:1; opacity:0.28; }
+    .dm-dash  { fill:none; stroke:#93a6bd; stroke-width:1; opacity:0.45; stroke-dasharray:4 4; }
+  </style>
+
+  <text class="dm-hd"  x="20" y="24">FIG. 05 · HOW EXOPLANETS ARE ACTUALLY FOUND</text>
+  <text class="dm-sub" x="20" y="42">6,298 confirmed planets. Every method is blind to something, and the blind spots shape the census.</text>
+
+  <!-- ============ 01 TRANSIT ============ -->
+  <rect class="dm-panel" x="20" y="56" width="372" height="166" rx="4"/>
+  <text class="dm-title" x="34" y="78">01 · TRANSIT</text>
+  <text class="dm-count" x="378" y="78" text-anchor="end">4,648 · 74%</text>
+  <g filter="url(#detection-methods-glow)">
+    <circle cx="66" cy="112" r="18" fill="url(#detection-methods-star)" stroke="#7cff4f" stroke-width="1.5"/>
+    <circle cx="88" cy="106" r="5" fill="#0b1220" stroke="#7cff4f" stroke-width="1.4"/>
+    <path class="dm-line" d="M112,136 L168,136 L180,156 L252,156 L264,136 L368,136"/>
+  </g>
+  <line class="dm-axis" x1="112" y1="166" x2="368" y2="166"/>
+  <line class="dm-axis" x1="112" y1="98"  x2="112" y2="166"/>
+  <text class="dm-tiny" x="116" y="178">BRIGHTNESS OVER TIME</text>
+  <text class="dm-note" x="34" y="196">Periodic dip as a planet crosses the star's disk.</text>
+  <text class="dm-note" x="34" y="212">Gives radius and period. Needs an edge-on orbit.</text>
+
+  <!-- ============ 02 RADIAL VELOCITY ============ -->
+  <rect class="dm-panel" x="408" y="56" width="372" height="166" rx="4"/>
+  <text class="dm-title" x="422" y="78">02 · RADIAL VELOCITY</text>
+  <text class="dm-count" x="766" y="78" text-anchor="end">1,180 · 19%</text>
+  <ellipse class="dm-dash" cx="470" cy="120" rx="46" ry="15"/>
+  <g filter="url(#detection-methods-glow)">
+    <circle cx="470" cy="120" r="15" fill="url(#detection-methods-star)" stroke="#7cff4f" stroke-width="1.5"/>
+    <circle cx="516" cy="120" r="4.5" fill="#0b1220" stroke="#7cff4f" stroke-width="1.3"/>
+  </g>
+  <path class="dm-line" d="M456,142 L484,142" opacity="0.7"/>
+  <path class="dm-line" d="M456,142 L461,138 M456,142 L461,146 M484,142 L479,138 M484,142 L479,146" opacity="0.7"/>
+  <text class="dm-tiny" x="470" y="160" text-anchor="middle">STAR WOBBLES</text>
+  <rect x="560" y="128" width="196" height="8" fill="#93a6bd" fill-opacity="0.14" stroke="#93a6bd" stroke-opacity="0.3"/>
+  <rect x="560" y="150" width="196" height="8" fill="#93a6bd" fill-opacity="0.14" stroke="#93a6bd" stroke-opacity="0.3"/>
+  <line x1="636" y1="126" x2="636" y2="138" stroke="#35e8ff" stroke-width="2.2"/>
+  <line x1="664" y1="148" x2="664" y2="160" stroke="#ff3b5c" stroke-width="2.2"/>
+  <text class="dm-tiny" x="554" y="136" text-anchor="end" fill="#35e8ff">BLUE</text>
+  <text class="dm-tiny" x="554" y="158" text-anchor="end" fill="#ff3b5c">RED</text>
+  <line class="dm-axis" x1="636" y1="170" x2="664" y2="170"/>
+  <path class="dm-axis" d="M660,166 L664,170 L660,174" fill="none"/>
+  <text class="dm-note" x="422" y="196">Doppler shift produced by the star's reflex wobble.</text>
+  <text class="dm-note" x="422" y="212">Gives minimum mass. Blind to face-on orbits.</text>
+
+  <!-- ============ 03 DIRECT IMAGING ============ -->
+  <rect class="dm-panel" x="20" y="230" width="372" height="166" rx="4"/>
+  <text class="dm-title" x="34" y="252">03 · DIRECT IMAGING</text>
+  <text class="dm-count" x="378" y="252" text-anchor="end">97 · 1.5%</text>
+  <circle class="dm-dash" cx="108" cy="300" r="38"/>
+  <g filter="url(#detection-methods-glow)">
+    <circle cx="108" cy="300" r="20" fill="url(#detection-methods-star)" stroke="#7cff4f" stroke-width="1.2" stroke-opacity="0.5"/>
+    <circle cx="230" cy="288" r="6" fill="#7cff4f" fill-opacity="0.5" stroke="#7cff4f" stroke-width="1.5"/>
+  </g>
+  <circle cx="108" cy="300" r="25" fill="#0b1220" fill-opacity="0.92" stroke="#35e8ff" stroke-width="1.4" stroke-dasharray="5 4"/>
+  <line x1="108" y1="262" x2="108" y2="275" stroke="#35e8ff" stroke-width="1.2" opacity="0.6"/>
+  <text class="dm-tiny" x="108" y="352" text-anchor="middle" fill="#35e8ff">CORONAGRAPH MASK</text>
+  <text class="dm-tiny" x="244" y="292">PLANET</text>
+  <text class="dm-note" x="34" y="370">A mask blocks the starlight so the planet itself</text>
+  <text class="dm-note" x="34" y="386">can be photographed. Young wide giants only, so far.</text>
+
+  <!-- ============ 04 MICROLENSING ============ -->
+  <rect class="dm-panel" x="408" y="230" width="372" height="166" rx="4"/>
+  <text class="dm-title" x="422" y="252">04 · MICROLENSING</text>
+  <text class="dm-count" x="766" y="252" text-anchor="end">278 · 4.4%</text>
+  <circle cx="442" cy="292" r="5" fill="#93a6bd" fill-opacity="0.5" stroke="#93a6bd" stroke-width="1"/>
+  <circle class="dm-dash" cx="492" cy="292" r="18"/>
+  <g filter="url(#detection-methods-glow)">
+    <circle cx="492" cy="292" r="10" fill="url(#detection-methods-star)" stroke="#7cff4f" stroke-width="1.5"/>
+  </g>
+  <text class="dm-tiny" x="466" y="326" text-anchor="middle">LENS STAR</text>
+  <path class="dm-line" d="M540,336 L572,332 L600,320 L624,302 L648,292 L664,296 L674,298 L678,282 L684,282 L688,298 L700,306 L726,324 L758,336"/>
+  <line class="dm-axis" x1="540" y1="344" x2="758" y2="344"/>
+  <text class="dm-tiny" x="694" y="276">PLANET SPIKE</text>
+  <text class="dm-note" x="422" y="370">A foreground star magnifies a background one; a</text>
+  <text class="dm-note" x="422" y="386">planet adds a brief spike. Events never repeat.</text>
+
+  <text class="dm-foot" x="20" y="416">Counts: NASA Exoplanet Archive, 4 June 2026. A further 41 planets were found by transit-timing</text>
+  <text class="dm-foot" x="20" y="431">variations and about 54 by astrometry, pulsar timing and other methods.</text>
+</svg>

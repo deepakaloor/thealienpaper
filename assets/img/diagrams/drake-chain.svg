@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="dc-t dc-d" preserveAspectRatio="xMidYMid meet">
+  <title id="dc-t">The Drake equation as a narrowing funnel</title>
+  <desc id="dc-d">The seven terms of the Drake equation shown as a descending funnel. The first three astronomical terms are drawn solid green because they are now measured to within about an order of magnitude. The last four biological and social terms are drawn dashed in amber and red because they are not measured at all, and the lifetime term dominates the answer.</desc>
+
+  <defs>
+    <linearGradient id="dc-funnel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0"    stop-color="#7cff4f" stop-opacity="0.13"/>
+      <stop offset="0.40" stop-color="#7cff4f" stop-opacity="0.09"/>
+      <stop offset="0.46" stop-color="#ffb347" stop-opacity="0.09"/>
+      <stop offset="1"    stop-color="#ff3b5c" stop-opacity="0.08"/>
+    </linearGradient>
+    <filter id="dc-glow" x="-40%" y="-60%" width="180%" height="220%">
+      <feGaussianBlur stdDeviation="2.6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <radialGradient id="dc-pool" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff3b5c" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#ff3b5c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <style>
+    .dc text { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .dc-title { font-size: 14px; letter-spacing: 0.18em; fill: #7cff4f; }
+    .dc-eq    { font-size: 13px; letter-spacing: 0.10em; fill: #d7e3f0; }
+    .dc-sym   { font-size: 15px; letter-spacing: 0.06em; }
+    .dc-mean  { font-size: 12px; letter-spacing: 0.03em; fill: #d7e3f0; }
+    .dc-conf  { font-size: 11px; letter-spacing: 0.09em; }
+    .dc-div   { font-size: 12px; letter-spacing: 0.14em; fill: #ffb347; }
+    .dc-out   { font-size: 12px; letter-spacing: 0.14em; fill: #d7e3f0; }
+    .dc-note  { font-size: 11px; letter-spacing: 0.03em; fill: #93a6bd; }
+    .known    { fill: none; stroke: #7cff4f; stroke-width: 1.8; stroke-linejoin: round; }
+    .unk-a    { fill: none; stroke: #ffb347; stroke-width: 1.6; stroke-dasharray: 7 5; stroke-linejoin: round; }
+    .unk-r    { fill: none; stroke: #ff3b5c; stroke-width: 1.6; stroke-dasharray: 7 5; stroke-linejoin: round; }
+  </style>
+
+  <g class="dc">
+    <text class="dc-title" x="20" y="24">THE DRAKE EQUATION, TERM BY TERM</text>
+    <text class="dc-eq" x="20" y="46">N  =  R*  ×  f_p  ×  n_e  ×  f_l  ×  f_i  ×  f_c  ×  L</text>
+
+    <!-- funnel body -->
+    <polygon fill="url(#dc-funnel)" points="45,77 45,107 56,127 56,157 67,177 67,207 84,235 84,265 96,285 96,315 107,335 107,365 117,385 117,415 223,415 223,385 233,365 233,335 244,315 244,285 256,265 256,235 273,207 273,177 284,157 284,127 295,107 295,77"/>
+
+    <g filter="url(#dc-glow)">
+      <!-- MEASURED TERMS -->
+      <rect class="known" x="45"  y="77"  width="250" height="30" rx="4"/>
+      <rect class="known" x="56"  y="127" width="228" height="30" rx="4"/>
+      <rect class="known" x="67"  y="177" width="206" height="30" rx="4"/>
+      <!-- UNKNOWN TERMS -->
+      <rect class="unk-a" x="84"  y="235" width="172" height="30" rx="4"/>
+      <rect class="unk-a" x="96"  y="285" width="148" height="30" rx="4"/>
+      <rect class="unk-r" x="107" y="335" width="126" height="30" rx="4"/>
+      <rect class="unk-r" x="117" y="385" width="106" height="30" rx="4"/>
+    </g>
+
+    <!-- symbols -->
+    <g class="dc-sym" text-anchor="middle">
+      <text x="170" y="97"  fill="#7cff4f">R*</text>
+      <text x="170" y="147" fill="#7cff4f">f_p</text>
+      <text x="170" y="197" fill="#7cff4f">n_e</text>
+      <text x="170" y="255" fill="#ffb347">f_l</text>
+      <text x="170" y="305" fill="#ffb347">f_i</text>
+      <text x="170" y="355" fill="#ff3b5c">f_c</text>
+      <text x="170" y="405" fill="#ff3b5c">L</text>
+    </g>
+
+    <!-- right-hand descriptions -->
+    <g>
+      <text class="dc-mean" x="316" y="88">Stars formed in the Milky Way each year</text>
+      <text class="dc-conf" x="316" y="106" fill="#7cff4f">MEASURED  ·  ~1–3 PER YEAR, GOOD TO A FACTOR OF 2</text>
+
+      <text class="dc-mean" x="316" y="138">Fraction of those stars that have planets</text>
+      <text class="dc-conf" x="316" y="156" fill="#7cff4f">MEASURED  ·  ABOUT 1 — ESSENTIALLY ALL OF THEM</text>
+
+      <text class="dc-mean" x="316" y="188">Habitable-zone rocky planets per such star</text>
+      <text class="dc-conf" x="316" y="206" fill="#7cff4f">MEASURED  ·  ~0.1–0.6 FOR SUN-LIKE STARS</text>
+
+      <text class="dc-mean" x="316" y="246">Fraction of those worlds where life begins</text>
+      <text class="dc-conf" x="316" y="264" fill="#ffb347">UNKNOWN  ·  ARGUABLY 1, ARGUABLY ONE IN 10^20</text>
+
+      <text class="dc-mean" x="316" y="296">Fraction of those where intelligence arises</text>
+      <text class="dc-conf" x="316" y="314" fill="#ffb347">UNKNOWN  ·  ONE EXAMPLE, AND WE ARE IT</text>
+
+      <text class="dc-mean" x="316" y="346">Fraction that become detectable across space</text>
+      <text class="dc-conf" x="316" y="364" fill="#ff3b5c">UNKNOWN  ·  NO EMPIRICAL HANDLE AT ALL</text>
+
+      <text class="dc-mean" x="316" y="396">Years the detectable phase lasts</text>
+      <text class="dc-conf" x="316" y="414" fill="#ff3b5c">UNKNOWN  ·  100 TO 10^8 YR — DOMINATES THE ANSWER</text>
+    </g>
+
+    <!-- divider -->
+    <g>
+      <line x1="20" y1="221" x2="300" y2="221" stroke="#ffb347" stroke-opacity="0.55" stroke-width="1" stroke-dasharray="5 5"/>
+      <text class="dc-div" x="312" y="226">MEASURED ABOVE  ·  UNKNOWN BELOW</text>
+      <line x1="612" y1="221" x2="780" y2="221" stroke="#ffb347" stroke-opacity="0.55" stroke-width="1" stroke-dasharray="5 5"/>
+    </g>
+
+    <!-- result -->
+    <g>
+      <path d="M170,419 L170,440" stroke="#ff3b5c" stroke-width="1.6" fill="none"/>
+      <path d="M164,434 L170,442 L176,434" stroke="#ff3b5c" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="170" cy="494" rx="40" ry="8" fill="url(#dc-pool)"/>
+      <circle cx="170" cy="472" r="24" fill="none" stroke="#ff3b5c" stroke-width="1.8"/>
+      <text x="170" y="479" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" fill="#ff3b5c">N</text>
+
+      <text class="dc-out"  x="316" y="462">N  =  CIVILISATIONS DETECTABLE IN THE GALAXY NOW</text>
+      <text class="dc-note" x="316" y="482">Tens of thousands, or far fewer than one. Both answers fit</text>
+      <text class="dc-note" x="316" y="498">every observation ever made — which is why it is pedagogy.</text>
+    </g>
+  </g>
+</svg>

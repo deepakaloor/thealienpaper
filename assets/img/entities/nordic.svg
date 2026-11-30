@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 300" role="img" aria-labelledby="nordic-t nordic-d" preserveAspectRatio="xMidYMid meet">
+  <title id="nordic-t">The Nordic</title>
+  <desc id="nordic-d">Field-guide plate of the Nordic or Pleiadian type: a tall, athletic, human-proportioned figure with long straight shoulder-length hair, a serene symmetrical face with ordinary features, and a slightly elongated build.</desc>
+  <defs>
+    <linearGradient id="nordic-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="nordic-hair" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".20"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity=".02"/>
+    </linearGradient>
+    <radialGradient id="nordic-pool" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".30"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="nordic-glow" x="-35%" y="-20%" width="170%" height="140%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="nordic-scan" width="6" height="4" patternUnits="userSpaceOnUse">
+      <rect width="6" height="1" fill="#a855f7" opacity=".06"/>
+    </pattern>
+  </defs>
+  <style>
+    .nd-l{fill:none;stroke:#a855f7;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .nd-t{fill:none;stroke:#a855f7;stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round;opacity:.75}
+    .nd-f{fill:url(#nordic-fill)}
+    .nd-s{fill:url(#nordic-scan)}
+    .nd-h{fill:url(#nordic-hair)}
+  </style>
+
+  <ellipse cx="120" cy="268" rx="52" ry="10" fill="url(#nordic-pool)"/>
+
+  <g filter="url(#nordic-glow)">
+    <!-- shoulder-length hair: fringe over the crown, two straight lengths falling to the shoulders -->
+    <path class="nd-h" d="M99 52c1-17 9-26 21-26s20 9 21 26c-5-11-11-16-21-16s-16 5-21 16z"/>
+    <path class="nd-l" d="M99 52c1-17 9-26 21-26s20 9 21 26"/>
+    <path class="nd-t" d="M120 30c-8 2-13 8-16 16M120 30c8 2 13 8 16 16"/>
+    <path class="nd-h" d="M100 46c-4 20-7 42-12 70l16 2c-3-24-4-48-1-70z"/>
+    <path class="nd-l" d="M100 46c-4 20-7 42-12 70l16 2"/>
+    <path class="nd-t" d="M96 62c-2 18-4 36-7 52M101 60c-2 18-3 36-4 54"/>
+    <path class="nd-h" d="M140 46c4 20 7 42 12 70l-16 2c3-24 4-48 1-70z"/>
+    <path class="nd-l" d="M140 46c4 20 7 42 12 70l-16 2"/>
+    <path class="nd-t" d="M144 62c2 18 4 36 7 52M139 60c2 18 3 36 4 54"/>
+    <!-- head -->
+    <path class="nd-f" d="M120 32c11 0 19 9 19 22 0 15-9 28-19 28s-19-13-19-28c0-13 8-22 19-22z"/>
+    <path class="nd-l" d="M120 32c11 0 19 9 19 22 0 15-9 28-19 28s-19-13-19-28c0-13 8-22 19-22z"/>
+    <!-- face -->
+    <path class="nd-t" d="M108 54c3-3 8-3 10 1M132 54c-3-3-8-3-10 1"/>
+    <path class="nd-l" d="M111 55.5h4M125 55.5h4" stroke-width="2.2"/>
+    <path class="nd-t" d="M120 58v9l-3 2M113 74c4 2 10 2 14 0"/>
+    <!-- neck -->
+    <path class="nd-l" d="M112 80v14M128 80v14"/>
+    <!-- torso: athletic, broad shoulders tapering to waist -->
+    <path class="nd-f" d="M112 94h16c14 3 24 9 27 20 3 12 2 26-1 40-2 10-4 20-4 28h-64c0-8-2-18-4-28-3-14-4-28-1-40 3-11 13-17 27-20z"/>
+    <path class="nd-s" d="M112 94h16c14 3 24 9 27 20 3 12 2 26-1 40-2 10-4 20-4 28h-64c0-8-2-18-4-28-3-14-4-28-1-40 3-11 13-17 27-20z"/>
+    <path class="nd-l" d="M112 94c-14 3-24 9-27 20-3 12-2 26 1 40 2 10 4 20 4 28M128 94c14 3 24 9 27 20 3 12 2 26-1 40-2 10-4 20-4 28"/>
+    <path class="nd-l" d="M88 182h64"/>
+    <path class="nd-t" d="M120 100v78M97 122c8 6 38 6 46 0M94 150c10 4 42 4 52 0"/>
+    <!-- arms -->
+    <path class="nd-l" d="M85 116c-5 14-8 30-9 44-1 12 0 24 2 34M155 116c5 14 8 30 9 44 1 12 0 24-2 34"/>
+    <path class="nd-t" d="M78 194l-2 14M78 194l2 14M78 194l5 12M162 194l2 14M162 194l-2 14M162 194l-5 12"/>
+    <!-- legs, long and straight -->
+    <path class="nd-l" d="M99 182c-2 22-3 46-2 74M141 182c2 22 3 46 2 74"/>
+    <path class="nd-t" d="M120 182v70"/>
+    <path class="nd-l" d="M97 256c-5 2-9 4-9 6h18M143 256c5 2 9 4 9 6h-18"/>
+  </g>
+</svg>

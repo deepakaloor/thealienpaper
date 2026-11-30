@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 300" role="img" aria-labelledby="dogman-t dogman-d" preserveAspectRatio="xMidYMid meet">
+  <title id="dogman-t">Dogman</title>
+  <desc id="dogman-d">A field-guide plate of a seven-foot upright canine with erect ears, a long muzzle, heavy shoulders, clawed forelimbs, digitigrade hind legs and a thick tail.</desc>
+  <defs>
+    <linearGradient id="dogman-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="dogman-pool" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="dogman-glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="dogman-scan" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect width="6" height="1" fill="#a855f7" opacity=".06"/>
+    </pattern>
+  </defs>
+  <style>
+    .dg-s{fill:none;stroke:#a855f7;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    .dg-m{fill:none;stroke:#a855f7;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round;opacity:.75}
+    .dg-t{fill:none;stroke:#a855f7;stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round;opacity:.42}
+    .dg-far{opacity:.55}
+    .dg-f{fill:url(#dogman-fill)}
+    .dg-x{fill:url(#dogman-scan)}
+  </style>
+
+  <ellipse cx="120" cy="262" rx="78" ry="13" fill="url(#dogman-pool)"/>
+
+  <g filter="url(#dogman-glow)">
+
+    <!-- heavy tail sweeping back left -->
+    <g class="dg-s">
+      <path class="dg-f" d="M96 172c-24 4-42 24-46 54-2 20 5 32 16 34 7 1 12-4 10-10-7-2-11-9-9-21 3-25 16-40 34-46z"/>
+      <path d="M96 172c-24 4-42 24-46 54-2 20 5 32 16 34 7 1 12-4 10-10-7-2-11-9-9-21 3-25 16-40 34-46z"/>
+    </g>
+    <path class="dg-t" d="M74 188l-6-6M58 210l-8-4M48 234l-9 1M52 254l-7 6"/>
+
+    <!-- far hind leg (digitigrade) -->
+    <g class="dg-s dg-far">
+      <path class="dg-f" d="M123 180l18 26-18 32h18l18-32-18-26z"/>
+      <path d="M123 180l18 26-18 32h18l18-32-18-26"/>
+      <path class="dg-f" d="M126 238h30c5 0 8 3 8 7v7h-38z"/>
+      <path d="M126 238h30c5 0 8 3 8 7v7h-38z"/>
+    </g>
+
+    <!-- erect ears -->
+    <g class="dg-s">
+      <path class="dg-f" d="M104 62 96 28l24 22z"/>
+      <path d="M104 62 96 28l24 22"/>
+      <path class="dg-f" d="M130 50 138 20l10 32z"/>
+      <path d="M130 50 138 20l10 32"/>
+    </g>
+    <path class="dg-t" d="M105 56 101 36M136 48l2-18"/>
+
+    <!-- wolf head with long muzzle -->
+    <g class="dg-s">
+      <path class="dg-f" d="M102 74c0-16 12-27 27-25 11 1 17 8 19 17 13 3 25 9 31 17 3 5 1 10-5 10l-10 1c-7 5-17 6-25 2l-17-5c-13-4-20-9-20-17z"/>
+      <path d="M102 74c0-16 12-27 27-25 11 1 17 8 19 17 13 3 25 9 31 17 3 5 1 10-5 10l-10 1c-7 5-17 6-25 2"/>
+      <path d="M148 66c-2 9-2 17 0 24M102 74c0 8 7 13 20 17"/>
+      <path d="M154 88h20"/>
+    </g>
+    <g class="dg-m">
+      <path d="M134 69c4-3 8-2 9 2-3 3-8 3-9-2z"/>
+      <path d="M171 84c3 0 5 2 5 5"/>
+      <path d="M150 93c7 3 15 4 21 2"/>
+      <path d="M100 84l-9 8 7 4-8 8 8 4-5 8"/>
+    </g>
+
+    <!-- torso: broad shoulders, narrow waist, forward lean -->
+    <g class="dg-s">
+      <path class="dg-f" d="M100 108c-12 20-12 44 2 54-8 8-8 16-4 22h50c4-6 4-14-4-22 14-10 14-34 2-54-7-12-16-16-23-16s-16 4-23 16z"/>
+      <path class="dg-x" d="M100 108c-12 20-12 44 2 54-8 8-8 16-4 22h50c4-6 4-14-4-22 14-10 14-34 2-54"/>
+      <path d="M100 108c-12 20-12 44 2 54-8 8-8 16-4 22h50c4-6 4-14-4-22 14-10 14-34 2-54"/>
+    </g>
+    <g class="dg-t">
+      <path d="M112 116c8 12 8 30 2 44M138 116c-8 12-8 30-2 44"/>
+      <path d="M124 114v66"/>
+    </g>
+
+    <!-- clawed forelimbs -->
+    <g class="dg-s">
+      <path d="M101 112 80 148l7 34"/>
+      <path d="M87 182c-2 6 0 12 5 13M87 182c-4 5-4 12 0 15M87 182c-6 3-9 10-6 14"/>
+      <path d="M150 112l20 36-8 34"/>
+      <path d="M162 182c2 6 0 12-5 13M162 182c4 5 4 12 0 15M162 182c6 3 9 10 6 14"/>
+    </g>
+
+    <!-- near hind leg (digitigrade) -->
+    <g class="dg-s">
+      <path class="dg-f" d="M99 180l20 26-20 32h20l20-32-20-26z"/>
+      <path d="M99 180l20 26-20 32h20l20-32-20-26"/>
+      <path class="dg-f" d="M96 238h32c5 0 9 3 9 7v7H96z"/>
+      <path d="M96 238h32c5 0 9 3 9 7v7H96z"/>
+    </g>
+    <g class="dg-t">
+      <path d="M124 246h11M124 250h12M152 246h10M152 250h10"/>
+      <path d="M108 186l14 20M108 232l14-20"/>
+    </g>
+  </g>
+</svg>

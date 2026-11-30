@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 300" role="img" aria-labelledby="hybrid-t hybrid-d" preserveAspectRatio="xMidYMid meet">
+  <title id="hybrid-t">The Hybrid</title>
+  <desc id="hybrid-d">Field-guide plate of the Hybrid type: a small child-sized figure drawn deliberately between the Grey and the Nordic, with a somewhat enlarged cranium, enlarged but not wholly black eyes, faint sparse hair and otherwise human proportions.</desc>
+  <defs>
+    <linearGradient id="hybrid-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="hybrid-pool" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".30"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hybrid-eye" cx=".38" cy=".3" r=".85">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".40"/>
+      <stop offset="1" stop-color="#1a0d2b" stop-opacity=".9"/>
+    </radialGradient>
+    <filter id="hybrid-glow" x="-35%" y="-20%" width="170%" height="145%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="hybrid-scan" width="6" height="4" patternUnits="userSpaceOnUse">
+      <rect width="6" height="1" fill="#a855f7" opacity=".06"/>
+    </pattern>
+  </defs>
+  <style>
+    .hb-l{fill:none;stroke:#a855f7;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .hb-t{fill:none;stroke:#a855f7;stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round;opacity:.72}
+    .hb-f{fill:url(#hybrid-fill)}
+    .hb-s{fill:url(#hybrid-scan)}
+    .hb-e{fill:url(#hybrid-eye);stroke:#a855f7;stroke-width:1.2}
+  </style>
+
+  <ellipse cx="120" cy="266" rx="44" ry="9" fill="url(#hybrid-pool)"/>
+
+  <g filter="url(#hybrid-glow)">
+    <!-- faint sparse hair -->
+    <path class="hb-t" d="M104 96c2-6 6-10 10-12M112 92c3-5 7-8 12-9M122 84c4 1 8 4 11 8M132 96c2-4 4-6 6-7M98 104c1-4 3-7 5-9"/>
+    <!-- slightly enlarged cranium, human chin -->
+    <path class="hb-f" d="M120 88c15 0 26 11 27 27 1 15-5 28-13 35-5 4-10 6-14 6s-9-2-14-6c-8-7-14-20-13-35 1-16 12-27 27-27z"/>
+    <path class="hb-s" d="M120 88c15 0 26 11 27 27 1 15-5 28-13 35-5 4-10 6-14 6s-9-2-14-6c-8-7-14-20-13-35 1-16 12-27 27-27z"/>
+    <path class="hb-l" d="M120 88c15 0 26 11 27 27 1 15-5 28-13 35-5 4-10 6-14 6s-9-2-14-6c-8-7-14-20-13-35 1-16 12-27 27-27z"/>
+    <!-- enlarged but not fully black eyes, with iris and highlight -->
+    <path class="hb-e" d="M100 112c6-4 15-3 18 4 2 5 0 10-5 12-7 3-14 0-16-6-1-4 0-8 3-10z"/>
+    <path class="hb-e" d="M140 112c-6-4-15-3-18 4-2 5 0 10 5 12 7 3 14 0 16-6 1-4 0-8-3-10z"/>
+    <circle cx="107" cy="119" r="3" fill="#0d0718"/>
+    <circle cx="133" cy="119" r="3" fill="#0d0718"/>
+    <circle cx="105.5" cy="116.5" r="1.1" fill="#e9d5ff" opacity=".8"/>
+    <circle cx="131.5" cy="116.5" r="1.1" fill="#e9d5ff" opacity=".8"/>
+    <!-- small nose and mouth -->
+    <path class="hb-t" d="M120 128v6l-2 2M114 143c4 2 8 2 12 0"/>
+    <!-- neck -->
+    <path class="hb-l" d="M113 154l-1 10M127 154l1 10"/>
+    <!-- small human torso -->
+    <path class="hb-f" d="M112 164h16c11 3 17 9 18 19 1 12-1 24-3 34h-46c-2-10-4-22-3-34 1-10 7-16 18-19z"/>
+    <path class="hb-l" d="M112 164c-11 3-17 9-18 19-1 12 1 24 3 34M128 164c11 3 17 9 18 19 1 12-1 24-3 34"/>
+    <path class="hb-l" d="M97 217h46"/>
+    <path class="hb-t" d="M120 170v44M103 186c8 4 26 4 34 0"/>
+    <!-- arms, slightly bent, human hands -->
+    <path class="hb-l" d="M96 178c-5 10-8 22-9 33-1 6 0 11 1 15M144 178c5 10 8 22 9 33 1 6 0 11-1 15"/>
+    <path class="hb-t" d="M88 226l-2 10M88 226l1 11M88 226l4 9M152 226l2 10M152 226l-1 11M152 226l-4 9"/>
+    <!-- short legs -->
+    <path class="hb-l" d="M106 217c-2 14-3 28-2 41M134 217c2 14 3 28 2 41"/>
+    <path class="hb-l" d="M104 258c-4 2-7 3-7 5h14M136 258c4 2 7 3 7 5h-14"/>
+  </g>
+</svg>

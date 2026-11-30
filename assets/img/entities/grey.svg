@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 300" role="img" aria-labelledby="grey-t grey-d" preserveAspectRatio="xMidYMid meet">
+  <title id="grey-t">The Grey</title>
+  <desc id="grey-d">Field-guide plate of the archetypal Grey: a small slender figure with a large hairless cranium tapering to a narrow chin, enormous black wraparound almond eyes, vestigial nose and mouth, a thin neck, narrow shoulders and long arms ending in four elongated fingers.</desc>
+  <defs>
+    <linearGradient id="grey-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="grey-pool" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".30"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="grey-eyefill" cx=".38" cy=".32" r=".8">
+      <stop offset="0" stop-color="#2a1140"/>
+      <stop offset="1" stop-color="#080410"/>
+    </radialGradient>
+    <filter id="grey-glow" x="-35%" y="-20%" width="170%" height="140%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grey-scan" width="6" height="4" patternUnits="userSpaceOnUse">
+      <rect width="6" height="1" fill="#a855f7" opacity=".06"/>
+    </pattern>
+  </defs>
+  <style>
+    .gy-l{fill:none;stroke:#a855f7;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .gy-t{fill:none;stroke:#a855f7;stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round;opacity:.75}
+    .gy-f{fill:url(#grey-fill)}
+    .gy-s{fill:url(#grey-scan)}
+    .gy-e{fill:url(#grey-eyefill);stroke:#a855f7;stroke-width:1.2}
+  </style>
+
+  <ellipse cx="120" cy="266" rx="58" ry="11" fill="url(#grey-pool)"/>
+
+  <g filter="url(#grey-glow)">
+    <!-- cranium -->
+    <path class="gy-f" d="M120 36c19 0 33 14 35 34 2 20-7 38-19 48-6 5-11 8-16 8s-10-3-16-8c-12-10-21-28-19-48 2-20 16-34 35-34z"/>
+    <path class="gy-s" d="M120 36c19 0 33 14 35 34 2 20-7 38-19 48-6 5-11 8-16 8s-10-3-16-8c-12-10-21-28-19-48 2-20 16-34 35-34z"/>
+    <path class="gy-l" d="M120 36c19 0 33 14 35 34 2 20-7 38-19 48-6 5-11 8-16 8s-10-3-16-8c-12-10-21-28-19-48 2-20 16-34 35-34z"/>
+    <!-- cranial seam -->
+    <path class="gy-t" d="M120 36v22"/>
+    <!-- eyes -->
+    <path class="gy-e" d="M89 68c8-6 22-4 27 5 3 6 1 13-5 17-9 6-21 2-25-7-3-6-2-12 3-15z"/>
+    <path class="gy-e" d="M151 68c-8-6-22-4-27 5-3 6-1 13 5 17 9 6 21 2 25-7 3-6 2-12-3-15z"/>
+    <path class="gy-t" d="M95 72c5-2 11-1 14 3" opacity=".5" stroke="#e9d5ff"/>
+    <!-- nose + mouth -->
+    <path class="gy-t" d="M116 96v4M124 96v4M111 108h18"/>
+    <!-- neck -->
+    <path class="gy-l" d="M112 116l-2 18M128 116l2 18"/>
+    <!-- torso -->
+    <path class="gy-f" d="M110 134h20c8 4 13 10 14 20 2 16-1 33-6 44h-36c-5-11-8-28-6-44 1-10 6-16 14-20z"/>
+    <path class="gy-l" d="M110 134c-8 4-13 10-14 20-2 16 1 33 6 44M130 134c8 4 13 10 14 20 2 16-1 33-6 44"/>
+    <path class="gy-l" d="M104 198h32"/>
+    <path class="gy-t" d="M120 140v52M106 160h28M108 176h24"/>
+    <!-- arms -->
+    <path class="gy-l" d="M97 140c-7 14-11 34-13 52-1 8-1 16 0 22M143 140c7 14 11 34 13 52 1 8 1 16 0 22"/>
+    <!-- left hand, four long fingers -->
+    <path class="gy-l" d="M84 214l-5 22M84 214l-1 24M84 214l4 23M84 214l8 19"/>
+    <path class="gy-l" d="M156 214l5 22M156 214l1 24M156 214l-4 23M156 214l-8 19"/>
+    <!-- legs -->
+    <path class="gy-l" d="M110 198c-3 18-5 38-5 58M130 198c3 18 5 38 5 58"/>
+    <path class="gy-l" d="M105 256c-5 2-8 4-8 6h16M135 256c5 2 8 4 8 6h-16"/>
+  </g>
+</svg>

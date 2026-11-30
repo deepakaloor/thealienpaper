@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Interactive UFO and UAP Tools: Identify a Sighting, Drake Equation, Report Builder | The Alien Paper</title>
+<meta name="description" content="Four free browser based tools: work out what you saw in the sky, explore the Drake equation with live sliders, build a properly formatted sighting report, and score any claim against a seven rung evidence ladder.">
+<meta name="theme-color" content="#02040a">
+<link rel="canonical" href="https://thealienpaper.com/tools.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Alien Paper">
+<meta property="og:title" content="Four Tools You Can Actually Use">
+<meta property="og:description" content="Four free browser based tools: work out what you saw in the sky, explore the Drake equation with live sliders, build a properly formatted sighting report, and score any claim against a seven rung evidence ladder.">
+<meta property="og:url" content="https://thealienpaper.com/tools.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://thealienpaper.com/assets/img/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://thealienpaper.com/assets/img/og-cover.png">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/orbitron-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/space-grotesk-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/jetbrains-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/core.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How can I find out what I saw in the sky?","acceptedAnswer":{"@type":"Answer","text":"Answer eight questions about duration, motion, shape, time of day, sound, colour, sky position and witnesses. The identifier weighs your description against the causes that most often explain reports with those features, such as Starlink satellite trains, aircraft, drones, balloons, bright planets, meteors and sky lanterns, and tells you exactly what to check next."}},
+{"@type":"Question","name":"What is the Drake equation and what does it calculate?","acceptedAnswer":{"@type":"Answer","text":"The Drake equation estimates the number of detectable civilisations in our galaxy by multiplying seven terms: the rate of star formation, the fraction of stars with planets, the number of habitable planets per star, the fraction where life begins, the fraction that become intelligent, the fraction that become detectable, and how long they stay detectable. The first three are now measured. The last four are unknown, and the lifetime term dominates the answer."}},
+{"@type":"Question","name":"How do I report a UFO or UAP sighting properly?","acceptedAnswer":{"@type":"Answer","text":"Record five numbers first: the date and time with time zone, your exact position, the compass bearing to the object measured clockwise from north, its elevation angle above the horizon, and its angular size using the outstretched hand method, without those an investigator cannot check the report against flight tracks, satellite passes or star charts. In the United States, reports go to AARO. Elsewhere, use your national body or NUFORC."}},
+{"@type":"Question","name":"What counts as good evidence for a UFO case?","acceptedAnswer":{"@type":"Answer","text":"Evidence ranks roughly in this order: released calibrated instrument data and independently analysed physical material at the top, then sensor returns with a simultaneous visual, contemporaneous documentation and original unedited imagery, then multiple separately questioned witnesses and promptly sampled physical traces, then single named witnesses and official files, then second hand reports, anonymous sources, and finally documents with no chain of custody."}}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Alien Paper","item":"https://thealienpaper.com/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://thealienpaper.com/tools.html"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","name":"Interactive UFO and UAP Tools: Identify a Sighting, Drake Equation, Report Builder","headline":"Interactive UFO and UAP Tools: Identify a Sighting, Drake Equation, Report Builder","description":"Four free browser based tools: work out what you saw in the sky, explore the Drake equation with live sliders, build a properly formatted sighting report, and score any claim against a seven rung evidence ladder.","url":"https://thealienpaper.com/tools.html","inLanguage":"en","dateModified":"2026-08-02","datePublished":"2026-08-01","publisher":{"@type":"Organization","name":"The Alien Paper","url":"https://thealienpaper.com/","logo":"https://thealienpaper.com/assets/img/og-cover.png"},"isPartOf":{"@type":"WebSite","name":"The Alien Paper","url":"https://thealienpaper.com/"},"license":"https://thealienpaper.com/about.html"}
+</script>
+</head>
+<body>
+
+<!-- ============ BOOT ============ -->
+<div id="uplink">
+  <div class="uplink-core">
+    <div class="uplink-sigil">
+      <svg viewBox="0 0 100 100" aria-hidden="true">
+        <circle class="spin-a" cx="50" cy="50" r="46" stroke-dasharray="10 6"></circle>
+        <circle class="spin-b" cx="50" cy="50" r="34" stroke-dasharray="3 9"></circle>
+        <circle class="pulse" cx="50" cy="50" r="18"></circle>
+        <path d="M50 14v14M50 72v14M14 50h14M72 50h14"></path>
+        <polygon points="50,38 62,58 38,58"></polygon>
+      </svg>
+    </div>
+    <div class="uplink-label">INITIALISING RECEIVER</div>
+    <div class="uplink-bar"><div class="uplink-fill"></div></div>
+    <div class="uplink-pct"><span>DEEP SPACE NETWORK</span><span id="uplink-pct">000%</span></div>
+  </div>
+</div>
+
+<div id="progress"></div>
+<canvas id="cosmos" aria-hidden="true"></canvas>
+<div class="atmos atmos-wash" aria-hidden="true"></div>
+<div class="atmos atmos-sweep" aria-hidden="true"></div>
+<div class="atmos atmos-scan" aria-hidden="true"></div>
+<div class="atmos atmos-grain" aria-hidden="true"></div>
+<div class="atmos atmos-vig" aria-hidden="true"></div>
+<div class="atmos atmos-hud" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="index.html" aria-label="The Alien Paper, home">
+      <span class="brand-mark">
+        <svg viewBox="0 0 40 40" aria-hidden="true">
+          <ellipse cx="20" cy="23" rx="17" ry="5.5"></ellipse>
+          <path d="M9 21c1.5-6 5.6-9.5 11-9.5S29.5 15 31 21"></path>
+          <circle cx="20" cy="30.5" r="1.4"></circle>
+          <path d="M20 32.5v4M13 31l-2.5 3M27 31l2.5 3"></path>
+        </svg>
+      </span>
+      <span class="brand-txt"><b>THE ALIEN PAPER</b><span>Archive &middot; Est. 2026</span></span>
+    </a>
+
+    <nav class="nav-links" aria-label="Primary">
+      <a class="nav-link" href="sightings.html">Sightings</a>
+      <a class="nav-link" href="hotspots.html">Places</a>
+      <a class="nav-link" href="phenomena.html">Phenomena</a>
+      <a class="nav-link" href="species.html">Entities</a>
+      <a class="nav-link" href="declassified.html">Files</a>
+      <a class="nav-link" href="science.html">Science</a>
+      <a class="nav-link" href="tools.html">Tools</a>
+    </nav>
+
+    <div class="nav-tools">
+      <button class="ask-btn" id="ask-open" aria-label="Ask the archive anything">
+      <svg viewBox="0 0 40 44" aria-hidden="true">
+        <path class="ask-head" d="M20 3c8.6 0 13.6 6.2 13.6 14.6 0 9.6-6.6 22-13.6 22S6.4 27.2 6.4 17.6C6.4 9.2 11.4 3 20 3z"/>
+        <ellipse class="ask-eye" cx="13.6" cy="18.4" rx="4.1" ry="5.6" transform="rotate(-20 13.6 18.4)"/>
+        <ellipse class="ask-eye" cx="26.4" cy="18.4" rx="4.1" ry="5.6" transform="rotate(20 26.4 18.4)"/>
+        <path class="ask-mouth" d="M17 29.5q3 2 6 0"/>
+      </svg>
+      <span class="ask-pulse" aria-hidden="true"></span>
+    </button>
+      <a class="nav-cta" href="support.html">Buy a coffee</a>
+      <button class="nav-burger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer">
+  <div class="drawer-inner">
+    <a href="index.html"><i>01</i> Home</a>
+    <a href="sightings.html"><i>02</i> Sightings</a>
+    <a href="map.html"><i>03</i> Sightings map</a>
+    <a href="hotspots.html"><i>04</i> Hotspots and places</a>
+    <a href="area51.html"><i>05</i> Area 51</a>
+    <a href="phenomena.html"><i>06</i> Phenomena catalogue</a>
+    <a href="species.html"><i>07</i> Entity catalogue</a>
+    <a href="history.html"><i>08</i> History</a>
+    <a href="ancients.html"><i>09</i> Ancient astronauts</a>
+    <a href="declassified.html"><i>10</i> Declassified files</a>
+    <a href="media.html"><i>11</i> Audio and video</a>
+    <a href="institutions.html"><i>12</i> Institutions</a>
+    <a href="beliefs.html"><i>13</i> Beliefs and religion</a>
+    <a href="culture.html"><i>14</i> Aliens in culture</a>
+    <a href="science.html"><i>15</i> The science</a>
+    <a href="skepticism.html"><i>16</i> How to check</a>
+    <a href="tools.html"><i>17</i> Interactive tools</a>
+    <a href="news.html"><i>18</i> Latest news</a>
+    <a href="library.html"><i>19</i> Library and sources</a>
+    <a href="guestbook.html"><i>20</i> Guestbook</a>
+    <a href="glossary.html"><i>21</i> Glossary</a>
+    <a href="about.html"><i>22</i> About and method</a>
+    <a href="support.html"><i>23</i> Buy us a coffee</a>
+  </div>
+</div>
+
+<main class="page">
+
+<section class="phero">
+  <div class="shell">
+    <div class="crumb"><a href="index.html">Archive</a> / <span>Interactive tools</span></div>
+    <span class="kicker">Section 12</span>
+    <h1 data-split>Four things you can actually use</h1>
+    <p class="lede">Not widgets for the sake of it. An identifier that weighs what you saw against what usually causes it, a sandbox for the equation that frames the whole question, a report builder that captures the fields investigators actually need, and a scorer that shows you how any claim stacks up.</p>
+    <div class="phero-meta"><span>Tools <b>4</b></span><span>Cost <b>Free, no sign up</b></span><span>Data sent anywhere <b>None</b></span></div>
+  </div>
+</section>
+
+<section class="band-sm">
+  <div class="shell">
+    <div class="note"><b>Everything here runs in your browser.</b> Nothing you type is uploaded, stored
+    or sent to us. Close the tab and it is gone. If you want to keep a report, use the copy button and
+    paste it somewhere of your own.</div>
+  </div>
+</section>
+
+<section class="band-sm" id="identifier">
+  <div class="shell-narrow">
+    <div class="tool" data-rise>
+      <div class="tool-head">
+        <div>
+          <h2>What did I see?</h2>
+          <p>Eight questions. The answer is a ranked set of likely causes with the specific check that
+          would confirm or rule out each one, built from what investigation bodies actually report.</p>
+        </div>
+        <span class="badge b-science">Tool 01</span>
+      </div>
+      <div id="identify"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band-sm">
+  <div class="shell-narrow">
+    <figure class="plate" data-rise>
+      <img src="assets/img/diagrams/misidentification-ladder.svg" width="896" height="470" loading="lazy" decoding="async"
+        alt="Ranked chart of what UAP reports turn out to be, led by satellite flaring, then balloons, drones, aircraft and birds, with a residual group archived for lack of data.">
+      <figcaption><b>Fig. 06</b> What reports resolve to, when they resolve at all.
+      <span class="credit">Drawn for The Alien Paper from the AARO FY2025 consolidated annual report.
+      <a href="https://www.aaro.mil/" target="_blank" rel="noopener">aaro.mil</a></span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<hr class="rule">
+
+<section class="band-sm" id="drake-tool">
+  <div class="shell-narrow">
+    <div class="tool" data-rise>
+      <div class="tool-head">
+        <div>
+          <h3>Drake equation sandbox</h3>
+          <p>Seven sliders. Three of them are now measured from real astronomy. Four are guesses, and one
+          of those guesses swamps everything else. Move them and watch how quickly a crowded galaxy
+          becomes an empty one.</p>
+        </div>
+        <span class="badge b-science">Tool 02</span>
+      </div>
+      <div id="drake"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band-sm">
+  <div class="shell-narrow">
+    <figure class="plate" data-rise>
+      <img src="assets/img/diagrams/drake-chain.svg" width="800" height="520" loading="lazy" decoding="async"
+        alt="The Drake equation drawn as a descending funnel, with the first three terms marked as measured and the last four marked as unknown.">
+      <figcaption><b>Fig. 07</b> Where the equation stops being astronomy and starts being philosophy.
+      <span class="credit">Original diagram. Term values from the NASA Exoplanet Archive and Kepler occurrence-rate studies.</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<hr class="rule">
+
+<section class="band-sm" id="report">
+  <div class="shell-narrow">
+    <div class="tool" data-rise>
+      <div class="tool-head">
+        <div>
+          <h3>Sighting report builder</h3>
+          <p>Most reports are unusable because they are missing bearing, elevation and time zone. Fill
+          this in and you get a clean text report you can paste into any official channel.</p>
+        </div>
+        <span class="badge b-science">Tool 03</span>
+      </div>
+
+      <form id="report-form">
+        <div class="f2">
+          <div class="field"><label for="r-name">Your name</label><input id="r-name" type="text" placeholder="Optional"></div>
+          <div class="field"><label for="r-contact">Contact</label><input id="r-contact" type="text" placeholder="Optional"></div>
+        </div>
+        <div class="field"><label for="r-place">Where you were</label><input id="r-place" type="text" placeholder="Town, region, country"></div>
+        <div class="f2">
+          <div class="field"><label for="r-coords">Coordinates</label><input id="r-coords" type="text" placeholder="e.g. 51.5074 N, 0.1278 W"><small>Long press the map in your phone's map app to get these.</small></div>
+          <div class="field"><label for="r-alt">Your elevation</label><input id="r-alt" type="text" placeholder="Ground level, 12th floor, in flight"></div>
+        </div>
+        <div class="f2">
+          <div class="field"><label for="r-date">Date</label><input id="r-date" type="date"></div>
+          <div class="field"><label for="r-time">Start time</label><input id="r-time" type="time"></div>
+        </div>
+        <div class="f2">
+          <div class="field"><label for="r-dur">Duration</label><input id="r-dur" type="text" placeholder="e.g. about 40 seconds"></div>
+          <div class="field"><label for="r-tz">Time zone</label><input id="r-tz" type="text" placeholder="e.g. BST, UTC+1"></div>
+        </div>
+
+        <hr class="rule" style="margin:1.6rem 0">
+
+        <div class="f2">
+          <div class="field"><label for="r-bear">Bearing, degrees</label><input id="r-bear" type="number" min="0" max="360" placeholder="0 to 360"><small>Clockwise from true north. Phone compasses usually show magnetic, so say which.</small></div>
+          <div class="field"><label for="r-elev">Elevation, degrees</label><input id="r-elev" type="number" min="0" max="90" placeholder="0 to 90"><small>0 is the horizon, 90 is straight up.</small></div>
+        </div>
+        <div class="field"><label for="r-size">Angular size</label><input id="r-size" type="text" placeholder="e.g. a little finger at arm's length, about 1 degree"><small>Little finger is 1 degree, three fingers 5, closed fist 10, hand span 20.</small></div>
+        <div class="field"><label for="r-travel">Direction of travel</label><input id="r-travel" type="text" placeholder="e.g. moved slowly from north east to south, then stopped"></div>
+
+        <hr class="rule" style="margin:1.6rem 0">
+
+        <div class="f2">
+          <div class="field"><label for="r-count">How many objects</label><input id="r-count" type="text" placeholder="e.g. one"></div>
+          <div class="field"><label for="r-shape">Shape</label><input id="r-shape" type="text" placeholder="Describe it plainly, avoid naming a craft type"></div>
+        </div>
+        <div class="f2">
+          <div class="field"><label for="r-colour">Colour</label><input id="r-colour" type="text" placeholder="e.g. steady amber, no flashing"></div>
+          <div class="field"><label for="r-sound">Sound</label><input id="r-sound" type="text" placeholder="Silent, hum, engine noise, cannot recall"></div>
+        </div>
+        <div class="field"><label for="r-lights">Lights or markings</label><input id="r-lights" type="text" placeholder="Position, colour, whether they flashed and how fast"></div>
+
+        <hr class="rule" style="margin:1.6rem 0">
+
+        <div class="f2">
+          <div class="field"><label for="r-weather">Weather</label><input id="r-weather" type="text" placeholder="Clear, hazy, raining"></div>
+          <div class="field"><label for="r-cloud">Cloud cover</label><input id="r-cloud" type="text" placeholder="e.g. clear, or broken at low level"></div>
+        </div>
+        <div class="f2">
+          <div class="field"><label for="r-wit">Other witnesses</label><input id="r-wit" type="text" placeholder="How many, and were they questioned separately"></div>
+          <div class="field"><label for="r-media">Recording</label><input id="r-media" type="text" placeholder="Phone video, camera, none. Keep the original file."></div>
+        </div>
+        <div class="field"><label for="r-story">What happened, in your own words</label><textarea id="r-story" placeholder="Plain sequence of events. Resist the urge to interpret."></textarea></div>
+        <div class="field"><label for="r-ruled">What you have already checked</label><textarea id="r-ruled" placeholder="e.g. checked flight tracks on FlightRadar24, checked satellite passes on Heavens Above, checked the meteor log."></textarea></div>
+        <div class="field"><label for="r-unsure">What you are not sure about</label><textarea id="r-unsure" placeholder="This is the most valuable field on the form. Say what you might have got wrong."></textarea></div>
+      </form>
+
+      <div class="tool-nav">
+        <button class="btn btn-sm" type="button" data-copy="#report-out">Copy report</button>
+        <a class="btn btn-sm btn-ghost" href="https://www.aaro.mil/" target="_blank" rel="noopener">Send to AARO</a>
+        <a class="btn btn-sm btn-ghost" href="https://nuforc.org/" target="_blank" rel="noopener">Send to NUFORC</a>
+      </div>
+      <pre class="out" id="report-out"></pre>
+    </div>
+  </div>
+</section>
+
+<section class="band-sm">
+  <div class="shell-narrow">
+    <figure class="plate" data-rise>
+      <img src="assets/img/diagrams/sighting-geometry.svg" width="861" height="440" loading="lazy" decoding="async"
+        alt="Diagram showing how to record a sighting: compass bearing clockwise from north, elevation angle above the horizon, and angular size estimated with the outstretched hand.">
+      <figcaption><b>Fig. 08</b> The three numbers that decide whether a report can be checked at all.
+      <span class="credit">Original diagram. Hand-span angular estimates are the standard field method used across observational astronomy.</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<hr class="rule">
+
+<section class="band-sm" id="scorer">
+  <div class="shell-narrow">
+    <div class="tool" data-rise>
+      <div class="tool-head">
+        <div>
+          <h3>Evidence ladder scorer</h3>
+          <p>Take any case, any claim, any headline. Tick what is genuinely true of it and see where it
+          lands next to the best documented cases in the record.</p>
+        </div>
+        <span class="badge b-science">Tool 04</span>
+      </div>
+      <div id="ladder"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band-sm">
+  <div class="shell-narrow">
+    <figure class="plate" data-rise>
+      <img src="assets/img/diagrams/evidence-ladder.svg" width="839" height="485" loading="lazy" decoding="async"
+        alt="The seven rung evidence ladder, from instrumented multi sensor data at the top down to uncorroborated documents of unknown provenance at the bottom.">
+      <figcaption><b>Fig. 04</b> The ladder the scorer is built on.
+      <span class="credit">Original diagram. Rung examples drawn from the case files elsewhere on this site.</span></figcaption>
+    </figure>
+    <div style="margin-top:1.6rem;display:flex;gap:1rem;flex-wrap:wrap">
+      <a class="btn" href="sightings.html">Try it on a real case <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn btn-ghost" href="support.html">Buy us a coffee</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="foot">
+  <div class="shell">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html" aria-label="The Alien Paper, home">
+      <span class="brand-mark">
+        <svg viewBox="0 0 40 40" aria-hidden="true">
+          <ellipse cx="20" cy="23" rx="17" ry="5.5"></ellipse>
+          <path d="M9 21c1.5-6 5.6-9.5 11-9.5S29.5 15 31 21"></path>
+          <circle cx="20" cy="30.5" r="1.4"></circle>
+          <path d="M20 32.5v4M13 31l-2.5 3M27 31l2.5 3"></path>
+        </svg>
+      </span>
+      <span class="brand-txt"><b>THE ALIEN PAPER</b><span>Archive &middot; Est. 2026</span></span>
+    </a>
+        <p class="foot-blurb">An independent, open archive of the UFO and UAP question, and of the wider
+        search for life beyond Earth. We collect what is documented, what is claimed and what is still
+        unexplained, and we let you weigh it yourself.</p>
+        <a class="btn btn-sm" href="support.html" style="margin-top:1.1rem">
+          Buy us a coffee
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+      <div>
+        <h2>Reports</h2>
+        <ul>
+          <li><a href="sightings.html">Sightings</a></li>
+          <li><a href="map.html">Sightings map</a></li>
+          <li><a href="phenomena.html">Phenomena</a></li>
+          <li><a href="hotspots.html">Hotspots and places</a></li>
+          <li><a href="area51.html">Area 51</a></li>
+          <li><a href="history.html">History</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Evidence</h2>
+        <ul>
+          <li><a href="declassified.html">Declassified files</a></li>
+          <li><a href="media.html">Audio and video</a></li>
+          <li><a href="science.html">The science</a></li>
+          <li><a href="skepticism.html">How to check</a></li>
+          <li><a href="institutions.html">Institutions</a></li>
+          <li><a href="library.html">Library and sources</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Ideas and people</h2>
+        <ul>
+          <li><a href="species.html">Entity catalogue</a></li>
+          <li><a href="ancients.html">Ancient astronauts</a></li>
+          <li><a href="beliefs.html">Beliefs and religion</a></li>
+          <li><a href="culture.html">Aliens in culture</a></li>
+          <li><a href="glossary.html">Glossary</a></li>
+          <li><a href="about.html">About and method</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Take part</h2>
+        <ul>
+          <li><a href="tools.html">Interactive tools</a></li>
+          <li><a href="news.html">Latest news</a></li>
+          <li><a href="guestbook.html">Guestbook</a></li>
+          <li><a href="support.html">Buy us a coffee</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-note">
+      <span>&copy; <span data-year>2026</span> The Alien Paper &middot; thealienpaper.com</span>
+      <span><a href="about.html">How we handle sources</a></span>
+    </div>
+  </div>
+</footer>
+
+<button id="beacon" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="assets/js/cosmos.js" defer></script>
+<script src="assets/js/alien.js" defer></script>
+<script src="assets/js/extras.js" defer></script>
+<script src="assets/js/tools.js" defer></script>
+</body>
+</html>

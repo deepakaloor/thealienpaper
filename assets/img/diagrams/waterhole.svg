@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 899 380" role="img" aria-labelledby="wh-t wh-d" preserveAspectRatio="xMidYMid meet">
+  <title id="wh-t">The radio water hole</title>
+  <desc id="wh-d">A frequency chart showing the sky-noise minimum between roughly 1 and 10 gigahertz, with the band expanded to show the neutral hydrogen line at 1420.405 megahertz and the hydroxyl lines near 1612 to 1720 megahertz. The quiet gap between them is the water hole, the band SETI has historically listened in.</desc>
+
+  <defs>
+    <linearGradient id="wh-band" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#35e8ff" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#35e8ff" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="wh-win" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#35e8ff" stop-opacity="0.02"/>
+      <stop offset="1" stop-color="#35e8ff" stop-opacity="0.13"/>
+    </linearGradient>
+    <filter id="wh-glow" x="-30%" y="-60%" width="160%" height="260%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .wh text { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .wh-title { font-size: 14px; letter-spacing: 0.18em; fill: #35e8ff; }
+    .wh-sub   { font-size: 11px; letter-spacing: 0.10em; fill: #5d7189; }
+    .wh-ax    { font-size: 11px; letter-spacing: 0.08em; fill: #5d7189; }
+    .wh-lab   { font-size: 11.5px; letter-spacing: 0.08em; fill: #93a6bd; }
+    .wh-key   { font-size: 13px; letter-spacing: 0.14em; fill: #35e8ff; }
+    .wh-keyg  { font-size: 12px; letter-spacing: 0.12em; fill: #7cff4f; }
+    .wh-cap   { font-size: 11.5px; letter-spacing: 0.03em; fill: #93a6bd; }
+    .wh-grid  { stroke: #35e8ff; stroke-opacity: 0.08; stroke-width: 1; }
+    .wh-axis  { stroke: #5d7189; stroke-opacity: 0.55; stroke-width: 1; }
+    .wh-curve { fill: none; stroke: #35e8ff; stroke-width: 2.2; stroke-linecap: round; }
+    .wh-thin  { fill: none; stroke: #5d7189; stroke-width: 1.2; stroke-dasharray: 4 4; }
+    .wh-oh    { stroke: #35e8ff; stroke-width: 2; stroke-linecap: round; }
+    .wh-h     { stroke: #7cff4f; stroke-width: 2.4; stroke-linecap: round; }
+  </style>
+
+  <g class="wh">
+    <text class="wh-title" x="20" y="24">THE WATER HOLE</text>
+    <text class="wh-sub" x="20" y="42">SKY NOISE VS FREQUENCY  ·  WHERE RADIO SETI HAS LISTENED SINCE 1960</text>
+
+    <!-- ================= TOP PANEL : 100 MHz to 100 GHz, log ================= -->
+    <g>
+      <line class="wh-grid" x1="90" y1="60" x2="760" y2="60"/>
+      <line class="wh-grid" x1="90" y1="110" x2="760" y2="110"/>
+      <!-- microwave window shading, 1 GHz to 10 GHz -->
+      <rect x="313" y="58" width="224" height="102" fill="url(#wh-win)"/>
+      <text class="wh-lab" x="425" y="100" text-anchor="middle" fill="#35e8ff">THE MICROWAVE WINDOW</text>
+      <text class="wh-ax" x="425" y="116" text-anchor="middle">QUIETEST PART OF THE SKY, ~1–10 GHz</text>
+
+      <!-- component noise curves -->
+      <path class="wh-thin" d="M90,62 C170,94 262,128 332,144 C400,158 452,162 500,163"/>
+      <path class="wh-thin" d="M300,163 C420,162 492,158 542,150 C614,133 692,96 760,60"/>
+      <!-- total -->
+      <g filter="url(#wh-glow)">
+        <path class="wh-curve" d="M90,58 C170,90 262,124 332,140 C392,153 444,155 494,151 C552,146 622,110 692,80 C722,67 744,60 760,54"/>
+      </g>
+
+      <text class="wh-ax" x="96" y="76">GALACTIC</text>
+      <text class="wh-ax" x="96" y="90">SYNCHROTRON</text>
+      <text class="wh-ax" x="754" y="76" text-anchor="end">ATMOSPHERE +</text>
+      <text class="wh-ax" x="754" y="90" text-anchor="end">QUANTUM LIMIT</text>
+
+      <!-- water hole sliver -->
+      <rect x="347" y="58" width="19" height="102" fill="#7cff4f" fill-opacity="0.30" stroke="#7cff4f" stroke-width="1"/>
+
+      <line class="wh-axis" x1="90" y1="160" x2="760" y2="160"/>
+      <g class="wh-ax" text-anchor="middle">
+        <line class="wh-axis" x1="90"  y1="160" x2="90"  y2="166"/>
+        <line class="wh-axis" x1="313" y1="160" x2="313" y2="166"/>
+        <line class="wh-axis" x1="537" y1="160" x2="537" y2="166"/>
+        <line class="wh-axis" x1="760" y1="160" x2="760" y2="166"/>
+        <text x="90"  y="180">100 MHz</text>
+        <text x="313" y="180">1 GHz</text>
+        <text x="537" y="180">10 GHz</text>
+        <text x="760" y="180">100 GHz</text>
+      </g>
+    </g>
+
+    <!-- ================= EXPANSION WEDGE ================= -->
+    <polygon points="347,161 366,161 760,206 90,206" fill="#7cff4f" fill-opacity="0.06"
+             stroke="#7cff4f" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="4 4"/>
+
+    <!-- ================= LOWER PANEL : 1300 to 1800 MHz, linear ================= -->
+    <g>
+      <rect x="251" y="206" width="402" height="52" fill="url(#wh-band)"/>
+      <line class="wh-axis" x1="90" y1="258" x2="760" y2="258"/>
+
+      <line class="wh-h"  x1="251" y1="210" x2="251" y2="258"/>
+      <circle cx="251" cy="210" r="3.4" fill="#7cff4f"/>
+      <line class="wh-oh" x1="508" y1="216" x2="508" y2="258"/>
+      <line class="wh-oh" x1="579" y1="216" x2="579" y2="258"/>
+      <line class="wh-oh" x1="583" y1="216" x2="583" y2="258"/>
+      <line class="wh-oh" x1="653" y1="216" x2="653" y2="258"/>
+
+      <text class="wh-key" x="380" y="230" text-anchor="middle">H  +  OH  =  H₂O</text>
+      <text class="wh-lab" x="380" y="248" text-anchor="middle" fill="#7cff4f">THE QUIET GAP BETWEEN THEM</text>
+
+      <text class="wh-keyg" x="251" y="276" text-anchor="middle">1420.405 MHz</text>
+      <text class="wh-ax"   x="251" y="291" text-anchor="middle">NEUTRAL HYDROGEN, 21 cm</text>
+      <text class="wh-key"  x="580" y="276" text-anchor="middle" font-size="12">1612 / 1665 / 1667 / 1720 MHz</text>
+      <text class="wh-ax"   x="580" y="291" text-anchor="middle">HYDROXYL (OH)</text>
+    </g>
+
+    <!-- ================= CAPTION ================= -->
+    <line class="wh-grid" x1="20" y1="308" x2="780" y2="308"/>
+    <text class="wh-cap" x="20" y="326">Galactic noise falls away below ~1 GHz and atmospheric absorption rises above ~10 GHz, leaving a natural quiet window.</text>
+    <text class="wh-cap" x="20" y="344">The water hole is the low edge of it, bracketed by the two pieces water breaks into. Named in Project Cyclops, 1971.</text>
+    <text class="wh-cap" x="20" y="362" fill="#5d7189">The bracket is a human argument from elegance, not a law of physics. Sixty-five years of listening: no confirmed signal.</text>
+  </g>
+</svg>

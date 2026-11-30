@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 300" role="img" aria-labelledby="serpentman-t serpentman-d" preserveAspectRatio="xMidYMid meet">
+  <title id="serpentman-t">Serpent Man</title>
+  <desc id="serpentman-d">An upright serpentine priest with a broad snake head, slit eyes, a wide hood flaring behind the neck, scaled ceremonial robes and a tapering coiled lower body instead of legs.</desc>
+  <defs>
+    <linearGradient id="serpentman-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="serpentman-hood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".1"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity=".02"/>
+    </linearGradient>
+    <radialGradient id="serpentman-pool" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="serpentman-glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="serpentman-scan" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect width="6" height="1" fill="#a855f7" opacity=".06"/>
+    </pattern>
+  </defs>
+  <style>
+    .sm-s{fill:none;stroke:#a855f7;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+    .sm-m{fill:none;stroke:#a855f7;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round;opacity:.75}
+    .sm-t{fill:none;stroke:#a855f7;stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round;opacity:.4}
+    .sm-f{fill:url(#serpentman-fill)}
+    .sm-x{fill:url(#serpentman-scan)}
+  </style>
+
+  <ellipse cx="122" cy="266" rx="66" ry="12" fill="url(#serpentman-pool)"/>
+
+  <g filter="url(#serpentman-glow)">
+
+    <!-- hood flare -->
+    <g class="sm-m">
+      <path fill="url(#serpentman-hood)" d="M120 34c-32 6-56 34-54 72 1 22 12 34 26 40h56c14-6 25-18 26-40 2-38-22-66-54-72z"/>
+      <path d="M120 34c-32 6-56 34-54 72 1 22 12 34 26 40M120 34c32 6 56 34 54 72-1 22-12 34-26 40"/>
+    </g>
+    <g class="sm-t">
+      <path d="M96 48c-16 12-24 34-22 56 1 16 6 26 14 32M144 48c16 12 24 34 22 56-1 16-6 26-14 32"/>
+      <path d="M74 90c8-4 14-4 20 0M146 90c6-4 12-4 20 0M76 116c8-4 14-4 20 0M144 116c6-4 12-4 20 0"/>
+    </g>
+
+    <!-- broad snake head, no external ears -->
+    <g class="sm-s">
+      <path class="sm-f" d="M120 44c-16 0-28 12-28 28 0 16 12 30 28 34 16-4 28-18 28-34 0-16-12-28-28-28z"/>
+      <path d="M120 44c-16 0-28 12-28 28 0 16 12 30 28 34 16-4 28-18 28-34 0-16-12-28-28-28z"/>
+      <path d="M104 96c8 8 24 8 32 0"/>
+    </g>
+    <g class="sm-m">
+      <!-- slit eyes -->
+      <path class="sm-f" d="M98 70c4-6 12-6 16 0-4 5-12 5-16 0z"/>
+      <path d="M98 70c4-6 12-6 16 0-4 5-12 5-16 0z"/>
+      <path class="sm-f" d="M126 70c4-6 12-6 16 0-4 5-12 5-16 0z"/>
+      <path d="M126 70c4-6 12-6 16 0-4 5-12 5-16 0z"/>
+      <path d="M106 66v8M134 66v8"/>
+      <path d="M112 88h2M126 88h2"/>
+      <path d="M96 58c6-4 12-5 18-3M144 58c-6-4-12-5-18-3"/>
+    </g>
+
+    <!-- pectoral collar and robed torso -->
+    <g class="sm-s">
+      <path class="sm-f" d="M96 122c-8 12-12 30-10 48l4 34h60l4-34c2-18-2-36-10-48z"/>
+      <path class="sm-x" d="M96 122c-8 12-12 30-10 48l4 34h60l4-34c2-18-2-36-10-48z"/>
+      <path d="M96 122c-8 12-12 30-10 48l4 34h60l4-34c2-18-2-36-10-48z"/>
+      <path d="M100 124c4 10 12 16 20 16s16-6 20-16"/>
+      <path d="M92 138c8 10 18 16 28 16s20-6 28-16"/>
+    </g>
+
+    <!-- tapering serpentine lower body ending in a coil -->
+    <g class="sm-s">
+      <path class="sm-f" d="M90 204c-2 20 2 38 10 50 6 8 8 14 6 18h34c2-9 6-16 12-22 8-8 12-18 10-28l-4-18z"/>
+      <path d="M90 204c-2 20 2 38 10 50 6 8 8 14 6 18M158 204l4 18c2 10-2 20-10 28-6 6-10 13-12 22"/>
+      <path d="M106 272h34"/>
+      <path d="M140 272c14 2 26-4 30-16 3-9-1-17-9-19-7-2-13 3-13 10 0 5 4 8 8 6"/>
+    </g>
+    <g class="sm-t">
+      <path d="M96 216c14 6 32 6 48 0M98 232c12 6 30 6 44 0M102 248c10 5 24 5 34 0"/>
+      <path d="M94 174c16 6 36 6 52 0M92 158c18 6 38 6 56 0"/>
+    </g>
+
+    <!-- robed sleeves with clawed hands clasped -->
+    <g class="sm-s">
+      <path d="M96 132c-12 12-18 30-16 48l14 4"/>
+      <path d="M144 132c12 12 18 30 16 48l-14 4"/>
+      <path d="M94 184c6 6 16 8 26 8s20-2 26-8"/>
+      <path d="M110 192l-4 8M120 194v9M130 192l4 8"/>
+    </g>
+  </g>
+</svg>

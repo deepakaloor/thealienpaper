@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 300" role="img" aria-labelledby="little-green-men-t little-green-men-d" preserveAspectRatio="xMidYMid meet">
+  <title id="little-green-men-t">The Kelly–Hopkinsville goblin</title>
+  <desc id="little-green-men-d">Field-guide plate of the Kelly–Hopkinsville creature, popularly the little green man: a small silvery figure about three feet tall with an oversized round head, enormous pointed ears standing out sideways, huge round glowing yellow eyes, thin arms ending in taloned hands held raised, and spindly legs.</desc>
+  <defs>
+    <linearGradient id="little-green-men-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="little-green-men-pool" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".30"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="little-green-men-eye" cx=".4" cy=".34" r=".8">
+      <stop offset="0" stop-color="#ffd79a"/>
+      <stop offset=".55" stop-color="#ffb347"/>
+      <stop offset="1" stop-color="#ffb347" stop-opacity=".35"/>
+    </radialGradient>
+    <filter id="little-green-men-glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="little-green-men-eyeglow" x="-120%" y="-120%" width="340%" height="340%">
+      <feGaussianBlur stdDeviation="3.4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="little-green-men-scan" width="6" height="4" patternUnits="userSpaceOnUse">
+      <rect width="6" height="1" fill="#a855f7" opacity=".06"/>
+    </pattern>
+  </defs>
+  <style>
+    .lg-l{fill:none;stroke:#a855f7;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .lg-t{fill:none;stroke:#a855f7;stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round;opacity:.7}
+    .lg-f{fill:url(#little-green-men-fill)}
+    .lg-s{fill:url(#little-green-men-scan)}
+  </style>
+
+  <ellipse cx="120" cy="268" rx="50" ry="9" fill="url(#little-green-men-pool)"/>
+
+  <g filter="url(#little-green-men-glow)">
+    <!-- enormous pointed ears standing out sideways -->
+    <path class="lg-f" d="M95 116C76 118 58 118 39 116c-2 0-3 3-1 4 15 8 33 16 52 22z"/>
+    <path class="lg-l" d="M95 116C76 118 58 118 39 116c-2 0-3 3-1 4 15 8 33 16 52 22"/>
+    <path class="lg-t" d="M90 124c-14 1-28 1-42-1"/>
+    <path class="lg-f" d="M145 116c19 2 37 2 56 0 2 0 3 3 1 4-15 8-33 16-52 22z"/>
+    <path class="lg-l" d="M145 116c19 2 37 2 56 0 2 0 3 3 1 4-15 8-33 16-52 22"/>
+    <path class="lg-t" d="M150 124c14 1 28 1 42-1"/>
+    <!-- oversized round head -->
+    <path class="lg-f" d="M120 98c19 0 33 14 33 34s-14 36-33 36-33-16-33-36 14-34 33-34z"/>
+    <path class="lg-s" d="M120 98c19 0 33 14 33 34s-14 36-33 36-33-16-33-36 14-34 33-34z"/>
+    <path class="lg-l" d="M120 98c19 0 33 14 33 34s-14 36-33 36-33-16-33-36 14-34 33-34z"/>
+    <!-- huge round glowing yellow eyes -->
+    <g filter="url(#little-green-men-eyeglow)">
+      <circle cx="106" cy="128" r="9.5" fill="url(#little-green-men-eye)"/>
+      <circle cx="134" cy="128" r="9.5" fill="url(#little-green-men-eye)"/>
+    </g>
+    <circle cx="106" cy="128" r="3.2" fill="#3a2205"/>
+    <circle cx="134" cy="128" r="3.2" fill="#3a2205"/>
+    <circle cx="106" cy="128" r="9.5" fill="none" stroke="#ffb347" stroke-width="1.1" opacity=".8"/>
+    <circle cx="134" cy="128" r="9.5" fill="none" stroke="#ffb347" stroke-width="1.1" opacity=".8"/>
+    <!-- slit mouth, no nose -->
+    <path class="lg-t" d="M112 152h16M118 142v3M122 142v3"/>
+    <!-- short neck and small torso -->
+    <path class="lg-l" d="M113 168v6M127 168v6"/>
+    <path class="lg-f" d="M112 174h16c8 3 12 9 12 18 0 12-2 24-5 32h-30c-3-8-5-20-5-32 0-9 4-15 12-18z"/>
+    <path class="lg-l" d="M112 174c-8 3-12 9-12 18 0 12 2 24 5 32M128 174c8 3 12 9 12 18 0 12-2 24-5 32"/>
+    <path class="lg-l" d="M105 224h30"/>
+    <path class="lg-t" d="M102 192c10 3 26 3 36 0M104 208c10 3 22 3 32 0"/>
+    <!-- thin arms raised, taloned hands -->
+    <path class="lg-l" d="M104 180c-9 2-16 0-21-6-4-5-5-11-4-17M136 180c9 2 16 0 21-6 4-5 5-11 4-17"/>
+    <path class="lg-l" d="M79 157l-6-12M79 157l0-14M79 157l6-12M161 157l6-12M161 157l0-14M161 157l-6-12"/>
+    <!-- spindly legs, drifting just above the ground -->
+    <path class="lg-l" d="M111 224c-3 10-5 18-5 26M129 224c3 10 5 18 5 26"/>
+    <path class="lg-l" d="M106 250l-6 4M106 250l0 5M106 250l5 4M134 250l6 4M134 250l0 5M134 250l-5 4"/>
+    <path class="lg-t" d="M92 262h20M128 262h20" opacity=".35"/>
+  </g>
+</svg>

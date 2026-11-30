@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-labelledby="da-t da-d" preserveAspectRatio="xMidYMid meet">
+  <title id="da-t">Anatomy of a declassified page</title>
+  <desc id="da-d">A stylised mock-up of a declassified government document with eight numbered callouts: the classification banner top and bottom, the originating agency and control number, the date of origin, the declassification stamp, a redaction bar with its FOIA exemption code, a handwritten marginal annotation, the distribution caveat, and page-of-page numbering.</desc>
+
+  <defs>
+    <linearGradient id="da-page" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#35e8ff" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#35e8ff" stop-opacity="0.02"/>
+    </linearGradient>
+    <filter id="da-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <radialGradient id="da-pool" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#35e8ff" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#35e8ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <style>
+    .da text { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .da-title { font-size: 14px; letter-spacing: 0.18em; fill: #35e8ff; }
+    .da-sub   { font-size: 11px; letter-spacing: 0.10em; fill: #5d7189; }
+    .da-h     { font-size: 12px; letter-spacing: 0.14em; fill: #35e8ff; }
+    .da-p     { font-size: 11px; letter-spacing: 0.03em; fill: #93a6bd; }
+    .da-meta  { font-size: 10px; letter-spacing: 0.06em; fill: #93a6bd; }
+    .da-red   { fill: #ff3b5c; }
+    .da-lead  { stroke: #35e8ff; stroke-opacity: 0.45; stroke-width: 1; fill: none; }
+    .da-rule  { stroke: #35e8ff; stroke-opacity: 0.10; stroke-width: 1; }
+    .da-fake  { fill: #93a6bd; fill-opacity: 0.22; }
+  </style>
+
+  <g class="da">
+    <text class="da-title" x="20" y="26">ANATOMY OF A DECLASSIFIED PAGE</text>
+    <text class="da-sub" x="20" y="44">EIGHT THINGS TO READ BEFORE YOU READ THE TEXT</text>
+
+    <!-- ============ THE PAGE ============ -->
+    <ellipse cx="220" cy="536" rx="150" ry="10" fill="url(#da-pool)"/>
+    <rect x="40" y="70" width="360" height="460" rx="3" fill="url(#da-page)" stroke="#35e8ff" stroke-width="1.4" stroke-opacity="0.7"/>
+
+    <!-- 1  classification banners -->
+    <g filter="url(#da-glow)">
+      <text class="da-red" x="220" y="97" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="0.30em">SECRET</text>
+      <line x1="168" y1="92" x2="272" y2="92" stroke="#ff3b5c" stroke-width="1.6"/>
+      <text class="da-red" x="220" y="512" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="0.30em">SECRET</text>
+      <line x1="168" y1="507" x2="272" y2="507" stroke="#ff3b5c" stroke-width="1.6"/>
+    </g>
+    <line class="da-rule" x1="56" y1="108" x2="384" y2="108"/>
+    <line class="da-rule" x1="56" y1="490" x2="384" y2="490"/>
+
+    <!-- 2  agency + control number -->
+    <text class="da-meta" x="56" y="132" fill="#35e8ff">CENTRAL INTELLIGENCE AGENCY</text>
+    <text class="da-meta" x="384" y="132" text-anchor="end">CS-3/512,847</text>
+
+    <!-- 3  date of origin -->
+    <text class="da-meta" x="56" y="160">DATE OF ORIGIN:  14 JULY 1952</text>
+
+    <!-- 4  declassification stamp -->
+    <g transform="rotate(-7 320 199)">
+      <rect x="250" y="178" width="140" height="42" rx="2" fill="none" stroke="#ff3b5c" stroke-width="1.6"/>
+      <text class="da-red" x="320" y="196" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="0.14em">DECLASSIFIED</text>
+      <text class="da-red" x="320" y="212" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="0.06em">E.O. 13526  ·  09 MAR 2011</text>
+    </g>
+
+    <!-- body text (decorative) -->
+    <g class="da-fake">
+      <rect x="56" y="232" width="300" height="7" rx="3"/>
+      <rect x="56" y="245" width="268" height="7" rx="3"/>
+      <rect x="56" y="284" width="312" height="7" rx="3"/>
+      <rect x="56" y="297" width="240" height="7" rx="3"/>
+      <rect x="56" y="360" width="200" height="7" rx="3"/>
+      <rect x="56" y="373" width="230" height="7" rx="3"/>
+      <rect x="56" y="386" width="180" height="7" rx="3"/>
+    </g>
+
+    <!-- 5  redaction bar + exemption code -->
+    <rect x="56" y="258" width="222" height="15" rx="1" fill="#05080e" stroke="#ff3b5c" stroke-width="0.8" stroke-opacity="0.55"/>
+    <text class="da-red" x="288" y="270" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="0.04em">(b)(1)</text>
+
+    <!-- 6  marginal annotation (handwriting) -->
+    <g stroke="#ffb347" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-opacity="0.95">
+      <path d="M296,322 c6,-9 10,3 16,-4 c5,-6 9,4 15,-3 c6,-7 11,3 17,-4"/>
+      <path d="M300,338 c8,-8 12,4 19,-3 c6,-6 12,4 18,-3"/>
+      <path d="M296,352 c10,-6 22,2 34,-3"/>
+    </g>
+
+    <!-- 7  handling caveat -->
+    <rect x="56" y="418" width="328" height="22" rx="2" fill="none" stroke="#35e8ff" stroke-width="1" stroke-opacity="0.5"/>
+    <text class="da-meta" x="220" y="433" text-anchor="middle" fill="#35e8ff">NOFORN — NOT RELEASABLE TO FOREIGN NATIONALS</text>
+
+    <!-- 8  page numbering -->
+    <text class="da-meta" x="384" y="470" text-anchor="end">PAGE 3 OF 11</text>
+
+    <!-- ============ LEADERS + BADGES ============ -->
+    <g class="da-lead">
+      <path d="M272,92  L406,92  L424,92"/>
+      <path d="M384,136 L406,136 L406,148 L424,148"/>
+      <path d="M250,160 L406,160 L406,204 L424,204"/>
+      <path d="M392,206 L406,206 L406,260 L424,260"/>
+      <path d="M320,265 L406,265 L406,316 L424,316"/>
+      <path d="M338,338 L406,338 L406,372 L424,372"/>
+      <path d="M384,429 L406,429 L406,428 L424,428"/>
+      <path d="M384,466 L406,466 L406,484 L424,484"/>
+    </g>
+
+    <!-- ============ CALLOUT LIST ============ -->
+    <g>
+      <text class="da-h" x="432" y="96">1  CLASSIFICATION BANNER</text>
+      <text class="da-p" x="432" y="112">Highest classification of anything on the page,</text>
+      <text class="da-p" x="432" y="126">repeated top and bottom. Struck out if downgraded.</text>
+
+      <text class="da-h" x="432" y="152">2  AGENCY + CONTROL NUMBER</text>
+      <text class="da-p" x="432" y="168">Who wrote it, and the serial that identifies it in</text>
+      <text class="da-p" x="432" y="182">the file — what you cite to request the rest.</text>
+
+      <text class="da-h" x="432" y="208">3  DATE OF ORIGIN</text>
+      <text class="da-p" x="432" y="224">When it was written. Not the release date, which</text>
+      <text class="da-p" x="432" y="238">sits in the declassification stamp below it.</text>
+
+      <text class="da-h" x="432" y="264">4  DECLASSIFICATION STAMP</text>
+      <text class="da-p" x="432" y="280">Review authority and date, e.g. E.O. 13526. Says</text>
+      <text class="da-p" x="432" y="294">when the page was cleared, and under what order.</text>
+
+      <text class="da-h" x="432" y="320">5  REDACTION + EXEMPTION</text>
+      <text class="da-p" x="432" y="336">Blacked-out text with the withholding ground cited</text>
+      <text class="da-p" x="432" y="350">beside it: (b)(1) classified, (b)(3) by statute.</text>
+
+      <text class="da-h" x="432" y="376">6  MARGINAL ANNOTATION</text>
+      <text class="da-p" x="432" y="392">Handwriting added by a reader, not the author.</text>
+      <text class="da-p" x="432" y="406">Usually undated and unattributed. Weakest evidence.</text>
+
+      <text class="da-h" x="432" y="432">7  HANDLING CAVEAT</text>
+      <text class="da-p" x="432" y="448">Who may see it: NOFORN, ORCON, REL TO. Restricts</text>
+      <text class="da-p" x="432" y="462">distribution. It says nothing about accuracy.</text>
+
+      <text class="da-h" x="432" y="488">8  PAGE X OF Y</text>
+      <text class="da-p" x="432" y="504">Tells you how much is missing. Page 3 of 11 alone</text>
+      <text class="da-p" x="432" y="518">means eight pages are unaccounted for.</text>
+    </g>
+
+    <text class="da-sub" x="432" y="546">MOCK-UP FOR TEACHING — NOT A REAL DOCUMENT</text>
+  </g>
+</svg>

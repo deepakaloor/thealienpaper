@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 404" role="img"
+     aria-labelledby="craft-shapes-t craft-shapes-d" preserveAspectRatio="xMidYMid meet">
+  <title id="craft-shapes-t">Taxonomy of reported craft shapes</title>
+  <desc id="craft-shapes-d">Seven silhouettes of reported unidentified-object morphologies — disc, cigar, triangle, tic tac, orb, boomerang and delta — each labelled with the period in which it dominated reports.</desc>
+
+  <defs>
+    <filter id="craft-shapes-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="craft-shapes-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7cff4f" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#7cff4f" stop-opacity="0.02"/>
+    </linearGradient>
+    <radialGradient id="craft-shapes-pool" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7cff4f" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#7cff4f" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <style>
+    .cs-hd   { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:14px; letter-spacing:0.14em; fill:#7cff4f; }
+    .cs-name { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:14px; letter-spacing:0.14em; fill:#d7e3f0; }
+    .cs-era  { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:12px; letter-spacing:0.10em; fill:#7cff4f; }
+    .cs-note { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:11px; letter-spacing:0.02em; fill:#93a6bd; }
+    .cs-foot { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:12px; letter-spacing:0.02em; fill:#5d7189; }
+    .cs-s    { fill:url(#craft-shapes-fill); stroke:#7cff4f; stroke-width:1.6; stroke-linejoin:round; stroke-linecap:round; }
+    .cs-l    { fill:none; stroke:#7cff4f; stroke-width:1.3; stroke-linecap:round; }
+    .cs-dot  { fill:#7cff4f; }
+    .cs-rule { stroke:#93a6bd; stroke-width:1; opacity:0.22; }
+  </style>
+
+  <text class="cs-hd" x="20" y="26">FIG. 02 · REPORTED CRAFT MORPHOLOGIES AND WHEN EACH DOMINATED</text>
+  <line class="cs-rule" x1="20" y1="40" x2="780" y2="40"/>
+
+  <g filter="url(#craft-shapes-glow)">
+    <!-- 1 DISC  cx=105 cy=100 -->
+    <ellipse cx="105" cy="126" rx="46" ry="7" fill="url(#craft-shapes-pool)"/>
+    <ellipse class="cs-s" cx="105" cy="104" rx="52" ry="11"/>
+    <path class="cs-s" d="M83,100 a24,20 0 0 1 44,0 Z"/>
+    <circle class="cs-dot" cx="105" cy="86" r="2"/>
+
+    <!-- 2 CIGAR cx=300 -->
+    <ellipse cx="300" cy="126" rx="52" ry="7" fill="url(#craft-shapes-pool)"/>
+    <rect class="cs-s" x="244" y="92" width="112" height="20" rx="10"/>
+    <g class="cs-dot"><circle cx="268" cy="102" r="2"/><circle cx="286" cy="102" r="2"/><circle cx="304" cy="102" r="2"/><circle cx="322" cy="102" r="2"/></g>
+
+    <!-- 3 TRIANGLE cx=495 -->
+    <ellipse cx="495" cy="130" rx="46" ry="7" fill="url(#craft-shapes-pool)"/>
+    <path class="cs-s" d="M495,76 L537,122 L453,122 Z"/>
+    <g class="cs-dot"><circle cx="495" cy="82" r="2.6"/><circle cx="531" cy="118" r="2.6"/><circle cx="459" cy="118" r="2.6"/><circle cx="495" cy="108" r="3.2"/></g>
+
+    <!-- 4 TIC TAC cx=690 -->
+    <ellipse cx="690" cy="128" rx="44" ry="7" fill="url(#craft-shapes-pool)"/>
+    <rect class="cs-s" x="648" y="88" width="84" height="30" rx="15"/>
+    <path class="cs-l" d="M660,98 a12,10 0 0 1 12,-6" opacity="0.6"/>
+
+    <!-- 5 ORB cx=200 cy=250 -->
+    <ellipse cx="200" cy="278" rx="34" ry="6" fill="url(#craft-shapes-pool)"/>
+    <circle class="cs-s" cx="200" cy="250" r="24"/>
+    <path class="cs-l" d="M186,238 a18,18 0 0 1 12,-6" opacity="0.7"/>
+
+    <!-- 6 BOOMERANG / V cx=400 -->
+    <ellipse cx="400" cy="282" rx="56" ry="6" fill="url(#craft-shapes-pool)"/>
+    <path class="cs-s" d="M344,228 L400,266 L456,228 L456,240 L400,278 L344,240 Z"/>
+    <g class="cs-dot"><circle cx="349" cy="234" r="2.4"/><circle cx="374" cy="251" r="2.4"/><circle cx="400" cy="269" r="2.4"/><circle cx="426" cy="251" r="2.4"/><circle cx="451" cy="234" r="2.4"/></g>
+
+    <!-- 7 DELTA / CHEVRON cx=600 -->
+    <ellipse cx="600" cy="282" rx="48" ry="6" fill="url(#craft-shapes-pool)"/>
+    <path class="cs-s" d="M600,224 L652,272 L600,258 L548,272 Z"/>
+    <line class="cs-l" x1="600" y1="232" x2="600" y2="256" opacity="0.55"/>
+  </g>
+
+  <!-- labels: top row -->
+  <text class="cs-name" x="105" y="156" text-anchor="middle">DISC / SAUCER</text>
+  <text class="cs-era"  x="105" y="174" text-anchor="middle">1947 ONWARD</text>
+  <text class="cs-note" x="105" y="190" text-anchor="middle">Arnold, then the Roswell era.</text>
+
+  <text class="cs-name" x="300" y="156" text-anchor="middle">CIGAR</text>
+  <text class="cs-era"  x="300" y="174" text-anchor="middle">1950s</text>
+  <text class="cs-note" x="300" y="190" text-anchor="middle">Long "mothership" reports.</text>
+
+  <text class="cs-name" x="495" y="156" text-anchor="middle">TRIANGLE</text>
+  <text class="cs-era"  x="495" y="174" text-anchor="middle">1980s-90s</text>
+  <text class="cs-note" x="495" y="190" text-anchor="middle">Belgian wave, 1989-90.</text>
+
+  <text class="cs-name" x="690" y="156" text-anchor="middle">TIC TAC</text>
+  <text class="cs-era"  x="690" y="174" text-anchor="middle">2004</text>
+  <text class="cs-note" x="690" y="190" text-anchor="middle">USS Nimitz, off Baja.</text>
+
+  <!-- labels: bottom row -->
+  <text class="cs-name" x="200" y="306" text-anchor="middle">ORB / SPHERE</text>
+  <text class="cs-era"  x="200" y="324" text-anchor="middle">2020s</text>
+  <text class="cs-note" x="200" y="340" text-anchor="middle">Commonest in AARO data.</text>
+
+  <text class="cs-name" x="400" y="306" text-anchor="middle">BOOMERANG / V</text>
+  <text class="cs-era"  x="400" y="324" text-anchor="middle">1997</text>
+  <text class="cs-note" x="400" y="340" text-anchor="middle">Phoenix, 13 March 1997.</text>
+
+  <text class="cs-name" x="600" y="306" text-anchor="middle">DELTA / CHEVRON</text>
+  <text class="cs-era"  x="600" y="324" text-anchor="middle">1980s ONWARD</text>
+  <text class="cs-note" x="600" y="340" text-anchor="middle">Overlaps triangle reports.</text>
+
+  <line class="cs-rule" x1="20" y1="360" x2="780" y2="360"/>
+  <text class="cs-foot" x="20" y="380">Shape is a property of the report, not a measurement. Most reports in every one of these classes</text>
+  <text class="cs-foot" x="20" y="395">resolve to aircraft, balloons, satellites or optical artefacts once instrumented data exists.</text>
+</svg>

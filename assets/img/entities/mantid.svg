@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 300" role="img" aria-labelledby="mantid-t mantid-d" preserveAspectRatio="xMidYMid meet">
+  <title id="mantid-t">The Mantid</title>
+  <desc id="mantid-d">Field-guide plate of the Mantid or Insectoid type: a very tall, very thin insect-like being with a triangular head, enormous compound eyes, antennae, a long segmented thorax, folded raptorial forelimbs held in front of the chest and two long lower limbs.</desc>
+  <defs>
+    <linearGradient id="mantid-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="mantid-pool" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".30"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="mantid-eye" cx=".35" cy=".3" r=".85">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity=".08"/>
+    </radialGradient>
+    <filter id="mantid-glow" x="-30%" y="-15%" width="160%" height="135%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .mt-l{fill:none;stroke:#a855f7;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .mt-t{fill:none;stroke:#a855f7;stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round;opacity:.7}
+    .mt-f{fill:url(#mantid-fill)}
+    .mt-e{fill:url(#mantid-eye);stroke:#a855f7;stroke-width:1.2}
+  </style>
+
+  <ellipse cx="120" cy="266" rx="46" ry="9" fill="url(#mantid-pool)"/>
+
+  <g filter="url(#mantid-glow)">
+    <!-- antennae -->
+    <path class="mt-t" d="M104 30c-8-8-14-14-16-24M136 30c8-8 14-14 16-24"/>
+    <!-- triangular head -->
+    <path class="mt-f" d="M99 28h42c4 0 6 4 4 8-6 14-14 24-25 32-11-8-19-18-25-32-2-4 0-8 4-8z"/>
+    <path class="mt-l" d="M99 28h42c4 0 6 4 4 8-6 14-14 24-25 32-11-8-19-18-25-32-2-4 0-8 4-8z"/>
+    <!-- compound eyes -->
+    <ellipse class="mt-e" cx="104" cy="38" rx="10" ry="13" transform="rotate(-16 104 38)"/>
+    <ellipse class="mt-e" cx="136" cy="38" rx="10" ry="13" transform="rotate(16 136 38)"/>
+    <path class="mt-t" d="M98 32l10 8M100 42l8 4M132 32l10 8M132 46l8-4"/>
+    <path class="mt-t" d="M114 56h12M120 60v6"/>
+    <!-- narrow neck -->
+    <path class="mt-l" d="M116 68l-1 12M124 68l1 12"/>
+    <!-- long segmented thorax -->
+    <path class="mt-f" d="M115 80h10c7 3 12 9 13 18 2 22 1 50-3 74-2 12-6 22-10 28h-10c-4-6-8-16-10-28-4-24-5-52-3-74 1-9 6-15 13-18z"/>
+    <path class="mt-l" d="M115 80c-7 3-12 9-13 18-2 22-1 50 3 74 2 12 6 22 10 28M125 80c7 3 12 9 13 18 2 22 1 50-3 74-2 12-6 22-10 28"/>
+    <path class="mt-t" d="M103 96h34M102 110h36M102 124h36M103 138h34M105 152h30M107 166h26M110 182h20"/>
+    <!-- raptorial forelimbs folded in front of the chest -->
+    <path class="mt-l" d="M104 90L84 108 76 140l30-20 7-18"/>
+    <path class="mt-l" d="M136 90l20 18 8 32-30-20-7-18"/>
+    <path class="mt-t" d="M81 130l-6 3M86 122l-6 3M91 114l-6 3M96 106l-6 3M159 130l6 3M154 122l6 3M149 114l6 3M144 106l6 3"/>
+    <!-- two long lower limbs, insect angled -->
+    <path class="mt-l" d="M112 196c-10 10-22 18-26 30-3 10 2 20 8 28 3 4 4 8 4 12M128 196c10 10 22 18 26 30 3 10-2 20-8 28-3 4-4 8-4 12"/>
+    <path class="mt-l" d="M98 266h-16l-6-4M142 266h16l6-4"/>
+    <path class="mt-t" d="M92 218l6 4M148 218l-6 4"/>
+  </g>
+</svg>

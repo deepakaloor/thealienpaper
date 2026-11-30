@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 856 464" role="img" aria-labelledby="sst-t sst-d" preserveAspectRatio="xMidYMid meet">
+  <title id="sst-t">Five solar-system targets in the search for life</title>
+  <desc id="sst-d">Cutaway vignettes of Mars, Europa, Enceladus, Titan and Venus. Each lists what has actually been found there and the mission currently addressing it. None of the five is a detection of life; the Venus phosphine claim is marked as contested.</desc>
+
+  <defs>
+    <linearGradient id="sst-body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7cff4f" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#7cff4f" stop-opacity="0.01"/>
+    </linearGradient>
+    <linearGradient id="sst-body-amber" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffb347" stop-opacity="0.17"/>
+      <stop offset="1" stop-color="#ffb347" stop-opacity="0.01"/>
+    </linearGradient>
+    <radialGradient id="sst-pool" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7cff4f" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#7cff4f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sst-pool-amber" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffb347" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#ffb347" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="sst-glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="sst-clip"><circle cx="0" cy="0" r="26"/></clipPath>
+  </defs>
+
+  <style>
+    .sst text { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .sst-title { font-size: 14px; letter-spacing: 0.18em; fill: #7cff4f; }
+    .sst-sub   { font-size: 11px; letter-spacing: 0.10em; fill: #5d7189; }
+    .sst-name  { font-size: 13px; letter-spacing: 0.14em; fill: #7cff4f; }
+    .sst-name-a{ font-size: 13px; letter-spacing: 0.14em; fill: #ffb347; }
+    .sst-find  { font-size: 12px; letter-spacing: 0.03em; fill: #d7e3f0; }
+    .sst-miss  { font-size: 11px; letter-spacing: 0.06em; fill: #93a6bd; }
+    .sst-foot  { font-size: 12px; letter-spacing: 0.12em; fill: #ffb347; }
+    .sst-line  { stroke: #7cff4f; stroke-opacity: 0.08; stroke-width: 1; }
+    .s  { fill: none; stroke: #7cff4f; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .s2 { fill: none; stroke: #7cff4f; stroke-width: 1.1; stroke-linecap: round; stroke-opacity: 0.75; }
+    .a  { fill: none; stroke: #ffb347; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .a2 { fill: none; stroke: #ffb347; stroke-width: 1.1; stroke-linecap: round; stroke-opacity: 0.75; }
+    .dot { fill: #7cff4f; }
+  </style>
+
+  <g class="sst">
+    <text class="sst-title" x="20" y="26">WHERE WE ARE ACTUALLY LOOKING</text>
+    <text class="sst-sub" x="20" y="45">FIVE SOLAR-SYSTEM TARGETS  ·  STATUS 2026</text>
+    <line class="sst-line" x1="20" y1="56" x2="780" y2="56"/>
+
+    <!-- ROW 1 : MARS -->
+    <g transform="translate(0,96)">
+      <ellipse cx="48" cy="30" rx="30" ry="7" fill="url(#sst-pool)"/>
+      <g transform="translate(48,0)" filter="url(#sst-glow)">
+        <circle r="26" fill="url(#sst-body)"/>
+        <circle class="s" r="26"/>
+        <g clip-path="url(#sst-clip)">
+          <path class="s2" d="M-27,-9 C-14,-14 -2,-5 10,-10 C18,-13 24,-9 28,-11"/>
+          <path class="s2" d="M-27,4 C-12,0 4,7 16,2 C22,0 25,3 28,2"/>
+          <circle cx="-9" cy="12" r="4" fill="none" stroke="#7cff4f" stroke-width="1.2"/>
+          <circle cx="-9" cy="12" r="1.4" class="dot"/>
+          <circle cx="7" cy="16" r="4" fill="none" stroke="#7cff4f" stroke-width="1.2"/>
+          <circle cx="7" cy="16" r="1.4" class="dot"/>
+        </g>
+      </g>
+      <text class="sst-name" x="92" y="-14">MARS  ·  ANCIENT LAKEBED MUDSTONE</text>
+      <text class="sst-find" x="92" y="4">Cheyava Falls "leopard spots": organic carbon with vivianite + greigite.</text>
+      <text class="sst-miss" x="92" y="22">PERSEVERANCE, sampled Jul 2024. A potential biosignature only — abiotic routes are not excluded.</text>
+    </g>
+    <line class="sst-line" x1="20" y1="134" x2="780" y2="134"/>
+
+    <!-- ROW 2 : EUROPA -->
+    <g transform="translate(0,172)">
+      <ellipse cx="48" cy="30" rx="30" ry="7" fill="url(#sst-pool)"/>
+      <g transform="translate(48,0)" filter="url(#sst-glow)">
+        <circle r="26" fill="url(#sst-body)"/>
+        <circle class="s" r="26"/>
+        <circle class="s2" r="20"/>
+        <circle r="9" fill="none" stroke="#7cff4f" stroke-width="1.4" stroke-opacity="0.9"/>
+        <g clip-path="url(#sst-clip)">
+          <path class="s2" d="M-26,-14 C-10,-19 8,-10 26,-16"/>
+          <path class="s2" d="M-24,15 C-8,9 10,19 25,12"/>
+        </g>
+      </g>
+      <text class="sst-name" x="92" y="-14">EUROPA  ·  OCEAN UNDER 15–25 KM OF ICE</text>
+      <text class="sst-find" x="92" y="4">Global salt ocean, 2–3× Earth's water, tidally heated, likely rock contact at the floor.</text>
+      <text class="sst-miss" x="92" y="22">EUROPA CLIPPER, launched Oct 2024, Jupiter orbit 2030. A habitability mission, not a life-detection one.</text>
+    </g>
+    <line class="sst-line" x1="20" y1="210" x2="780" y2="210"/>
+
+    <!-- ROW 3 : ENCELADUS -->
+    <g transform="translate(0,248)">
+      <ellipse cx="48" cy="30" rx="30" ry="7" fill="url(#sst-pool)"/>
+      <g transform="translate(48,0)" filter="url(#sst-glow)">
+        <circle r="20" fill="url(#sst-body)"/>
+        <circle class="s" r="20"/>
+        <path class="s2" d="M-8,16 L-16,26 M0,20 L0,30 M8,16 L16,26"/>
+        <circle cx="-18" cy="28" r="1.3" class="dot"/>
+        <circle cx="0" cy="32" r="1.3" class="dot"/>
+        <circle cx="18" cy="28" r="1.3" class="dot"/>
+        <path class="s2" d="M-9,13 L9,13 M-6,17 L6,17"/>
+      </g>
+      <text class="sst-name" x="92" y="-14">ENCELADUS  ·  PLUMES FROM A BURIED OCEAN</text>
+      <text class="sst-find" x="92" y="4">Plume carries H2, CO2, methane, ammonia, phosphates, HCN and complex organics.</text>
+      <text class="sst-miss" x="92" y="22">CASSINI DATA, fresh-grain reanalysis 2025. No funded follow-up. Organics are chemistry, not life.</text>
+    </g>
+    <line class="sst-line" x1="20" y1="286" x2="780" y2="286"/>
+
+    <!-- ROW 4 : TITAN -->
+    <g transform="translate(0,324)">
+      <ellipse cx="48" cy="30" rx="30" ry="7" fill="url(#sst-pool)"/>
+      <g transform="translate(48,0)" filter="url(#sst-glow)">
+        <circle r="26" fill="url(#sst-body)"/>
+        <circle class="s2" r="26" stroke-dasharray="3 4"/>
+        <circle class="s" r="20"/>
+        <g clip-path="url(#sst-clip)">
+          <path d="M-15,-6 C-9,-11 0,-9 2,-3 C3,2 -6,4 -12,1 Z" fill="#7cff4f" fill-opacity="0.45"/>
+          <path d="M5,7 C11,4 17,7 16,12 C15,16 7,16 4,12 Z" fill="#7cff4f" fill-opacity="0.45"/>
+        </g>
+      </g>
+      <text class="sst-name" x="92" y="-14">TITAN  ·  METHANE SEAS OVER A WATER OCEAN</text>
+      <text class="sst-find" x="92" y="4">Only other body with stable surface liquid: methane–ethane lakes, tholin haze, deep water ocean.</text>
+      <text class="sst-miss" x="92" y="22">DRAGONFLY, launch 2028, Titan ~2034. Explicitly a prebiotic-chemistry mission.</text>
+    </g>
+    <line class="sst-line" x1="20" y1="362" x2="780" y2="362"/>
+
+    <!-- ROW 5 : VENUS (contested) -->
+    <g transform="translate(0,400)">
+      <ellipse cx="48" cy="30" rx="30" ry="7" fill="url(#sst-pool-amber)"/>
+      <g transform="translate(48,0)" filter="url(#sst-glow)">
+        <circle r="26" fill="url(#sst-body-amber)"/>
+        <circle class="a" r="26"/>
+        <g clip-path="url(#sst-clip)">
+          <path class="a2" d="M-27,-13 L27,-13 M-27,-4 L27,-4 M-27,5 L27,5 M-27,14 L27,14"/>
+        </g>
+        <circle cx="4" cy="-8" r="4.5" fill="none" stroke="#ffb347" stroke-width="1.4"/>
+        <text x="13" y="-14" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#ffb347">?</text>
+      </g>
+      <text class="sst-name-a" x="92" y="-14">VENUS  ·  CONTESTED CLOUD-DECK CLAIM</text>
+      <text class="sst-find" x="92" y="4">~20 ppb phosphine claimed at 55 km in 2020; cut roughly tenfold on reanalysis.</text>
+      <text class="sst-miss" x="92" y="22">DAVINCI ~2031 / Venus Life Finder. Mostly not reproduced; photochemistry unexplained. NOT ACCEPTED.</text>
+    </g>
+
+    <line class="sst-line" x1="20" y1="438" x2="780" y2="438"/>
+    <text class="sst-foot" x="20" y="455">NONE OF THESE IS A DETECTION OF LIFE.</text>
+  </g>
+</svg>

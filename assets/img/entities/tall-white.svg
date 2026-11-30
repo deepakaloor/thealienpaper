@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 300" role="img" aria-labelledby="tall-white-t tall-white-d" preserveAspectRatio="xMidYMid meet">
+  <title id="tall-white-t">The Tall White</title>
+  <desc id="tall-white-d">Field-guide plate of the Tall White type: an extremely tall, gaunt, chalk-pale figure with a very long neck, disproportionately long limbs, large round blue-toned eyes, thin wispy near-white hair and a slightly stooped posture.</desc>
+  <defs>
+    <linearGradient id="tall-white-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="tall-white-pool" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".30"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="tall-white-eye" cx=".36" cy=".3" r=".85">
+      <stop offset="0" stop-color="#35e8ff" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#0e2a38" stop-opacity=".95"/>
+    </radialGradient>
+    <filter id="tall-white-glow" x="-35%" y="-12%" width="170%" height="130%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="tall-white-scan" width="6" height="4" patternUnits="userSpaceOnUse">
+      <rect width="6" height="1" fill="#a855f7" opacity=".06"/>
+    </pattern>
+  </defs>
+  <style>
+    .tw-l{fill:none;stroke:#a855f7;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+    .tw-t{fill:none;stroke:#a855f7;stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round;opacity:.7}
+    .tw-h{fill:none;stroke:#d7e3f0;stroke-width:1;stroke-linecap:round;opacity:.55}
+    .tw-f{fill:url(#tall-white-fill)}
+    .tw-s{fill:url(#tall-white-scan)}
+    .tw-e{fill:url(#tall-white-eye);stroke:#35e8ff;stroke-width:1.1;opacity:.9}
+  </style>
+
+  <ellipse cx="120" cy="268" rx="48" ry="9" fill="url(#tall-white-pool)"/>
+
+  <g filter="url(#tall-white-glow)">
+    <!-- wispy near-white hair -->
+    <path class="tw-h" d="M100 30c2-8 6-13 12-16M108 25c3-7 8-11 14-12M120 22c6 0 11 3 15 9M132 26c4 3 6 7 7 12M97 40c-1-6 0-10 2-14"/>
+    <!-- small head, tilted forward -->
+    <path class="tw-f" d="M119 26c11 0 18 9 18 21 0 13-8 24-19 24s-18-11-18-24c0-12 8-21 19-21z"/>
+    <path class="tw-l" d="M119 26c11 0 18 9 18 21 0 13-8 24-19 24s-18-11-18-24c0-12 8-21 19-21z"/>
+    <!-- large round blue-toned eyes -->
+    <circle class="tw-e" cx="110" cy="45" r="7"/>
+    <circle class="tw-e" cx="129" cy="45" r="7"/>
+    <circle cx="110" cy="45" r="2.6" fill="#08161e"/>
+    <circle cx="129" cy="45" r="2.6" fill="#08161e"/>
+    <path class="tw-t" d="M119 52v6l-2 2M113 64c4 2 9 2 12 0"/>
+    <!-- very long neck, stooped forward -->
+    <path class="tw-l" d="M111 68c-2 12-3 24-1 34M128 68c2 12 3 24 2 34"/>
+    <path class="tw-t" d="M113 82h15M114 94h15"/>
+    <!-- gaunt narrow torso -->
+    <path class="tw-f" d="M110 102h20c9 4 13 12 14 24 2 20 0 44-3 64h-42c-3-20-5-44-3-64 1-12 5-20 14-24z"/>
+    <path class="tw-s" d="M110 102h20c9 4 13 12 14 24 2 20 0 44-3 64h-42c-3-20-5-44-3-64 1-12 5-20 14-24z"/>
+    <path class="tw-l" d="M110 102c-9 4-13 12-14 24-2 20 0 44 3 64M130 102c9 4 13 12 14 24 2 20 0 44-3 64"/>
+    <path class="tw-l" d="M99 190h42"/>
+    <path class="tw-t" d="M120 108v78M99 126c10 4 32 4 42 0M97 148c12 3 34 3 46 0M98 170c12 3 32 3 44 0"/>
+    <!-- disproportionately long thin arms reaching past the hips -->
+    <path class="tw-l" d="M97 110c-6 20-10 44-11 66-1 12 0 22 2 30M143 110c6 20 10 44 11 66 1 12 0 22-2 30"/>
+    <path class="tw-l" d="M88 206l-3 18M88 206l0 20M88 206l4 18M152 206l3 18M152 206l0 20M152 206l-4 18"/>
+    <!-- long thin legs -->
+    <path class="tw-l" d="M108 190c-2 20-3 44-2 68M132 190c2 20 3 44 2 68"/>
+    <path class="tw-l" d="M106 258c-5 2-8 3-8 5h15M134 258c5 2 8 3 8 5h-15"/>
+  </g>
+</svg>

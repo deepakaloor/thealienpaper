@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 300" role="img" aria-labelledby="men-in-black-t men-in-black-d" preserveAspectRatio="xMidYMid meet">
+  <title id="men-in-black-t">The Men in Black</title>
+  <desc id="men-in-black-d">Field-guide plate of the Men in Black: two identical silhouetted figures in dark suits and homburg hats, wearing wraparound dark glasses over blank expressionless faces, standing motionless and unnaturally close together.</desc>
+  <defs>
+    <linearGradient id="men-in-black-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity=".01"/>
+    </linearGradient>
+    <radialGradient id="men-in-black-pool" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".30"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="men-in-black-glow" x="-25%" y="-20%" width="150%" height="140%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="men-in-black-scan" width="6" height="4" patternUnits="userSpaceOnUse">
+      <rect width="6" height="1" fill="#a855f7" opacity=".06"/>
+    </pattern>
+    <g id="men-in-black-figure">
+      <!-- occluding suit mass -->
+      <path class="mb-mass" d="M-24 98C-30 110-31 132-30 154c1 24 3 44 5 60h50c2-16 4-36 5-60 1-22 0-44-6-56z"/>
+      <path class="mb-mass" d="M-16 210h-10l-2 48h14zM16 210h10l2 48h-14z"/>
+      <path class="mb-mass" d="M-15 62v-14c0-8 5-12 15-12s15 4 15 12v14zM-13 60h26v20c0 9-6 14-13 14s-13-5-13-14z"/>
+      <ellipse class="mb-mass" cx="0" cy="63" rx="23" ry="4.5"/>
+      <!-- hat -->
+      <path class="mb-f" d="M-15 62v-14c0-8 5-12 15-12s15 4 15 12v14z"/>
+      <path class="mb-l" d="M-15 62v-14c0-8 5-12 15-12s15 4 15 12v14"/>
+      <path class="mb-t" d="M-8 40c4 4 12 4 16 0M0 36v8"/>
+      <ellipse class="mb-f" cx="0" cy="63" rx="23" ry="4.5"/>
+      <ellipse class="mb-l" cx="0" cy="63" rx="23" ry="4.5"/>
+      <path class="mb-t" d="M-20 61h40"/>
+      <!-- head, blank -->
+      <path class="mb-f" d="M-13 62h26v18c0 9-6 14-13 14s-13-5-13-14z"/>
+      <path class="mb-l" d="M-13 63v17c0 9 6 14 13 14s13-5 13-14V63"/>
+      <!-- wraparound dark glasses -->
+      <rect class="mb-g" x="-14" y="67" width="28" height="9" rx="4.2"/>
+      <path class="mb-t" d="M-9 83h18" opacity=".35"/>
+      <!-- collar and suit -->
+      <path class="mb-l" d="M-9 92l-15 6M9 92l15 6"/>
+      <path class="mb-f" d="M-24 98C-30 110-31 132-30 154c1 24 3 44 5 60h50c2-16 4-36 5-60 1-22 0-44-6-56z"/>
+      <path class="mb-s" d="M-24 98C-30 110-31 132-30 154c1 24 3 44 5 60h50c2-16 4-36 5-60 1-22 0-44-6-56z"/>
+      <path class="mb-l" d="M-24 98C-30 110-31 132-30 154c1 24 3 44 5 60M24 98c6 12 7 34 6 56-1 24-3 44-5 60"/>
+      <path class="mb-l" d="M-25 214h50"/>
+      <!-- lapels and tie -->
+      <path class="mb-l" d="M-9 98L0 122l9-24"/>
+      <path class="mb-t" d="M-9 98l-6 30M9 98l6 30M0 122v46M-3 130h6"/>
+      <path class="mb-t" d="M-4 150h8M-4 172h8"/>
+      <!-- arms held straight at the sides -->
+      <path class="mb-l" d="M-22 104c-4 20-6 44-5 66M22 104c4 20 6 44 5 66"/>
+      <path class="mb-t" d="M-27 172c-2 6-2 10-1 14M27 172c2 6 2 10 1 14"/>
+      <!-- trousers -->
+      <path class="mb-f" d="M-16 214h-10l-2 44h14zM16 214h10l2 44h-14z"/>
+      <path class="mb-l" d="M-26 214l-2 44h14l-2-44M26 214l2 44h-14l2-44"/>
+      <path class="mb-l" d="M-28 258h16M12 258h16"/>
+    </g>
+  </defs>
+  <style>
+    .mb-l{fill:none;stroke:#a855f7;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .mb-t{fill:none;stroke:#a855f7;stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round;opacity:.65}
+    .mb-f{fill:url(#men-in-black-fill)}
+    .mb-s{fill:url(#men-in-black-scan)}
+    .mb-mass{fill:#0a0714;opacity:.92}
+    .mb-g{fill:#0a0714;stroke:#a855f7;stroke-width:1.2}
+  </style>
+
+  <ellipse cx="120" cy="266" rx="74" ry="11" fill="url(#men-in-black-pool)"/>
+
+  <g filter="url(#men-in-black-glow)">
+    <use href="#men-in-black-figure" x="144" y="4" opacity=".92"/>
+    <use href="#men-in-black-figure" x="98" y="0"/>
+  </g>
+</svg>

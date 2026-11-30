@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 300" role="img" aria-labelledby="ummite-t ummite-d" preserveAspectRatio="xMidYMid meet">
+  <title id="ummite-t">Ummite</title>
+  <desc id="ummite-d">An ordinary standing human figure in plain clothing with a blank featureless face, surrounded by floating typed letter sheets and the Ummo sigil.</desc>
+  <defs>
+    <linearGradient id="ummite-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ummite-paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#35e8ff" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#35e8ff" stop-opacity=".02"/>
+    </linearGradient>
+    <radialGradient id="ummite-pool" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="ummite-glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="ummite-cyanglow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="1.6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .um-s{fill:none;stroke:#a855f7;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+    .um-m{fill:none;stroke:#a855f7;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round;opacity:.75}
+    .um-t{fill:none;stroke:#a855f7;stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round;opacity:.4}
+    .um-f{fill:url(#ummite-fill)}
+    .um-c{fill:none;stroke:#35e8ff;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round;opacity:.85}
+    .um-ct{fill:none;stroke:#35e8ff;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;opacity:.5}
+    .um-sig{fill:none;stroke:#35e8ff;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round;opacity:.2}
+    .um-pg{fill:url(#ummite-paper)}
+  </style>
+
+  <ellipse cx="120" cy="264" rx="58" ry="11" fill="url(#ummite-pool)"/>
+
+  <!-- large faint Ummo sigil behind -->
+  <g class="um-sig">
+    <path d="M62 108v104M178 108v104"/>
+    <path d="M62 172c26-38 90-38 116 0"/>
+    <path d="M62 130h116"/>
+  </g>
+
+  <g filter="url(#ummite-glow)">
+    <!-- head, blank face -->
+    <g class="um-s">
+      <ellipse class="um-f" cx="120" cy="70" rx="17" ry="20"/>
+      <ellipse cx="120" cy="70" rx="17" ry="20"/>
+      <path d="M112 89v9M128 89v9"/>
+    </g>
+    <ellipse class="um-t" cx="120" cy="70" rx="11" ry="13" stroke-dasharray="3 5"/>
+
+    <!-- plain jacket and shirt -->
+    <g class="um-s">
+      <path class="um-f" d="M112 96c-16 3-24 10-24 22v62h64v-62c0-12-8-19-24-22z"/>
+      <path d="M112 96c-16 3-24 10-24 22v62h64v-62c0-12-8-19-24-22z"/>
+      <path d="M112 96l8 14 8-14"/>
+      <path d="M112 96l-6 20 14 8M128 96l6 20-14 8"/>
+    </g>
+    <g class="um-m">
+      <path d="M120 132v48"/>
+      <path d="M88 180h64"/>
+      <path d="M97 122v56M143 122v56"/>
+    </g>
+    <circle cx="120" cy="142" r="1.6" fill="#a855f7" opacity=".7"/>
+    <circle cx="120" cy="158" r="1.6" fill="#a855f7" opacity=".7"/>
+
+    <!-- arms at sides -->
+    <g class="um-s">
+      <path d="M90 120l-6 34 3 30"/>
+      <path d="M150 120l6 34-3 30"/>
+      <path d="M87 184c-4 3-4 8 0 10 3 2 6 0 6-4M153 184c4 3 4 8 0 10-3 2-6 0-6-4"/>
+    </g>
+
+    <!-- plain trousers -->
+    <g class="um-s">
+      <path class="um-f" d="M90 180h60l-5 70h-19l-4-46-4 46H95z"/>
+      <path d="M90 180h60l-5 70h-19l-4-46-4 46H95z"/>
+      <path d="M92 250h20v6H90zM128 250h20v6h-22z"/>
+    </g>
+    <path class="um-t" d="M104 192v54M137 192v54"/>
+  </g>
+
+  <!-- floating typed letter sheets -->
+  <g filter="url(#ummite-cyanglow)">
+    <g transform="rotate(-13 52 96)">
+      <rect class="um-pg" x="31" y="72" width="42" height="52" rx="2"/>
+      <rect class="um-c" x="31" y="72" width="42" height="52" rx="2"/>
+      <g class="um-ct"><path d="M37 84h30M37 92h30M37 100h24M37 108h30M37 116h18"/></g>
+    </g>
+    <g transform="rotate(11 190 70)">
+      <rect class="um-pg" x="169" y="46" width="42" height="52" rx="2"/>
+      <rect class="um-c" x="169" y="46" width="42" height="52" rx="2"/>
+      <g class="um-ct"><path d="M175 68h30M175 76h30M175 84h20M175 92h28"/></g>
+      <!-- small crisp Ummo sigil on the sheet -->
+      <g class="um-c">
+        <path d="M182 52v11M198 52v11M182 60c5-7 11-7 16 0M182 55h16"/>
+      </g>
+    </g>
+    <g transform="rotate(-8 196 202)">
+      <rect class="um-pg" x="177" y="178" width="38" height="48" rx="2"/>
+      <rect class="um-c" x="177" y="178" width="38" height="48" rx="2"/>
+      <g class="um-ct"><path d="M183 188h26M183 196h26M183 204h16M183 212h26"/></g>
+    </g>
+    <g transform="rotate(15 44 214)">
+      <rect class="um-pg" x="25" y="190" width="38" height="48" rx="2"/>
+      <rect class="um-c" x="25" y="190" width="38" height="48" rx="2"/>
+      <g class="um-ct"><path d="M31 200h26M31 208h26M31 216h14M31 224h26"/></g>
+    </g>
+  </g>
+</svg>

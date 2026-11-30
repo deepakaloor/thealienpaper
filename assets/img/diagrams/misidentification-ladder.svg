@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 896 470" role="img" aria-labelledby="ml-t ml-d" preserveAspectRatio="xMidYMid meet">
+  <title id="ml-t">What UAP reports actually turn out to be</title>
+  <desc id="ml-d">A chart of AARO's FY2025 resolutions. Of 370 cases resolved, 238 were satellite flaring; the remaining 132 are attributed to balloons, drones, aircraft, birds, one rocket launch and one jet pack, with no per-category counts published. Below, the dominant failure modes are listed in the order of frequency given by the case literature, and 191 further cases were archived for insufficient data.</desc>
+
+  <defs>
+    <linearGradient id="ml-bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7cff4f" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#7cff4f" stop-opacity="0.12"/>
+    </linearGradient>
+    <pattern id="ml-hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#5d7189" stroke-width="2.4" stroke-opacity="0.55"/>
+    </pattern>
+    <filter id="ml-glow" x="-10%" y="-60%" width="120%" height="220%">
+      <feGaussianBlur stdDeviation="2.6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .ml text { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .ml-title { font-size: 14px; letter-spacing: 0.18em; fill: #7cff4f; }
+    .ml-sub   { font-size: 11px; letter-spacing: 0.10em; fill: #5d7189; }
+    .ml-sec   { font-size: 12px; letter-spacing: 0.12em; fill: #35e8ff; }
+    .ml-in    { font-size: 12px; letter-spacing: 0.12em; fill: #d7e3f0; }
+    .ml-ax    { font-size: 10.5px; letter-spacing: 0.06em; fill: #5d7189; }
+    .ml-pill  { font-size: 12px; letter-spacing: 0.10em; fill: #93a6bd; }
+    .ml-rank  { font-size: 11px; letter-spacing: 0.03em; fill: #93a6bd; }
+    .ml-amber { font-size: 12px; letter-spacing: 0.12em; fill: #ffb347; }
+    .ml-cap   { font-size: 11px; letter-spacing: 0.03em; fill: #5d7189; }
+    .ml-rule  { stroke: #7cff4f; stroke-opacity: 0.10; stroke-width: 1; }
+    .ml-grid  { stroke: #93a6bd; stroke-opacity: 0.16; stroke-width: 1; }
+  </style>
+
+  <g class="ml">
+    <text class="ml-title" x="20" y="26">WHAT UAP REPORTS TURN OUT TO BE</text>
+    <text class="ml-sub" x="20" y="44">AARO FY2025 CONSOLIDATED REPORT  ·  370 CASES RESOLVED, 2 JUN 2024 – 30 MAY 2025</text>
+    <line class="ml-rule" x1="20" y1="54" x2="780" y2="54"/>
+
+    <!-- ===== 1 : THE ONE PUBLISHED COUNT ===== -->
+    <text class="ml-sec" x="20" y="74">1  ·  THE ONE CAUSE WITH A PUBLISHED COUNT</text>
+
+    <g class="ml-ax">
+      <text x="20"  y="90">0</text>
+      <text x="210" y="90" text-anchor="middle">25%</text>
+      <text x="400" y="90" text-anchor="middle">50%</text>
+      <text x="590" y="90" text-anchor="middle">75%</text>
+      <text x="780" y="90" text-anchor="end">100% OF THE 370</text>
+    </g>
+    <g class="ml-grid">
+      <line x1="210" y1="96" x2="210" y2="134"/>
+      <line x1="400" y1="96" x2="400" y2="134"/>
+      <line x1="590" y1="96" x2="590" y2="134"/>
+    </g>
+
+    <rect x="509" y="96" width="271" height="34" fill="url(#ml-hatch)" fill-opacity="0.5"/>
+    <rect x="509" y="96" width="271" height="34" fill="none" stroke="#5d7189" stroke-width="1.2" stroke-dasharray="6 4"/>
+    <g filter="url(#ml-glow)">
+      <rect x="20" y="96" width="489" height="34" fill="url(#ml-bar)" stroke="#7cff4f" stroke-width="1.6"/>
+    </g>
+    <text class="ml-in" x="32" y="118">SATELLITE FLARING  ·  238 OF 370  ·  64%</text>
+    <text class="ml-in" x="521" y="118" fill="#93a6bd">THE OTHER 132  ·  36%</text>
+
+    <!-- ===== 2 : THE UNCOUNTED REMAINDER ===== -->
+    <text class="ml-sec" x="20" y="156">2  ·  WHAT THOSE 132 WERE — CAUSES NAMED, COUNTS NOT PUBLISHED</text>
+
+    <g fill="none" stroke="#5d7189" stroke-width="1.2" stroke-opacity="0.8">
+      <rect x="20"  y="166" width="240" height="26" rx="13"/>
+      <rect x="280" y="166" width="240" height="26" rx="13"/>
+      <rect x="540" y="166" width="240" height="26" rx="13"/>
+      <rect x="20"  y="200" width="240" height="26" rx="13"/>
+      <rect x="280" y="200" width="240" height="26" rx="13"/>
+      <rect x="540" y="200" width="240" height="26" rx="13"/>
+    </g>
+    <g class="ml-pill" text-anchor="middle">
+      <text x="140" y="184">BALLOONS</text>
+      <text x="400" y="184">DRONES / UAS</text>
+      <text x="660" y="184">AIRCRAFT</text>
+      <text x="140" y="218">BIRDS</text>
+      <text x="400" y="218">1 ROCKET LAUNCH</text>
+      <text x="660" y="218">1 MANNED JET PACK</text>
+    </g>
+    <text class="ml-cap" x="20" y="242">Listed alphabetically. AARO gives no totals for these, so nothing here is ranked — inventing percentages would be fiction.</text>
+
+    <!-- ===== 3 : RANKED FAILURE MODES ===== -->
+    <text class="ml-sec" x="20" y="266">3  ·  THE DOMINANT FAILURE MODES, IN ORDER OF FREQUENCY</text>
+
+    <g class="ml-rank">
+      <text x="20" y="286"><tspan fill="#7cff4f">1  PARALLAX AND RANGE AMBIGUITY</tspan>  —  the commonest generator of "impossible" speed</text>
+      <text x="20" y="304"><tspan fill="#7cff4f">2  SENSOR ARTEFACTS</tspan>  —  infrared glare, gimbal roll, radar split images, ducting</text>
+      <text x="20" y="322"><tspan fill="#7cff4f">3  ASTRONOMICAL MISIDENTIFICATION</tspan>  —  Venus, Jupiter, Sirius, meteors, satellites</text>
+      <text x="20" y="340"><tspan fill="#ffb347">4  MILITARY ACTIVITY, DENIED THEN ADMITTED</tspan>  —  test programmes, flare drops, balloons</text>
+      <text x="20" y="358"><tspan fill="#ffb347">5  TESTIMONIAL DRIFT</tspan>  —  accounts grow more dramatic across decades of retelling</text>
+      <text x="20" y="376"><tspan fill="#ffb347">6  HYPNOSIS-INDUCED CONFABULATION</tspan>  —  the source of most of the abduction literature</text>
+    </g>
+
+    <!-- ===== RESIDUAL ===== -->
+    <rect x="20" y="388" width="760" height="38" rx="3" fill="#ffb347" fill-opacity="0.06" stroke="#ffb347" stroke-width="1.3"/>
+    <text class="ml-amber" x="34" y="406">191 FURTHER CASES ARCHIVED — NOT ENOUGH DATA TO RESOLVE THEM EITHER WAY</text>
+    <text class="ml-cap" x="34" y="420" fill="#ffb347" fill-opacity="0.85">The residue measures missing information, not strangeness. It is not a count of anomalies.</text>
+
+    <text class="ml-cap" x="20" y="444">AARO FY2025 Consolidated Annual Report, released July 2026: 319 new reports, 370 resolutions in period, 1,870 total holdings.</text>
+    <text class="ml-cap" x="20" y="460">Every resolved case was attributed to a conventional cause. No verifiable evidence of extraterrestrial technology was found.</text>
+  </g>
+</svg>

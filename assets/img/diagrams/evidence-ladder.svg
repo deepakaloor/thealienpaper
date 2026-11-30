@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 839 485" role="img"
+     aria-labelledby="evidence-ladder-t evidence-ladder-d" preserveAspectRatio="xMidYMid meet">
+  <title id="evidence-ladder-t">The evidence ladder</title>
+  <desc id="evidence-ladder-d">A seven-rung ladder ranking evidence from strongest to weakest: instrumented multi-sensor data, contemporaneous documentation, multiple independent witnesses, single-witness testimony, second-hand testimony, anonymous claim, and uncorroborated document of unknown provenance. Rungs are graded green through amber to red, with named cases marked and Roswell bracketed across rungs four to seven.</desc>
+
+  <defs>
+    <filter id="evidence-ladder-glow" x="-10%" y="-30%" width="120%" height="160%">
+      <feGaussianBlur stdDeviation="1.8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .el-hd   { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:14px; letter-spacing:0.14em; fill:#7cff4f; }
+    .el-sub  { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:12px; letter-spacing:0.02em; fill:#93a6bd; }
+    .el-num  { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:16px; letter-spacing:0.02em; }
+    .el-name { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:14px; letter-spacing:0.14em; fill:#d7e3f0; }
+    .el-def  { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:11.5px; letter-spacing:0.02em; fill:#93a6bd; }
+    .el-case { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:11.5px; letter-spacing:0.04em; }
+    .el-edge { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:11.5px; letter-spacing:0.12em; }
+    .el-foot { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:12px; letter-spacing:0.02em; fill:#5d7189; }
+    .el-rule { stroke:#93a6bd; stroke-width:1; opacity:0.22; }
+  </style>
+
+  <text class="el-hd"  x="20" y="26">FIG. 04 · THE EVIDENCE LADDER</text>
+  <text class="el-sub" x="20" y="46">Every claim on this site is placed on a rung before it is described.</text>
+  <text class="el-edge" x="780" y="46" text-anchor="end" fill="#7cff4f">STRONGEST</text>
+
+  <g filter="url(#evidence-ladder-glow)">
+    <rect x="48" y="58"  width="6" height="46" fill="#7cff4f"/>
+    <rect x="48" y="110" width="6" height="46" fill="#b6f24a"/>
+    <rect x="48" y="162" width="6" height="46" fill="#e0e84a"/>
+    <rect x="48" y="214" width="6" height="46" fill="#ffb347"/>
+    <rect x="48" y="266" width="6" height="46" fill="#ff9a3c"/>
+    <rect x="48" y="318" width="6" height="46" fill="#ff6a4a"/>
+    <rect x="48" y="370" width="6" height="46" fill="#ff3b5c"/>
+  </g>
+
+  <rect x="60" y="58"  width="640" height="46" rx="3" fill="#7cff4f" fill-opacity="0.07" stroke="#7cff4f" stroke-opacity="0.45"/>
+  <rect x="60" y="110" width="640" height="46" rx="3" fill="#b6f24a" fill-opacity="0.07" stroke="#b6f24a" stroke-opacity="0.45"/>
+  <rect x="60" y="162" width="640" height="46" rx="3" fill="#e0e84a" fill-opacity="0.07" stroke="#e0e84a" stroke-opacity="0.45"/>
+  <rect x="60" y="214" width="640" height="46" rx="3" fill="#ffb347" fill-opacity="0.07" stroke="#ffb347" stroke-opacity="0.45"/>
+  <rect x="60" y="266" width="640" height="46" rx="3" fill="#ff9a3c" fill-opacity="0.07" stroke="#ff9a3c" stroke-opacity="0.45"/>
+  <rect x="60" y="318" width="640" height="46" rx="3" fill="#ff6a4a" fill-opacity="0.07" stroke="#ff6a4a" stroke-opacity="0.45"/>
+  <rect x="60" y="370" width="640" height="46" rx="3" fill="#ff3b5c" fill-opacity="0.07" stroke="#ff3b5c" stroke-opacity="0.45"/>
+
+  <text class="el-num" x="38" y="86"  text-anchor="middle" fill="#7cff4f">1</text>
+  <text class="el-num" x="38" y="138" text-anchor="middle" fill="#b6f24a">2</text>
+  <text class="el-num" x="38" y="190" text-anchor="middle" fill="#e0e84a">3</text>
+  <text class="el-num" x="38" y="242" text-anchor="middle" fill="#ffb347">4</text>
+  <text class="el-num" x="38" y="294" text-anchor="middle" fill="#ff9a3c">5</text>
+  <text class="el-num" x="38" y="346" text-anchor="middle" fill="#ff6a4a">6</text>
+  <text class="el-num" x="38" y="398" text-anchor="middle" fill="#ff3b5c">7</text>
+
+  <text class="el-name" x="74" y="80">INSTRUMENTED MULTI-SENSOR DATA</text>
+  <text class="el-case" x="690" y="80" text-anchor="end" fill="#7cff4f">almost nothing qualifies</text>
+  <text class="el-def"  x="74" y="97">Calibrated instruments of different types recording the same event independently.</text>
+
+  <text class="el-name" x="74" y="132">CONTEMPORANEOUS DOCUMENTATION</text>
+  <text class="el-case" x="690" y="132" text-anchor="end" fill="#b6f24a">Trans-en-Provence 1981</text>
+  <text class="el-def"  x="74" y="149">Made at the time by an observer with no stake. Blue Book cards and GEIPAN dossiers sit here.</text>
+
+  <text class="el-name" x="74" y="184">MULTIPLE INDEPENDENT WITNESSES</text>
+  <text class="el-case" x="690" y="184" text-anchor="end" fill="#e0e84a">Phoenix Lights 1997</text>
+  <text class="el-def"  x="74" y="201">Good for establishing that something was seen; weak for establishing what it was.</text>
+
+  <text class="el-name" x="74" y="236">SINGLE-WITNESS TESTIMONY</text>
+  <text class="el-case" x="690" y="236" text-anchor="end" fill="#ffb347">Socorro 1964</text>
+  <text class="el-def"  x="74" y="253">One person, however competent — and still among the strongest cases in the whole file.</text>
+
+  <text class="el-name" x="74" y="288">SECOND-HAND TESTIMONY</text>
+  <text class="el-case" x="690" y="288" text-anchor="end" fill="#ff9a3c">2023 crash-retrieval testimony</text>
+  <text class="el-def"  x="74" y="305">Someone reporting what they were told by someone else.</text>
+
+  <text class="el-name" x="74" y="340">ANONYMOUS CLAIM</text>
+  <text class="el-def"  x="74" y="357">It can motivate an investigation. It cannot support a conclusion.</text>
+
+  <text class="el-name" x="74" y="392">UNCORROBORATED DOCUMENT, UNKNOWN PROVENANCE</text>
+  <text class="el-def"  x="74" y="409">Majestic-12: arrived anonymously on film, fails on signature, typography and markings.</text>
+
+  <!-- Roswell bracket across rungs 4-7 -->
+  <path d="M716,216 L736,216 L736,414 L716,414" fill="none" stroke="#ffb347" stroke-width="1.3" opacity="0.75"/>
+  <text class="el-edge" x="758" y="315" text-anchor="middle" fill="#ffb347" transform="rotate(-90 758 315)">ROSWELL RESTS HERE</text>
+
+  <text class="el-edge" x="700" y="434" text-anchor="end" fill="#ff3b5c">WEAKEST</text>
+  <line class="el-rule" x1="20" y1="444" x2="780" y2="444"/>
+  <text class="el-foot" x="20" y="462">A famous case is not a strong case, and quantity does not substitute for quality: ten thousand</text>
+  <text class="el-foot" x="20" y="476">rung-five reports do not add up to one rung-one measurement.</text>
+</svg>

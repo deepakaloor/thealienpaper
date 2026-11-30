@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UFO Audio and Video: The Real Recordings and Where to Find Them | The Alien Paper</title>
+<meta name="description" content="The Navy videos released by the Pentagon, the Halt tape, the Blue Book film, the GEIPAN and MoD archives, and an interactive sonification of the Wow! signal, each linked to the archive that holds the original.">
+<meta name="theme-color" content="#02040a">
+<link rel="canonical" href="https://thealienpaper.com/media.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Alien Paper">
+<meta property="og:title" content="The Recordings, and What They Actually Show">
+<meta property="og:description" content="The Navy videos released by the Pentagon, the Halt tape, the Blue Book film, the GEIPAN and MoD archives, and an interactive sonification of the Wow! signal, each linked to the archive that holds the original.">
+<meta property="og:url" content="https://thealienpaper.com/media.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://thealienpaper.com/assets/img/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://thealienpaper.com/assets/img/og-cover.png">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/orbitron-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/space-grotesk-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/jetbrains-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/core.css">
+<link rel="stylesheet" href="assets/css/components.css">
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Alien Paper","item":"https://thealienpaper.com/"},{"@type":"ListItem","position":2,"name":"Audio and video","item":"https://thealienpaper.com/media.html"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CollectionPage","name":"UFO Audio and Video: The Real Recordings and Where to Find Them","headline":"UFO Audio and Video: The Real Recordings and Where to Find Them","description":"The Navy videos released by the Pentagon, the Halt tape, the Blue Book film, the GEIPAN and MoD archives, and an interactive sonification of the Wow! signal, each linked to the archive that holds the original.","url":"https://thealienpaper.com/media.html","inLanguage":"en","dateModified":"2026-11-30","datePublished":"2026-08-01","publisher":{"@type":"Organization","name":"The Alien Paper","url":"https://thealienpaper.com/","logo":"https://thealienpaper.com/assets/img/og-cover.png"},"isPartOf":{"@type":"WebSite","name":"The Alien Paper","url":"https://thealienpaper.com/"},"license":"https://thealienpaper.com/about.html"}
+</script>
+</head>
+<body>
+
+<!-- ============ BOOT ============ -->
+<div id="uplink">
+  <div class="uplink-core">
+    <div class="uplink-sigil">
+      <svg viewBox="0 0 100 100" aria-hidden="true">
+        <circle class="spin-a" cx="50" cy="50" r="46" stroke-dasharray="10 6"></circle>
+        <circle class="spin-b" cx="50" cy="50" r="34" stroke-dasharray="3 9"></circle>
+        <circle class="pulse" cx="50" cy="50" r="18"></circle>
+        <path d="M50 14v14M50 72v14M14 50h14M72 50h14"></path>
+        <polygon points="50,38 62,58 38,58"></polygon>
+      </svg>
+    </div>
+    <div class="uplink-label">INITIALISING RECEIVER</div>
+    <div class="uplink-bar"><div class="uplink-fill"></div></div>
+    <div class="uplink-pct"><span>DEEP SPACE NETWORK</span><span id="uplink-pct">000%</span></div>
+  </div>
+</div>
+
+<div id="progress"></div>
+<canvas id="cosmos" aria-hidden="true"></canvas>
+<div class="atmos atmos-wash" aria-hidden="true"></div>
+<div class="atmos atmos-sweep" aria-hidden="true"></div>
+<div class="atmos atmos-scan" aria-hidden="true"></div>
+<div class="atmos atmos-grain" aria-hidden="true"></div>
+<div class="atmos atmos-vig" aria-hidden="true"></div>
+<div class="atmos atmos-hud" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="index.html" aria-label="The Alien Paper, home">
+      <span class="brand-mark">
+        <svg viewBox="0 0 40 40" aria-hidden="true">
+          <ellipse cx="20" cy="23" rx="17" ry="5.5"></ellipse>
+          <path d="M9 21c1.5-6 5.6-9.5 11-9.5S29.5 15 31 21"></path>
+          <circle cx="20" cy="30.5" r="1.4"></circle>
+          <path d="M20 32.5v4M13 31l-2.5 3M27 31l2.5 3"></path>
+        </svg>
+      </span>
+      <span class="brand-txt"><b>THE ALIEN PAPER</b><span>Archive &middot; Est. 2026</span></span>
+    </a>
+
+    <nav class="nav-links" aria-label="Primary">
+      <a class="nav-link" href="sightings.html">Sightings</a>
+      <a class="nav-link" href="hotspots.html">Places</a>
+      <a class="nav-link" href="phenomena.html">Phenomena</a>
+      <a class="nav-link" href="species.html">Entities</a>
+      <a class="nav-link" href="declassified.html">Files</a>
+      <a class="nav-link" href="science.html">Science</a>
+      <a class="nav-link" href="tools.html">Tools</a>
+    </nav>
+
+    <div class="nav-tools">
+      <button class="ask-btn" id="ask-open" aria-label="Ask the archive anything">
+      <svg viewBox="0 0 40 44" aria-hidden="true">
+        <path class="ask-head" d="M20 3c8.6 0 13.6 6.2 13.6 14.6 0 9.6-6.6 22-13.6 22S6.4 27.2 6.4 17.6C6.4 9.2 11.4 3 20 3z"/>
+        <ellipse class="ask-eye" cx="13.6" cy="18.4" rx="4.1" ry="5.6" transform="rotate(-20 13.6 18.4)"/>
+        <ellipse class="ask-eye" cx="26.4" cy="18.4" rx="4.1" ry="5.6" transform="rotate(20 26.4 18.4)"/>
+        <path class="ask-mouth" d="M17 29.5q3 2 6 0"/>
+      </svg>
+      <span class="ask-pulse" aria-hidden="true"></span>
+    </button>
+      <a class="nav-cta" href="support.html">Buy a coffee</a>
+      <button class="nav-burger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer">
+  <div class="drawer-inner">
+    <a href="index.html"><i>01</i> Home</a>
+    <a href="sightings.html"><i>02</i> Sightings</a>
+    <a href="map.html"><i>03</i> Sightings map</a>
+    <a href="hotspots.html"><i>04</i> Hotspots and places</a>
+    <a href="area51.html"><i>05</i> Area 51</a>
+    <a href="phenomena.html"><i>06</i> Phenomena catalogue</a>
+    <a href="species.html"><i>07</i> Entity catalogue</a>
+    <a href="history.html"><i>08</i> History</a>
+    <a href="ancients.html"><i>09</i> Ancient astronauts</a>
+    <a href="declassified.html"><i>10</i> Declassified files</a>
+    <a href="media.html"><i>11</i> Audio and video</a>
+    <a href="institutions.html"><i>12</i> Institutions</a>
+    <a href="beliefs.html"><i>13</i> Beliefs and religion</a>
+    <a href="culture.html"><i>14</i> Aliens in culture</a>
+    <a href="science.html"><i>15</i> The science</a>
+    <a href="skepticism.html"><i>16</i> How to check</a>
+    <a href="tools.html"><i>17</i> Interactive tools</a>
+    <a href="news.html"><i>18</i> Latest news</a>
+    <a href="library.html"><i>19</i> Library and sources</a>
+    <a href="guestbook.html"><i>20</i> Guestbook</a>
+    <a href="glossary.html"><i>21</i> Glossary</a>
+    <a href="about.html"><i>22</i> About and method</a>
+    <a href="support.html"><i>23</i> Buy us a coffee</a>
+  </div>
+</div>
+
+<main class="page">
+
+<section class="phero">
+  <div class="shell">
+    <div class="crumb"><a href="index.html">Archive</a> / <span>Audio and video</span></div>
+    <span class="kicker is-plasma">Section 08</span>
+    <h1 data-split>What has actually been recorded</h1>
+    <p class="lede">The recordings that get cited most often, what each one really shows, and where the original lives. We link out to the holding archive rather than reposting the files, so you always land on the source and can check the provenance yourself.</p>
+    <div class="phero-meta"><span>Items <b>14</b></span><span>Hosted here <b>None</b></span><span>Linked to source <b>All</b></span></div>
+  </div>
+</section>
+
+<section class="band-sm">
+  <div class="shell-narrow">
+    <div class="tool" data-rise>
+      <div class="tool-head">
+        <div>
+          <h2>Hear the Wow! signal</h2>
+          <p>On 15 August 1977 the Big Ear telescope in Ohio recorded a 72 second narrowband burst near the
+          hydrogen line. The astronomer on duty circled the printout and wrote Wow! beside it. It has never
+          repeated. There is no audio recording of it, because it was a chart of signal strength, not sound.
+          What you can do is play the numbers.</p>
+        </div>
+        <span class="badge b-science">Sonification</span>
+      </div>
+
+      <div class="wave" aria-hidden="true"></div>
+      <div class="play-row">
+        <button class="play-btn" data-sonify="wow" aria-label="Play the Wow signal sonification">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l14 8-14 8z"/></svg>
+        </button>
+        <span class="play-lab">6 E Q U J 5 &middot; twelve samples, ten seconds each</span>
+      </div>
+
+      <div class="note" style="margin-top:1.3rem">Each bar is one ten second sample from channel two.
+      The characters 6EQUJ5 are a compact way of writing intensity above the background noise, running
+      through digits and then into letters as the value climbs. U is the peak, roughly thirty times
+      background. Pitch here rises with intensity. This is a rendering of a data series, not a recording
+      of anything, and no part of it is a sound anyone heard in 1977.
+      <span class="credit">Sequence from the Big Ear survey printout, Ohio State University Radio Observatory,
+      15 August 1977. Sonification made for this page.
+      <a href="https://www.seti.org/" target="_blank" rel="noopener">Background at seti.org</a></span></div>
+    </div>
+  </div>
+</section>
+
+<hr class="rule">
+
+<section class="band">
+  <div class="shell">
+    <div class="shead">
+      <span class="kicker is-plasma">The footage</span>
+      <h2 data-decode>Video that governments released themselves</h2>
+      <p>These exist, they are authentic, and their authenticity is the least interesting thing about them.
+      What they show is the argument.</p>
+    </div>
+
+    <div class="grid g-auto-lg" data-stagger="0.06">
+      <article class="media-card" data-rise>
+        <div style="display:flex;justify-content:space-between;gap:1rem;align-items:flex-start;margin-bottom:.7rem">
+          <h3 style="font-size:1.12rem">FLIR1, the Tic Tac video</h3>
+          <span class="badge b-official">Released by DoD</span>
+        </div>
+        <p style="font-size:.88rem;color:var(--ink-soft);line-height:1.68">Recorded in November 2004 by an F/A-18 from the USS Nimitz off Baja California, and formally released by the Department of Defense in April 2020. It sits alongside radar operator testimony from the USS Princeton and the account of Commander David Fravor, who saw the object with his own eyes before the pod locked on.</p>
+        <p style="font-size:.85rem;color:var(--ink-dim);line-height:1.66;margin-top:.7rem"><b style="color:var(--plasma)">What it shows:</b> An object being tracked by a targeting pod, and a lock break at the end. The extraordinary acceleration figures that circulate with this clip come from eyewitness impression, not from anything measured on the tape.</p>
+        <p style="margin-top:.9rem"><a class="link" href="https://www.aaro.mil/" target="_blank" rel="noopener">Go to the holding archive</a></p>
+        <span class="credit">US Department of Defense, released April 2020. Public domain as a work of the US federal government.</span>
+      </article>
+      <article class="media-card" data-rise>
+        <div style="display:flex;justify-content:space-between;gap:1rem;align-items:flex-start;margin-bottom:.7rem">
+          <h3 style="font-size:1.12rem">GIMBAL</h3>
+          <span class="badge b-official">Released by DoD</span>
+        </div>
+        <p style="font-size:.88rem;color:var(--ink-soft);line-height:1.68">Recorded in January 2015 off the eastern seaboard. Released with FLIR1 and GO FAST. Famous for the moment the object appears to rotate, and for the crew audio reacting to it.</p>
+        <p style="font-size:.85rem;color:var(--ink-dim);line-height:1.66;margin-top:.7rem"><b style="color:var(--plasma)">What it shows:</b> Careful reanalysis attributes the apparent rotation to the targeting pod gimbal itself as it tracks across its own axis, a known artefact. That does not identify the object, but it does remove the single most cited piece of anomalous behaviour.</p>
+        <p style="margin-top:.9rem"><a class="link" href="https://www.aaro.mil/" target="_blank" rel="noopener">Go to the holding archive</a></p>
+        <span class="credit">US Department of Defense, released April 2020. Public domain.</span>
+      </article>
+      <article class="media-card" data-rise>
+        <div style="display:flex;justify-content:space-between;gap:1rem;align-items:flex-start;margin-bottom:.7rem">
+          <h3 style="font-size:1.12rem">GO FAST</h3>
+          <span class="badge b-solved">Released by DoD</span>
+        </div>
+        <p style="font-size:.88rem;color:var(--ink-soft);line-height:1.68">Recorded in January 2015. Widely presented as an object skimming just above the ocean at enormous speed.</p>
+        <p style="font-size:.85rem;color:var(--ink-dim);line-height:1.66;margin-top:.7rem"><b style="color:var(--plasma)">What it shows:</b> Working through the pod geometry displayed on screen gives a very different answer: an object at around 13,000 feet moving at perhaps 40 miles per hour. The illusion of speed comes from the parallax of a fast aircraft, not from the object.</p>
+        <p style="margin-top:.9rem"><a class="link" href="https://www.aaro.mil/" target="_blank" rel="noopener">Go to the holding archive</a></p>
+        <span class="credit">US Department of Defense, released April 2020. Public domain.</span>
+      </article>
+      <article class="media-card" data-rise>
+        <div style="display:flex;justify-content:space-between;gap:1rem;align-items:flex-start;margin-bottom:.7rem">
+          <h3 style="font-size:1.12rem">The Aguadilla thermal footage</h3>
+          <span class="badge b-official">Agency footage</span>
+        </div>
+        <p style="font-size:.88rem;color:var(--ink-soft);line-height:1.68">Recorded in April 2013 by a US Customs and Border Protection aircraft over Puerto Rico. An object crosses land and sea and appears to enter the water, then to split.</p>
+        <p style="font-size:.85rem;color:var(--ink-dim);line-height:1.66;margin-top:.7rem"><b style="color:var(--plasma)">What it shows:</b> A scientific coalition analysis argued for anomalous performance. A detailed rebuttal argues for a pair of wedding lanterns and a parallax effect. Neither has closed it, and it is one of the better arguments still genuinely running.</p>
+        <p style="margin-top:.9rem"><a class="link" href="https://www.theblackvault.com/" target="_blank" rel="noopener">Go to the holding archive</a></p>
+        <span class="credit">US Customs and Border Protection, obtained through FOIA. Analyses by the Scientific Coalition for UAP Studies and by independent researchers.</span>
+      </article>
+      <article class="media-card" data-rise>
+        <div style="display:flex;justify-content:space-between;gap:1rem;align-items:flex-start;margin-bottom:.7rem">
+          <h3 style="font-size:1.12rem">The Gulf of Oman "cold orbs", 2021</h3>
+          <span class="badge b-open">Released via PURSUE</span>
+        </div>
+        <p style="font-size:.88rem;color:var(--ink-soft);line-height:1.68">Six videos in the fifth PURSUE release, from a Special Operations AC-130J gunship during a live-fire exercise over the Gulf of Oman on 8 September 2021. The accompanying intelligence report records about 25 sightings of small objects, estimated at around 1.2 metres across, that appeared cold on infrared.</p>
+        <p style="font-size:.85rem;color:var(--ink-dim);line-height:1.66;margin-top:.7rem"><b style="color:var(--plasma)">What it shows:</b> Small dark objects moving erratically against the sea. AARO lists the case as unresolved, which in its usage means not enough data to decide. The report and the footage together are among the better documented military observations released so far, and still well short of what an identification either way would need.</p>
+        <p style="margin-top:.9rem"><a class="link" href="https://www.war.gov/ufo/" target="_blank" rel="noopener">Go to the holding archive</a></p>
+        <span class="credit">US Department of War, PURSUE release 5, 7 August 2026. Public domain as a work of the US federal government.</span>
+      </article>
+      <article class="media-card" data-rise>
+        <div style="display:flex;justify-content:space-between;gap:1rem;align-items:flex-start;margin-bottom:.7rem">
+          <h3 style="font-size:1.12rem">The Tremonton film, 1952</h3>
+          <span class="badge b-official">Released via PURSUE</span>
+        </div>
+        <p style="font-size:.88rem;color:var(--ink-soft);line-height:1.68">Filmed near Tremonton, Utah, on 2 July 1952 by Navy Chief Warrant Officer Delbert C. Newhouse, who submitted it to the Air Force. It shows a group of bright objects against the sky. The digitised film and its Project Blue Book file were published in the sixth PURSUE release.</p>
+        <p style="font-size:.85rem;color:var(--ink-dim);line-height:1.66;margin-top:.7rem"><b style="color:var(--plasma)">What it shows:</b> One of the most argued-over films in the history of the subject. The Navy's photographic analysts concluded the objects were not birds or aircraft; the CIA-convened Robertson Panel in 1953 favoured birds reflecting sunlight. The newly released file lets readers see both analyses side by side for the first time.</p>
+        <p style="margin-top:.9rem"><a class="link" href="https://www.war.gov/ufo/" target="_blank" rel="noopener">Go to the holding archive</a></p>
+        <span class="credit">US Navy film, Project Blue Book file. PURSUE release 6, 18 September 2026. Public domain.</span>
+      </article>
+      <article class="media-card" data-rise>
+        <div style="display:flex;justify-content:space-between;gap:1rem;align-items:flex-start;margin-bottom:.7rem">
+          <h3 style="font-size:1.12rem">Central Command sensor clips, 2020 to 2026</h3>
+          <span class="badge b-open">Released via PURSUE</span>
+        </div>
+        <p style="font-size:.88rem;color:var(--ink-soft);line-height:1.68">Short infrared and electro-optical clips from US military platforms in the Middle East. Release 6 included a 2025 video of six small "spheres or orbs" changing direction at an estimated 480 miles per hour. Release 8 added three more: 20 seconds from 2020 of a dot passing a warship, 54 seconds from 2026 of several dots over the ocean, and 13 seconds from 2023 of a dot making sharp turns.</p>
+        <p style="font-size:.85rem;color:var(--ink-dim);line-height:1.66;margin-top:.7rem"><b style="color:var(--plasma)">What it shows:</b> Small, low-detail targets in short clips. Without range to the object, which the clips alone do not establish, size and speed cannot be fixed, and the parallax effect that explained GO FAST applies to every one of them until shown otherwise.</p>
+        <p style="margin-top:.9rem"><a class="link" href="https://www.war.gov/ufo/" target="_blank" rel="noopener">Go to the holding archive</a></p>
+        <span class="credit">US Central Command footage submitted to AARO. PURSUE releases 6 and 8, 2026. Public domain.</span>
+      </article>
+      <article class="media-card" data-rise>
+        <div style="display:flex;justify-content:space-between;gap:1rem;align-items:flex-start;margin-bottom:.7rem">
+          <h3 style="font-size:1.12rem">The MQ-9 "Hellfire" video, Yemen, 2024</h3>
+          <span class="badge b-disputed">Shown in Congress, not released by DoD</span>
+        </div>
+        <p style="font-size:.88rem;color:var(--ink-soft);line-height:1.68">Played by Representative Eric Burlison at the House Oversight task force hearing on 9 September 2025. He said it was recorded on 30 October 2024 by an MQ-9 Reaper tracking an object off the coast of Yemen, while a second MQ-9 fired a Hellfire missile at it. Burlison said only that he had been given the clip.</p>
+        <p style="font-size:.85rem;color:var(--ink-dim);line-height:1.66;margin-top:.7rem"><b style="color:var(--plasma)">What it shows:</b> The missile appears to strike a bright object that continues on its course. Witnesses at the hearing said no known US technology could survive such a hit. The clip reached the public through a member of Congress rather than an official release, so its full length, sensor data and the operational record of the engagement were not available for independent analysis.</p>
+        <p style="margin-top:.9rem"><a class="link" href="https://abc7.com/post/ufo-hearing-newly-released-video-appears-show-us-missile-bouncing-off-object/17784906/" target="_blank" rel="noopener">Read the hearing coverage</a></p>
+        <span class="credit">Shown at the House Oversight Task Force on the Declassification of Federal Secrets, 9 September 2025. Provenance as stated by Rep. Burlison.</span>
+      </article>
+      <article class="media-card" data-rise>
+        <div style="display:flex;justify-content:space-between;gap:1rem;align-items:flex-start;margin-bottom:.7rem">
+          <h3 style="font-size:1.12rem">The Halt tape</h3>
+          <span class="badge b-official">Contemporaneous audio</span>
+        </div>
+        <p style="font-size:.88rem;color:var(--ink-soft);line-height:1.68">Lieutenant Colonel Charles Halt, deputy base commander at RAF Bentwaters, recorded himself on a handheld dictaphone while walking in Rendlesham Forest in December 1980, describing what he and his men were seeing as it happened.</p>
+        <p style="font-size:.85rem;color:var(--ink-dim);line-height:1.66;margin-top:.7rem"><b style="color:var(--plasma)">What it shows:</b> It is one of very few genuinely contemporaneous recordings in the entire field, which makes it valuable whatever it turns out to describe. Much of what is heard tracks the Orfordness lighthouse. Some of it does not obviously do so, and Halt has never accepted that explanation.</p>
+        <p style="margin-top:.9rem"><a class="link" href="https://www.nationalarchives.gov.uk/" target="_blank" rel="noopener">Go to the holding archive</a></p>
+        <span class="credit">Recording made by Lt Col Charles I. Halt, USAF, December 1980. The associated Halt memo is held by the UK National Archives in the MoD UFO desk files.</span>
+      </article>
+      <article class="media-card" data-rise>
+        <div style="display:flex;justify-content:space-between;gap:1rem;align-items:flex-start;margin-bottom:.7rem">
+          <h3 style="font-size:1.12rem">Project Blue Book film and case files</h3>
+          <span class="badge b-official">National Archives</span>
+        </div>
+        <p style="font-size:.88rem;color:var(--ink-soft);line-height:1.68">The full Blue Book record, 12,618 cases including 701 left unidentified, is held by the US National Archives and has been digitised. It includes film, photographic negatives, correspondence and the investigation cards themselves.</p>
+        <p style="font-size:.85rem;color:var(--ink-dim);line-height:1.66;margin-top:.7rem"><b style="color:var(--plasma)">What it shows:</b> This is the single largest primary source in the field and almost nobody who argues about it has read it. The unidentified 701 are not conclusions, they are cases where investigation stopped.</p>
+        <p style="margin-top:.9rem"><a class="link" href="https://www.archives.gov/research/military/air-force/ufos" target="_blank" rel="noopener">Go to the holding archive</a></p>
+        <span class="credit">US National Archives, Record Group 341. Public domain.</span>
+      </article>
+      <article class="media-card" data-rise>
+        <div style="display:flex;justify-content:space-between;gap:1rem;align-items:flex-start;margin-bottom:.7rem">
+          <h3 style="font-size:1.12rem">The GEIPAN case archive</h3>
+          <span class="badge b-official">State archive</span>
+        </div>
+        <p style="font-size:.88rem;color:var(--ink-soft);line-height:1.68">France runs the only national UFO investigation unit that publishes its full case database to the public, about 3,368 records, downloadable as spreadsheets, with witness testimony and an interactive map.</p>
+        <p style="font-size:.85rem;color:var(--ink-dim);line-height:1.66;margin-top:.7rem"><b style="color:var(--plasma)">What it shows:</b> Cases are graded A through D. The D category, unexplained, is kept deliberately small and honest, and the Trans-en-Provence file sits inside it with its full laboratory analysis attached.</p>
+        <p style="margin-top:.9rem"><a class="link" href="https://www.cnes-geipan.fr/en/recherche/cas" target="_blank" rel="noopener">Go to the holding archive</a></p>
+        <span class="credit">GEIPAN, a department of CNES, the French national space agency.</span>
+      </article>
+      <article class="media-card" data-rise>
+        <div style="display:flex;justify-content:space-between;gap:1rem;align-items:flex-start;margin-bottom:.7rem">
+          <h3 style="font-size:1.12rem">The UK Ministry of Defence UFO files</h3>
+          <span class="badge b-official">National archive</span>
+        </div>
+        <p style="font-size:.88rem;color:var(--ink-soft);line-height:1.68">Around 52,000 pages across 209 files, released in stages between 2008 and 2013 and now held permanently by the National Archives at Kew.</p>
+        <p style="font-size:.85rem;color:var(--ink-dim);line-height:1.66;margin-top:.7rem"><b style="color:var(--plasma)">What it shows:</b> Includes the Project Condign study, which concluded that some reports were caused by rare plasma phenomena, an explanation that is itself unproven and remains contested.</p>
+        <p style="margin-top:.9rem"><a class="link" href="https://www.nationalarchives.gov.uk/" target="_blank" rel="noopener">Go to the holding archive</a></p>
+        <span class="credit">The National Archives, Kew. Open Government Licence.</span>
+      </article>
+      <article class="media-card" data-rise>
+        <div style="display:flex;justify-content:space-between;gap:1rem;align-items:flex-start;margin-bottom:.7rem">
+          <h3 style="font-size:1.12rem">The FBI Vault UFO files</h3>
+          <span class="badge b-official">Agency archive</span>
+        </div>
+        <p style="font-size:.88rem;color:var(--ink-soft);line-height:1.68">The FBI publishes its own UFO holdings, including the 1950 Guy Hottel memo, which is the single most downloaded document the bureau has ever released.</p>
+        <p style="font-size:.85rem;color:var(--ink-dim);line-height:1.66;margin-top:.7rem"><b style="color:var(--plasma)">What it shows:</b> The Hottel memo describes flying saucers recovered in New Mexico. The FBI itself notes it was third hand, was never followed up, and is not evidence of anything. That caveat is published on the same site and is almost never quoted alongside it.</p>
+        <p style="margin-top:.9rem"><a class="link" href="https://vault.fbi.gov/UFO" target="_blank" rel="noopener">Go to the holding archive</a></p>
+        <span class="credit">Federal Bureau of Investigation, The Vault. Public domain.</span>
+      </article>
+      <article class="media-card" data-rise>
+        <div style="display:flex;justify-content:space-between;gap:1rem;align-items:flex-start;margin-bottom:.7rem">
+          <h3 style="font-size:1.12rem">NUFORC report database</h3>
+          <span class="badge b-disputed">Public database</span>
+        </div>
+        <p style="font-size:.88rem;color:var(--ink-soft);line-height:1.68">The National UFO Reporting Center has taken public reports continuously since 1974 and publishes them largely unfiltered, searchable by date, state and shape.</p>
+        <p style="font-size:.85rem;color:var(--ink-dim);line-height:1.66;margin-top:.7rem"><b style="color:var(--plasma)">What it shows:</b> Unfiltered means exactly that: no verification, no screening. Its value is as a record of what people report and when, which makes it genuinely useful for spotting waves, launch correlations and media effects.</p>
+        <p style="margin-top:.9rem"><a class="link" href="https://nuforc.org/" target="_blank" rel="noopener">Go to the holding archive</a></p>
+        <span class="credit">National UFO Reporting Center.</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band-sm">
+  <div class="shell-narrow">
+    <div class="note is-warn"><b>Why we do not host any of it.</b> Provenance is most of the value. A clip
+    re-encoded and re-uploaded four times has lost its metadata, usually its timestamps, and often its
+    context, and that is exactly how a piece of ordinary footage turns into a mystery. Every link here goes
+    to the body that holds the original.</div>
+  </div>
+</section>
+
+<section class="band-sm">
+  <div class="shell">
+    <div class="grid g3" data-stagger="0.07">
+      <a class="panel" href="declassified.html" data-rise><h3>The documents</h3><p>Forty one primary files, each with what it really says and a working link.</p></a>
+      <a class="panel" href="sightings.html" data-rise><h3>The cases</h3><p>The incidents these recordings belong to, in full.</p></a>
+      <a class="panel" href="tools.html" data-rise><h3>Weigh it yourself</h3><p>Run any of this through the evidence scorer and see where it lands.</p></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="foot">
+  <div class="shell">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html" aria-label="The Alien Paper, home">
+      <span class="brand-mark">
+        <svg viewBox="0 0 40 40" aria-hidden="true">
+          <ellipse cx="20" cy="23" rx="17" ry="5.5"></ellipse>
+          <path d="M9 21c1.5-6 5.6-9.5 11-9.5S29.5 15 31 21"></path>
+          <circle cx="20" cy="30.5" r="1.4"></circle>
+          <path d="M20 32.5v4M13 31l-2.5 3M27 31l2.5 3"></path>
+        </svg>
+      </span>
+      <span class="brand-txt"><b>THE ALIEN PAPER</b><span>Archive &middot; Est. 2026</span></span>
+    </a>
+        <p class="foot-blurb">An independent, open archive of the UFO and UAP question, and of the wider
+        search for life beyond Earth. We collect what is documented, what is claimed and what is still
+        unexplained, and we let you weigh it yourself.</p>
+        <a class="btn btn-sm" href="support.html" style="margin-top:1.1rem">
+          Buy us a coffee
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+      <div>
+        <h2>Reports</h2>
+        <ul>
+          <li><a href="sightings.html">Sightings</a></li>
+          <li><a href="map.html">Sightings map</a></li>
+          <li><a href="phenomena.html">Phenomena</a></li>
+          <li><a href="hotspots.html">Hotspots and places</a></li>
+          <li><a href="area51.html">Area 51</a></li>
+          <li><a href="history.html">History</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Evidence</h2>
+        <ul>
+          <li><a href="declassified.html">Declassified files</a></li>
+          <li><a href="media.html">Audio and video</a></li>
+          <li><a href="science.html">The science</a></li>
+          <li><a href="skepticism.html">How to check</a></li>
+          <li><a href="institutions.html">Institutions</a></li>
+          <li><a href="library.html">Library and sources</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Ideas and people</h2>
+        <ul>
+          <li><a href="species.html">Entity catalogue</a></li>
+          <li><a href="ancients.html">Ancient astronauts</a></li>
+          <li><a href="beliefs.html">Beliefs and religion</a></li>
+          <li><a href="culture.html">Aliens in culture</a></li>
+          <li><a href="glossary.html">Glossary</a></li>
+          <li><a href="about.html">About and method</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Take part</h2>
+        <ul>
+          <li><a href="tools.html">Interactive tools</a></li>
+          <li><a href="news.html">Latest news</a></li>
+          <li><a href="guestbook.html">Guestbook</a></li>
+          <li><a href="support.html">Buy us a coffee</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-note">
+      <span>&copy; <span data-year>2026</span> The Alien Paper &middot; thealienpaper.com</span>
+      <span><a href="about.html">How we handle sources</a></span>
+    </div>
+  </div>
+</footer>
+
+<button id="beacon" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="assets/js/cosmos.js" defer></script>
+<script src="assets/js/alien.js" defer></script>
+<script src="assets/js/extras.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Method &amp; Standards, The Alien Paper</title>
+<meta name="description" content="How this archive is built and what it will and will not claim: the evidence ladder, the labelling legend, the sourcing rules, the known limitations, and how to submit a correction.">
+<meta name="theme-color" content="#02040a">
+<link rel="canonical" href="https://thealienpaper.com/about.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Alien Paper">
+<meta property="og:title" content="Method &amp; Standards, The Alien Paper">
+<meta property="og:description" content="The editorial position, the evidence ladder, the badge legend and the sourcing rules behind every page of this archive.">
+<meta property="og:url" content="https://thealienpaper.com/about.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://thealienpaper.com/assets/img/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://thealienpaper.com/assets/img/og-cover.png">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/orbitron-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/space-grotesk-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/jetbrains-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/core.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"The Alien Paper","url":"https://thealienpaper.com/","description":"An encyclopedic archive of UFO/UAP evidence, declassified government files and the scientific search for extraterrestrial life."}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Alien Paper","item":"https://thealienpaper.com/"},{"@type":"ListItem","position":2,"name":"About","item":"https://thealienpaper.com/about.html"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","name":"Method &amp; Standards, The Alien Paper","headline":"Method &amp; Standards, The Alien Paper","description":"How this archive is built and what it will and will not claim: the evidence ladder, the labelling legend, the sourcing rules, the known limitations, and how to submit a correction.","url":"https://thealienpaper.com/about.html","inLanguage":"en","dateModified":"2026-08-02","datePublished":"2026-08-01","publisher":{"@type":"Organization","name":"The Alien Paper","url":"https://thealienpaper.com/","logo":"https://thealienpaper.com/assets/img/og-cover.png"},"isPartOf":{"@type":"WebSite","name":"The Alien Paper","url":"https://thealienpaper.com/"},"license":"https://thealienpaper.com/about.html"}
+</script>
+</head>
+<body>
+
+<!-- ============ BOOT ============ -->
+<div id="uplink">
+  <div class="uplink-core">
+    <div class="uplink-sigil">
+      <svg viewBox="0 0 100 100" aria-hidden="true">
+        <circle class="spin-a" cx="50" cy="50" r="46" stroke-dasharray="10 6"></circle>
+        <circle class="spin-b" cx="50" cy="50" r="34" stroke-dasharray="3 9"></circle>
+        <circle class="pulse" cx="50" cy="50" r="18"></circle>
+        <path d="M50 14v14M50 72v14M14 50h14M72 50h14"></path>
+        <polygon points="50,38 62,58 38,58"></polygon>
+      </svg>
+    </div>
+    <div class="uplink-label">INITIALISING RECEIVER</div>
+    <div class="uplink-bar"><div class="uplink-fill"></div></div>
+    <div class="uplink-pct"><span>DEEP SPACE NETWORK</span><span id="uplink-pct">000%</span></div>
+  </div>
+</div>
+
+<div id="progress"></div>
+<canvas id="cosmos" aria-hidden="true"></canvas>
+<div class="atmos atmos-wash" aria-hidden="true"></div>
+<div class="atmos atmos-sweep" aria-hidden="true"></div>
+<div class="atmos atmos-scan" aria-hidden="true"></div>
+<div class="atmos atmos-grain" aria-hidden="true"></div>
+<div class="atmos atmos-vig" aria-hidden="true"></div>
+<div class="atmos atmos-hud" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="index.html" aria-label="The Alien Paper, home">
+      <span class="brand-mark">
+        <svg viewBox="0 0 40 40" aria-hidden="true">
+          <ellipse cx="20" cy="23" rx="17" ry="5.5"></ellipse>
+          <path d="M9 21c1.5-6 5.6-9.5 11-9.5S29.5 15 31 21"></path>
+          <circle cx="20" cy="30.5" r="1.4"></circle>
+          <path d="M20 32.5v4M13 31l-2.5 3M27 31l2.5 3"></path>
+        </svg>
+      </span>
+      <span class="brand-txt"><b>THE ALIEN PAPER</b><span>Archive &middot; Est. 2026</span></span>
+    </a>
+
+    <nav class="nav-links" aria-label="Primary">
+      <a class="nav-link" href="sightings.html">Sightings</a>
+      <a class="nav-link" href="hotspots.html">Places</a>
+      <a class="nav-link" href="phenomena.html">Phenomena</a>
+      <a class="nav-link" href="species.html">Entities</a>
+      <a class="nav-link" href="declassified.html">Files</a>
+      <a class="nav-link" href="science.html">Science</a>
+      <a class="nav-link" href="tools.html">Tools</a>
+    </nav>
+
+    <div class="nav-tools">
+      <button class="ask-btn" id="ask-open" aria-label="Ask the archive anything">
+      <svg viewBox="0 0 40 44" aria-hidden="true">
+        <path class="ask-head" d="M20 3c8.6 0 13.6 6.2 13.6 14.6 0 9.6-6.6 22-13.6 22S6.4 27.2 6.4 17.6C6.4 9.2 11.4 3 20 3z"/>
+        <ellipse class="ask-eye" cx="13.6" cy="18.4" rx="4.1" ry="5.6" transform="rotate(-20 13.6 18.4)"/>
+        <ellipse class="ask-eye" cx="26.4" cy="18.4" rx="4.1" ry="5.6" transform="rotate(20 26.4 18.4)"/>
+        <path class="ask-mouth" d="M17 29.5q3 2 6 0"/>
+      </svg>
+      <span class="ask-pulse" aria-hidden="true"></span>
+    </button>
+      <a class="nav-cta" href="support.html">Buy a coffee</a>
+      <button class="nav-burger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer">
+  <div class="drawer-inner">
+    <a href="index.html"><i>01</i> Home</a>
+    <a href="sightings.html"><i>02</i> Sightings</a>
+    <a href="map.html"><i>03</i> Sightings map</a>
+    <a href="hotspots.html"><i>04</i> Hotspots and places</a>
+    <a href="area51.html"><i>05</i> Area 51</a>
+    <a href="phenomena.html"><i>06</i> Phenomena catalogue</a>
+    <a href="species.html"><i>07</i> Entity catalogue</a>
+    <a href="history.html"><i>08</i> History</a>
+    <a href="ancients.html"><i>09</i> Ancient astronauts</a>
+    <a href="declassified.html"><i>10</i> Declassified files</a>
+    <a href="media.html"><i>11</i> Audio and video</a>
+    <a href="institutions.html"><i>12</i> Institutions</a>
+    <a href="beliefs.html"><i>13</i> Beliefs and religion</a>
+    <a href="culture.html"><i>14</i> Aliens in culture</a>
+    <a href="science.html"><i>15</i> The science</a>
+    <a href="skepticism.html"><i>16</i> How to check</a>
+    <a href="tools.html"><i>17</i> Interactive tools</a>
+    <a href="news.html"><i>18</i> Latest news</a>
+    <a href="library.html"><i>19</i> Library and sources</a>
+    <a href="guestbook.html"><i>20</i> Guestbook</a>
+    <a href="glossary.html"><i>21</i> Glossary</a>
+    <a href="about.html"><i>22</i> About and method</a>
+    <a href="support.html"><i>23</i> Buy us a coffee</a>
+  </div>
+</div>
+
+<main class="page">
+
+<!-- ============ HERO ============ -->
+<section class="phero">
+  <div class="shell">
+    <div class="crumb"><a href="index.html">Archive</a> / <span>Method &amp; standards</span></div>
+    <span class="kicker">Section 10</span>
+    <h1 data-split>Method &amp; standards</h1>
+    <p class="lede">
+      This page exists so you can check our work. It sets out the editorial position, the ladder we use to
+      rank evidence, what each label on the site means, the rules we apply when choosing a source, and. The
+      part most archives leave out. An honest list of the places where this one is currently weakest.
+    </p>
+    <div class="phero-meta">
+      <span>Revision <b>1</b></span><span>Standard <b>Open and sourced</b></span><span>Last audit <b data-hud-clock>. </B></span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ POSITION ============ -->
+<section class="band-sm">
+  <div class="shell-narrow">
+    <div class="shead" data-rise>
+      <span class="kicker is-plasma">00 · Position</span>
+      <h2>Where this archive stands</h2>
+      <p>Stated at the top so that nothing further down comes as a surprise.</p>
+    </div>
+    <div class="dossier" data-rise="scale">
+      <div class="dossier-head">
+        <div class="dossier-id">DOC/TAP-000 · EDITORIAL STANDARD · REV 1</div>
+        <div class="stamp is-clear">Unclassified</div>
+      </div>
+      <h3>The position, stated once, in full</h3>
+      <p style="margin-bottom:1rem">
+        We do not know whether Earth has ever been visited, and we are not going to pretend we do.
+        Nobody has yet produced physical evidence that survives independent examination, and no government
+        has confirmed any. That is a description of the public record as it stands, not a verdict on the
+        universe. Absence of proof is a real and important fact. It is not the same fact as proof of
+        absence, and this archive is careful never to let one stand in for the other.</p>
+      <p style="margin-bottom:1rem">
+        A real residue also exists. A small percentage of well-documented reports has never been explained by
+        anyone, in France and Chile and Uruguay as much as in the United States, and the institutional record
+        contains genuine documented secrecy. Most of it, as the CIA itself later conceded, concealing
+        <span class="redact">reconnaissance overflights and classified aircraft</span> rather than anything
+        from another star. That residue is shrinking as instrumentation improves, but it is not zero.
+      </p>
+      <p>
+        Both statements are true at the same time, and this archive holds them together instead of choosing
+        the more exciting one. We do not assert visitation. We do not sneer at witnesses. Where a case has a
+        strong everyday explanation, that explanation sits in the same block as the story rather than in a
+        footnote. Where something is unresolved, we say unresolved rather than unexplainable.
+      </p>
+      <div class="meta-row">
+        <div><span>Sources cited</span><b>300+</b></div>
+        <div><span>Primary documents</span><b>41 linked</b></div>
+        <div><span>Verified craft</span><b>0</b></div>
+        <div><span>Standard</span><b>Open and sourced</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EVIDENCE LADDER ============ -->
+<section class="band">
+  <div class="shell-narrow">
+    <div class="shead" data-rise>
+      <span class="kicker">01 · Ranking</span>
+      <h2 data-decode>The evidence ladder</h2>
+      <p>Not all evidence is the same kind of thing. Every claim on this site is placed on this ladder before it is described, and the rung determines the language we are allowed to use about it.</p>
+    </div>
+
+    <div class="prose" data-rise>
+      <ol>
+        <li><b>Instrumented multi-sensor data.</b> Calibrated instruments of different types, with known error characteristics, recording the same event independently. This is the only class that can settle a question on its own. Almost nothing in the historical UFO record qualifies, which is the honest reason so little of it can be resolved either way.</li>
+        <li><b>Contemporaneous documentation.</b> A report, log entry, memo or photograph created at the time by someone with no stake in the outcome. The Blue Book case cards, the GEIPAN dossiers and the Operação Prato file are all of this class. It fixes what was said when, which is often the decisive fact.</li>
+        <li><b>Multiple independent witnesses.</b> Several observers who did not compare notes before reporting. Strong for establishing that <em>something</em> was seen; weak for establishing what it was, because the same illusion acts on everyone present.</li>
+        <li><b>Single-witness testimony.</b> One person, however competent. Socorro sits here and is among the strongest cases in the entire file, which tells you something about the state of the evidence overall.</li>
+        <li><b>Second-hand testimony.</b> Someone reporting what they were told by someone else. This is the rung the 2023 congressional crash-retrieval testimony occupies, by the witness's own explicit admission under questioning.</li>
+        <li><b>Anonymous claim.</b> An assertion whose author cannot be named or questioned. It can motivate an investigation. It cannot support a conclusion.</li>
+        <li><b>Uncorroborated document of unknown provenance.</b> The bottom rung, and the source of the field's most-cited "proof." The Majestic-12 papers arrived anonymously on a roll of film and fail on signature, typography and classification markings alike.</li>
+      </ol>
+      <p>
+        Two consequences follow. First, a famous case is not necessarily a strong case: Roswell rests almost
+        entirely on rungs four to seven, while the far less famous <a href="sightings.html">Trans-en-Provence
+        trace investigation</a> sits at rung two with laboratory analysis attached. Second, quantity does not
+        substitute for quality. Ten thousand rung-five reports do not add up to one rung-one measurement, and
+        the belief that they do is the single most common inferential error in this subject.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LABEL LEGEND ============ -->
+<section class="band">
+  <div class="shell">
+    <div class="shead" data-rise>
+      <span class="kicker is-plasma">02 · Legend</span>
+      <h2>What the labels mean</h2>
+      <p>Every case, document and entity on this site carries a badge. They are not decoration, each one is a specific evidential claim, and this is the key.</p>
+    </div>
+
+    <div class="grid g-auto" data-stagger="0.07">
+      <article class="panel" data-rise>
+        <span class="badge b-official">Documented</span>
+        <h3 style="margin-top:1rem">Verified / official</h3>
+        <p>The item exists as described and its provenance is established: a released government report, an archived case file, a peer-reviewed result. It marks the <em>document or event</em> as real. It never means the interpretation attached to it is correct.</p>
+      </article>
+
+      <article class="panel" data-rise>
+        <span class="badge b-open">Unresolved</span>
+        <h3 style="margin-top:1rem">Unresolved</h3>
+        <p>No adequate explanation currently exists for the available data. Following every official body that uses the term, this is a statement about the quality of the record, not about the object, "unidentified" is not a synonym for "unidentifiable."</p>
+      </article>
+
+      <article class="panel" data-rise>
+        <span class="badge b-solved">Explained</span>
+        <h3 style="margin-top:1rem">Explained</h3>
+        <p>A prosaic cause accounts for the report and is supported by evidence rather than merely available: a documented balloon flight, a matched satellite pass, a reconstructed optical artefact. Weak explanations asserted confidently get "disputed" instead.</p>
+      </article>
+
+      <article class="panel" data-rise>
+        <span class="badge b-hoax">Hoax</span>
+        <h3 style="margin-top:1rem">Hoax</h3>
+        <p>Deliberate fabrication, established by confession, forensic analysis or demonstrated forgery, not merely inferred because a case looks weak. Applied to the Majestic-12 documents, the Roswell slides and the ink-dated Anderson papers.</p>
+      </article>
+
+      <article class="panel" data-rise>
+        <span class="badge b-folklore">Folklore</span>
+        <h3 style="margin-top:1rem">Folklore</h3>
+        <p>Material that behaves as transmitted narrative: stable motifs, regional variants, a traceable literary genealogy. It is a category, not an insult, and it carries no implication that any individual witness is lying. Most <a href="species.html">entity types</a> sit here.</p>
+      </article>
+
+      <article class="panel" data-rise>
+        <span class="badge b-disputed">Disputed</span>
+        <h3 style="margin-top:1rem">Disputed</h3>
+        <p>Qualified specialists actively disagree and the disagreement is live in the literature. The Venus phosphine detection, the K2-18b dimethyl sulfide claim and the interpretation of the GIMBAL video are all disputed rather than settled in either direction.</p>
+      </article>
+
+      <article class="panel" data-rise>
+        <span class="badge b-science">Science</span>
+        <h3 style="margin-top:1rem">Scientific result</h3>
+        <p>A published finding from the astrobiology and SETI literature, cited to the paper. Where a result is a preprint, or where it later weakened under reanalysis, the entry says so in the same sentence as the claim.</p>
+      </article>
+
+      <article class="panel" data-rise>
+        <span class="badge b-open">Unresolved</span>
+        <span class="badge b-disputed" style="margin-left:.4rem">Disputed</span>
+        <h3 style="margin-top:1rem">Combinations</h3>
+        <p>Badges stack where a case genuinely occupies two states. An event that is officially unresolved but whose leading explanation is contested, for instance. Where they stack, the accompanying verdict line always says which body reached which conclusion.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SOURCING ============ -->
+<section class="band">
+  <div class="shell-narrow">
+    <div class="shead" data-rise>
+      <span class="kicker is-violet">03 · Sourcing</span>
+      <h2>Rules for choosing a source</h2>
+      <p>Applied in this order, and applied against our own preferences as much as anyone else's.</p>
+    </div>
+
+    <div class="prose" data-rise>
+      <ul>
+        <li><b>Primary over secondary.</b> The released document, not an article describing it. Every file in the <a href="declassified.html">declassified section</a> links to the scan or the agency PDF, so you can check whether our summary is fair.</li>
+        <li><b>Agency reports over reporting on agency reports.</b> Coverage routinely compresses "insufficient data to resolve" into "the Pentagon cannot explain it." Where the two diverge, we follow the report and quote it.</li>
+        <li><b>Peer review over preprint.</b> Preprints are indispensable to the pace of astronomy and are cited here, but always marked as preprints. Peer review is a filter, not a certification, both the phosphine and dimethyl sulfide claims cleared it and then weakened.</li>
+        <li><b>Named over anonymous.</b> A named source can be questioned, corrected and held to account. Anonymous claims are reported as claims, attributed to the person reporting them, and never used as corroboration of each other.</li>
+        <li><b>Official does not mean government.</b> The COMETA report was written by a private association; the Wilson–Davis notes have no chain of custody and their alleged author denies them. Both are widely described as official documents. Neither is.</li>
+        <li><b>Where we could not verify something, we say so.</b> Several figures in this archive, CRIDOVNI's lifetime caseload, some older national programme totals, rest on officer interviews rather than published records. Those entries carry the caveat in the text itself rather than a silent footnote.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LIMITATIONS ============ -->
+<section class="band">
+  <div class="shell-narrow">
+    <div class="shead" data-rise>
+      <span class="kicker is-blood">04 · Limitations</span>
+      <h2>What this archive is currently weakest on</h2>
+      <p>Every reference work has soft spots. Naming ours is cheaper than being caught with them.</p>
+    </div>
+
+    <div class="prose" data-rise>
+      <ul>
+        <li><b>Anglophone bias.</b> The US, UK and French records are covered in depth because they are the best documented in English. The Brazilian, Argentine, Uruguayan, Peruvian, Japanese and post-Soviet records are covered thinly, and the Chinese and Indian records barely at all.</li>
+        <li><b>Uneven source quality on the smaller national programmes.</b> Some figures rest on interviews rather than archives. We flag these individually, but the flags do not make the numbers better.</li>
+        <li><b>Thin coverage of the pre-1940 record.</b> The airship waves, the utsuro-bune accounts and the early modern broadsheets deserve more than the <a href="history.html">history section</a> currently gives them.</li>
+        <li><b>Sociology outpaces our coverage of it.</b> The best recent work on this subject is about belief, trust and institutions rather than about objects, and we cite less of it than it deserves.</li>
+        <li><b>Currency risk.</b> Exoplanet counts, AARO caseloads and the status of individual biosignature claims move quarterly. Figures here carry their source date; treat any number older than that date as provisional.</li>
+        <li><b>We have judgement calls you may disagree with.</b> Calling a case "explained" rather than "disputed" is an editorial decision. Where we have made a close call, the entry usually says which way it could have gone.</li>
+      </ul>
+      <p>
+        <b>Corrections.</b> If something here is wrong, we want the citation. Useful corrections identify the
+        specific sentence, name a primary source, and say what the source actually states. Corrections that
+        can be verified are applied and the entry is re-dated; corrections we cannot verify are noted as
+        contested rather than quietly ignored. Disagreement with our confidence level is a legitimate
+        correction too. That is a judgement, and judgements can be wrong.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="band">
+  <div class="shell-narrow">
+    <div class="shead" data-rise>
+      <span class="kicker">05 · Questions</span>
+      <h2>The five we are asked most</h2>
+    </div>
+
+    <div class="acc" data-rise>
+      <div class="acc-item">
+        <button class="acc-btn">Do you think aliens have visited Earth?<i></i></button>
+        <div class="acc-panel"><div>
+          <p>Honestly, we do not know, and we think that is the only defensible answer right now.
+          Nothing in the public record proves it. The strongest cases, Levelland, Socorro,
+          Trans-en-Provence and the Nimitz encounter, establish that something was observed that nobody has
+          managed to explain. That is a real gap in our knowledge, and a real gap is worth taking seriously
+          rather than filling in with whichever answer we prefer. We would find it genuinely thrilling to
+          be shown something conclusive, and that is exactly why we hold the question to the same standard
+          as everything else here.</p>
+          <p>The separate question of whether life exists elsewhere is not the same question, is far more tractable, and is treated in the <a href="science.html">science section</a>. We would be delighted to be wrong about the first one, and that is precisely why we hold it to the same standard as everything else.</p>
+        </div></div>
+      </div>
+
+      <div class="acc-item">
+        <button class="acc-btn">Why cover folklore at all if it isn't evidence?<i></i></button>
+        <div class="acc-panel"><div>
+          <p>Because it is the largest part of the phenomenon by volume, and because how a belief spreads is itself documentable. The Grey has a traceable genealogy through pulp fiction, the Hill case and a 1970s television broadcast; abduction narratives have a stable episode structure identified by comparative folklorists.</p>
+          <p>Studying that tells you a great deal about why reports take the shape they do, and it is the only way to explain, without calling anyone a liar, why sincere witnesses report culturally specific beings.</p>
+        </div></div>
+      </div>
+
+      <div class="acc-item">
+        <button class="acc-btn">Why do you keep debunkings on the same page as the story?<i></i></button>
+        <div class="acc-panel"><div>
+          <p>Because separating them is how misinformation is manufactured, in both directions. A page that tells the Roswell story and links the rebuttal elsewhere is a page that most readers will finish believing the story. A page that leads with the counter-explanation and buries the anomaly is doing the same trick in reverse. We try to do neither.</p>
+          <p>The build standard here is simple: if a case has a strong prosaic explanation, it appears in the same block as the narrative, in the same voice, with the same weight.</p>
+        </div></div>
+      </div>
+
+      <div class="acc-item">
+        <button class="acc-btn">Is the government hiding something?<i></i></button>
+        <div class="acc-panel"><div>
+          <p>Demonstrably yes, and demonstrably not what most people assume. The Robertson Panel's debunking recommendation, the Mogul cover story and the concealment of reconnaissance overflights are all documented. In every case where the secret has since been established, the secret was terrestrial.</p>
+          <p>Meanwhile the Kona Blue proposal, revealed by AARO's own historical review, shows officials proposing a programme to exploit "recovered off-world spacecraft", and shows it being rejected and disestablished for lack of merit. The documented record is stranger and more bureaucratic than the popular version, and we prefer it. See the <a href="institutions.html">institutions section</a> for who actually holds what.</p>
+        </div></div>
+      </div>
+
+      <div class="acc-item">
+        <button class="acc-btn">How current is this?<i></i></button>
+        <div class="acc-panel"><div>
+          <p>The archive was compiled in 2026 and reflects the record through the AARO FY2025 consolidated report, the 2026 exoplanet counts, and the multi-observatory campaign on 3I/ATLAS. Individual figures carry their own source dates.</p>
+          <p>Three things move fastest and go stale first: exoplanet totals, agency caseloads, and the status of any individual biosignature claim. Where a number matters, follow the citation to the source rather than trusting the number here.</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COLOPHON ============ -->
+<section class="band-sm">
+  <div class="shell-narrow">
+    <div class="term" data-rise>
+      <div class="term-bar"><u></u><u></u><u></u> <span style="margin-left:.6rem">tap-receiver · colophon</span></div>
+      <div><span>&gt;</span> build <b>STATIC SITE</b>. Hand-written HTML and CSS, no framework, no build step, no server-side code</div>
+      <div><span>&gt;</span> trackers <b>NONE</b> &nbsp; cookies <b>NONE</b> &nbsp; analytics <b>NONE</b> &nbsp; advertising <b>NONE</b></div>
+      <div><span>&gt;</span> third_party <b>FONTS ONLY</b>. Typefaces served from Google Fonts; everything else is self-hosted</div>
+      <div><span>&gt;</span> data_collected <b>NULL</b>. No accounts, no logins, no newsletter, nothing to leak</div>
+      <div><span>&gt;</span> motion <b>RESPECTS PREFERS-REDUCED-MOTION</b> &nbsp; content <b>READABLE WITHOUT JAVASCRIPT</b></div>
+      <div><span>&gt;</span> licence <b>SOURCES BELONG TO THEIR AUTHORS</b>. Every claim links back to its origin<span class="caret"></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SOURCES ============ -->
+<section class="band-sm">
+  <div class="shell-narrow">
+    <div class="prose" data-rise>
+      <h2>Sources</h2>
+      <p>The documents this page's claims rest on, in the form we recommend you check them:</p>
+      <ul>
+        <li><a class="link" href="https://www.aaro.mil/Portals/136/PDFs/FY25%20UAP%20Annual%20Report/AARO_FY2025_Consolidated_Annual_Report_on_UAP.pdf" target="_blank" rel="noopener">AARO, FY2025 Consolidated Annual Report on UAP</a></li>
+        <li><a class="link" href="https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR-2024-0263-AARO-HISTORICAL-RECORD-REPORT-VOLUME-1-2024.PDF" target="_blank" rel="noopener">AARO, Report on the Historical Record of U.S. Government Involvement with UAP, Volume I (2024)</a>, the Kona Blue disclosure</li>
+        <li><a class="link" href="https://www.dni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf" target="_blank" rel="noopener">ODNI, Preliminary Assessment: Unidentified Aerial Phenomena (2021)</a></li>
+        <li><a class="link" href="https://files.ncas.org/condon/index.html" target="_blank" rel="noopener">Condon, Scientific Study of Unidentified Flying Objects (1969)</a></li>
+        <li><a class="link" href="https://archive.org/details/condign-vol-2-1-258" target="_blank" rel="noopener">UK Defence Intelligence Staff, Project Condign (2000)</a></li>
+        <li><a class="link" href="https://www.cnes-geipan.fr/en/missions-methodes-et-resultats" target="_blank" rel="noopener">GEIPAN / CNES, methods and A–D classification</a></li>
+        <li><a class="link" href="https://sgp.fas.org/library/ciaufo.html" target="_blank" rel="noopener">CIA, "CIA's Role in the Study of UFOs, 1947–90"</a>, the overflight concealment</li>
+        <li><a class="link" href="https://sgp.fas.org/othergov/roswell.html" target="_blank" rel="noopener">USAF Roswell reports (1994, 1997)</a> · <a class="link" href="https://vault.fbi.gov/Majestic%2012" target="_blank" rel="noopener">FBI Vault: Majestic 12</a></li>
+        <li><a class="link" href="https://oversight.house.gov/hearing/restoring-public-trust-through-uap-transparency-and-whistleblower-protection/" target="_blank" rel="noopener">House Oversight, "Restoring Public Trust Through UAP Transparency" (26 July 2023)</a></li>
+        <li><a class="link" href="https://www.nasa.gov/news-release/update-nasa-shares-uap-independent-study-report-names-director/" target="_blank" rel="noopener">NASA, UAP Independent Study Team report (2023)</a></li>
+        <li><a class="link" href="https://www.universetoday.com/articles/how-the-evidence-for-alien-life-on-k2-18-b-evaporated" target="_blank" rel="noopener">How the evidence for life on K2-18 b evaporated</a> · <a class="link" href="https://www.science.org/content/article/potential-signs-life-venus-are-fading-astronomers-downgrade-their-original-claims" target="_blank" rel="noopener">Venus phosphine downgraded</a></li>
+        <li><a class="link" href="https://uscode.house.gov/view.xhtml?req=(title:50%20section:3373%20edition:prelim)" target="_blank" rel="noopener">50 U.S.C. §3373</a>, the statutory definition this site's terminology follows</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTINUE ============ -->
+<section class="band">
+  <div class="shell">
+    <div class="shead" data-rise>
+      <span class="kicker is-plasma">Continue</span>
+      <h2>Now go and check it</h2>
+      <p>The method is only worth anything if you use it on the material. Three places to start.</p>
+    </div>
+
+    <div class="grid g-auto-lg" data-stagger="0.07">
+      <a class="gate" href="index.html" data-rise data-tilt="5">
+        <span class="gate-glyph" aria-hidden="true">00</span>
+        <svg class="gate-ico" viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="18" rx="13" ry="4.5"/><path d="M7 16.5C8 11 11.5 8 16 8s8 3 9 8.5"/><path d="M16 24v5M10 23l-2 4M22 23l2 4"/></svg>
+        <h3>The archive</h3>
+        <p>Eight sections, from the case files to the science, each marking its own confidence and linking its own sources.</p>
+        <span class="gate-go">Enter <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+
+      <a class="gate" href="glossary.html" data-rise data-tilt="5">
+        <span class="gate-glyph" aria-hidden="true">09</span>
+        <svg class="gate-ico" viewBox="0 0 32 32" aria-hidden="true"><path d="M6 4h13l7 7v17a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1z"/><path d="M19 4v7h7M10 17h12M10 22h8"/></svg>
+        <h3>Glossary</h3>
+        <p>One hundred and ten terms defined precisely, including the three words. Official, confirmed, unidentified, that cause most of the confusion.</p>
+        <span class="gate-go">Enter <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+
+      <a class="gate" href="skepticism.html" data-rise data-tilt="5">
+        <span class="gate-glyph" aria-hidden="true">08</span>
+        <svg class="gate-ico" viewBox="0 0 32 32" aria-hidden="true"><circle cx="14" cy="14" r="9"/><path d="M20.5 20.5 28 28M10 14h8M14 10v8"/></svg>
+        <h3>Skeptic's desk</h3>
+        <p>The method applied hardest: satellite trains, sundogs, lens artefacts, sleep paralysis and the base-rate problem that governs the whole subject.</p>
+        <span class="gate-go">Enter <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="foot">
+  <div class="shell">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html" aria-label="The Alien Paper, home">
+      <span class="brand-mark">
+        <svg viewBox="0 0 40 40" aria-hidden="true">
+          <ellipse cx="20" cy="23" rx="17" ry="5.5"></ellipse>
+          <path d="M9 21c1.5-6 5.6-9.5 11-9.5S29.5 15 31 21"></path>
+          <circle cx="20" cy="30.5" r="1.4"></circle>
+          <path d="M20 32.5v4M13 31l-2.5 3M27 31l2.5 3"></path>
+        </svg>
+      </span>
+      <span class="brand-txt"><b>THE ALIEN PAPER</b><span>Archive &middot; Est. 2026</span></span>
+    </a>
+        <p class="foot-blurb">An independent, open archive of the UFO and UAP question, and of the wider
+        search for life beyond Earth. We collect what is documented, what is claimed and what is still
+        unexplained, and we let you weigh it yourself.</p>
+        <a class="btn btn-sm" href="support.html" style="margin-top:1.1rem">
+          Buy us a coffee
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+      <div>
+        <h2>Reports</h2>
+        <ul>
+          <li><a href="sightings.html">Sightings</a></li>
+          <li><a href="map.html">Sightings map</a></li>
+          <li><a href="phenomena.html">Phenomena</a></li>
+          <li><a href="hotspots.html">Hotspots and places</a></li>
+          <li><a href="area51.html">Area 51</a></li>
+          <li><a href="history.html">History</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Evidence</h2>
+        <ul>
+          <li><a href="declassified.html">Declassified files</a></li>
+          <li><a href="media.html">Audio and video</a></li>
+          <li><a href="science.html">The science</a></li>
+          <li><a href="skepticism.html">How to check</a></li>
+          <li><a href="institutions.html">Institutions</a></li>
+          <li><a href="library.html">Library and sources</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Ideas and people</h2>
+        <ul>
+          <li><a href="species.html">Entity catalogue</a></li>
+          <li><a href="ancients.html">Ancient astronauts</a></li>
+          <li><a href="beliefs.html">Beliefs and religion</a></li>
+          <li><a href="culture.html">Aliens in culture</a></li>
+          <li><a href="glossary.html">Glossary</a></li>
+          <li><a href="about.html">About and method</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Take part</h2>
+        <ul>
+          <li><a href="tools.html">Interactive tools</a></li>
+          <li><a href="news.html">Latest news</a></li>
+          <li><a href="guestbook.html">Guestbook</a></li>
+          <li><a href="support.html">Buy us a coffee</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-note">
+      <span>&copy; <span data-year>2026</span> The Alien Paper &middot; thealienpaper.com</span>
+      <span><a href="about.html">How we handle sources</a></span>
+    </div>
+  </div>
+</footer>
+
+<button id="beacon" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="assets/js/cosmos.js" defer></script>
+<script src="assets/js/alien.js" defer></script>
+<script src="assets/js/extras.js" defer></script>
+</body>
+</html>

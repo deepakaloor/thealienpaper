@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 300" role="img" aria-labelledby="anunnaki-t anunnaki-d" preserveAspectRatio="xMidYMid meet">
+  <title id="anunnaki-t">Anunnaki</title>
+  <desc id="anunnaki-d">A relief-carving style plate of a bearded figure in profile wearing a tiered horned headdress and long fringed robe, holding a bucket and a cone, beneath a winged disc.</desc>
+  <defs>
+    <linearGradient id="anunnaki-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="anunnaki-pool" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="anunnaki-glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="anunnaki-scan" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect width="6" height="1" fill="#a855f7" opacity=".06"/>
+    </pattern>
+  </defs>
+  <style>
+    .an-s{fill:none;stroke:#a855f7;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    .an-m{fill:none;stroke:#a855f7;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round;opacity:.8}
+    .an-t{fill:none;stroke:#a855f7;stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round;opacity:.5}
+    .an-p{fill:none;stroke:#a855f7;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;opacity:.18}
+    .an-f{fill:url(#anunnaki-fill)}
+    .an-x{fill:url(#anunnaki-scan)}
+  </style>
+
+  <ellipse cx="120" cy="266" rx="76" ry="13" fill="url(#anunnaki-pool)"/>
+
+  <!-- carved slab framing -->
+  <g class="an-p">
+    <rect x="16" y="18" width="208" height="258" rx="3"/>
+    <path d="M16 264h208"/>
+  </g>
+
+  <g filter="url(#anunnaki-glow)">
+
+    <!-- winged disc -->
+    <g class="an-t">
+      <path class="an-f" d="M108 42C88 28 58 28 34 42c16 12 44 18 72 12z"/>
+      <path d="M108 42C88 28 58 28 34 42c16 12 44 18 72 12"/>
+      <path class="an-f" d="M132 42c20-14 50-14 74 0-16 12-44 18-72 12z"/>
+      <path d="M132 42c20-14 50-14 74 0-16 12-44 18-72 12"/>
+      <path d="M96 36 88 52M82 32 74 52M68 32 60 51M54 34 48 49"/>
+      <path d="M144 36l8 16M158 32l8 20M172 32l8 19M186 34l6 15"/>
+      <circle cx="120" cy="44" r="13"/>
+      <circle cx="120" cy="44" r="6"/>
+      <path d="M110 58l-5 20M120 60v20M130 58l5 20"/>
+      <path d="M104 78c10 6 22 6 32 0"/>
+    </g>
+
+    <!-- tiered horned headdress -->
+    <g class="an-s">
+      <path class="an-f" d="M114 62h12l3 8h4l3 8h4l3 8h5v10H92v-10h5l3-8h4l3-8h4z"/>
+      <path d="M96 96h48M100 86h40M104 78h32M108 70h24M114 62h12"/>
+      <path d="M120 62v-8"/>
+    </g>
+    <g class="an-m">
+      <path d="M96 94c-10 0-17-4-21-11M144 94c10 0 17-4 21-11"/>
+      <path d="M100 84c-9 0-15-3-18-9M140 84c9 0 15-3 18-9"/>
+    </g>
+
+    <!-- head in profile, square beard -->
+    <g class="an-s">
+      <path class="an-f" d="M104 98h30l3 12 5 8-7 3 4 4-6 5 4 22c1 9-6 15-15 14-11-1-18-8-18-17z"/>
+      <path d="M104 98h30l3 12 5 8-7 3 4 4-6 5 4 22c1 9-6 15-15 14-11-1-18-8-18-17z"/>
+    </g>
+    <g class="an-m">
+      <path d="M119 106c3-3 8-3 10 0-3 3-8 3-10 0z"/>
+      <path d="M117 100c4-2 9-2 12 1"/>
+      <path d="M111 110a5 5 0 0 0 0 9"/>
+      <path d="M105 138c8 4 18 4 26 0M106 147c8 4 18 4 26 0M109 156c6 3 14 3 20 0"/>
+    </g>
+
+    <!-- robe, frontal torso -->
+    <g class="an-s">
+      <path class="an-f" d="M90 176c1-10 13-16 30-16s29 6 30 16l9 74H81z"/>
+      <path class="an-x" d="M90 176c1-10 13-16 30-16s29 6 30 16l9 74H81z"/>
+      <path d="M90 176c1-10 13-16 30-16s29 6 30 16l9 74H81z"/>
+    </g>
+    <g class="an-m">
+      <path d="M92 196h56M89 220h62"/>
+      <path d="M100 164l20 26 20-26"/>
+      <path d="M120 190v60"/>
+    </g>
+    <g class="an-t">
+      <path d="M81 250l3 10M91 250l2 10M101 250l1 10M111 250v10M121 250v10M131 250v10M141 250l-1 10M151 250l-2 10M159 250l-3 10"/>
+      <path d="M79 260h82"/>
+    </g>
+
+    <!-- front arm raised, holding cone -->
+    <g class="an-s">
+      <path d="M148 178l20 22-8 22"/>
+      <path d="M160 222l-3-16"/>
+      <path class="an-f" d="M157 152c7 3 11 10 11 18s-5 13-11 13-11-5-11-13 4-15 11-18z"/>
+      <path d="M157 152c7 3 11 10 11 18s-5 13-11 13-11-5-11-13 4-15 11-18z"/>
+    </g>
+    <path class="an-t" d="M147 164h20M146 174h22M157 152v31"/>
+
+    <!-- rear arm lowered, holding bucket -->
+    <g class="an-s">
+      <path d="M92 178l-13 28 5 20"/>
+      <path class="an-f" d="M68 224h30l-4 30H72z"/>
+      <path d="M68 224h30l-4 30H72z"/>
+      <path d="M73 224c0-10 5-15 11-15s11 5 11 15"/>
+    </g>
+    <path class="an-t" d="M70 236h26M72 246h23"/>
+  </g>
+</svg>

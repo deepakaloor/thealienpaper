@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 300" role="img" aria-labelledby="spacebrother-t spacebrother-d" preserveAspectRatio="xMidYMid meet">
+  <title id="spacebrother-t">Space Brother</title>
+  <desc id="spacebrother-d">A serene long-haired figure in a belted one-piece jumpsuit with a high collar, one hand raised in greeting, standing before a bell-shaped scout craft.</desc>
+  <defs>
+    <linearGradient id="spacebrother-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="spacebrother-craft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".1"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="spacebrother-pool" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="spacebrother-glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="spacebrother-scan" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect width="6" height="1" fill="#a855f7" opacity=".06"/>
+    </pattern>
+  </defs>
+  <style>
+    .sb-s{fill:none;stroke:#a855f7;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+    .sb-m{fill:none;stroke:#a855f7;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round;opacity:.75}
+    .sb-t{fill:none;stroke:#a855f7;stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round;opacity:.42}
+    .sb-f{fill:url(#spacebrother-fill)}
+    .sb-x{fill:url(#spacebrother-scan)}
+  </style>
+
+  <ellipse cx="122" cy="264" rx="70" ry="12" fill="url(#spacebrother-pool)"/>
+
+  <!-- bell-shaped scout craft behind -->
+  <g class="sb-t">
+    <path fill="url(#spacebrother-craft)" d="M172 40c19 0 32 20 34 42 2 16 8 26 18 32h-104c10-6 16-16 18-32 2-22 15-42 34-42z"/>
+    <path d="M172 40c19 0 32 20 34 42 2 16 8 26 18 32h-104c10-6 16-16 18-32 2-22 15-42 34-42z"/>
+    <path d="M120 114h104"/>
+    <path d="M148 82h48M142 96h60"/>
+    <path d="M172 30v10"/>
+    <circle cx="172" cy="26" r="4"/>
+    <circle cx="140" cy="124" r="7"/><circle cx="172" cy="128" r="7"/><circle cx="204" cy="124" r="7"/>
+  </g>
+
+  <g filter="url(#spacebrother-glow)">
+    <!-- hair mass behind head -->
+    <g class="sb-m">
+      <path class="sb-f" d="M108 44c-18 0-28 14-28 32 0 22 2 38 6 48l12-6-2-52 12-8 12 8-2 52 12 6c4-10 6-26 6-48 0-18-10-32-28-32z"/>
+      <path d="M108 44c-18 0-28 14-28 32 0 22 2 38 6 48l12-6M108 44c18 0 28 14 28 32 0 22-2 38-6 48l-12-6"/>
+      <path d="M86 66c8-8 14-11 22-11s14 3 22 11"/>
+    </g>
+
+    <!-- head and serene face -->
+    <g class="sb-s">
+      <path class="sb-f" d="M108 52c11 0 18 9 18 22 0 15-8 26-18 26s-18-11-18-26c0-13 7-22 18-22z"/>
+      <path d="M108 52c11 0 18 9 18 22 0 15-8 26-18 26s-18-11-18-26c0-13 7-22 18-22z"/>
+    </g>
+    <g class="sb-m">
+      <path d="M97 74c3-3 7-3 9 0M110 74c2-3 6-3 9 0"/>
+      <path d="M96 68c4-3 8-3 11-1M109 67c3-2 7-2 11 1"/>
+      <path d="M108 78v8l-4 2"/>
+      <path d="M101 92c4 3 10 3 14 0"/>
+    </g>
+
+    <!-- high collar and jumpsuit -->
+    <g class="sb-s">
+      <path class="sb-f" d="M96 108c-14 5-22 14-22 28v40h68v-40c0-14-8-23-22-28z"/>
+      <path class="sb-x" d="M96 108c-14 5-22 14-22 28v40h68v-40c0-14-8-23-22-28z"/>
+      <path d="M96 108c-14 5-22 14-22 28v40h68v-40c0-14-8-23-22-28z"/>
+      <path d="M95 110c-1-8 3-12 13-12s14 4 13 12"/>
+      <path d="M96 108l12 18 12-18"/>
+      <!-- belt -->
+      <path d="M74 168h68v14H74z"/>
+      <circle cx="108" cy="175" r="5"/>
+    </g>
+    <g class="sb-t">
+      <path d="M108 126v42"/>
+      <path d="M84 132l10 12M132 132l-10 12"/>
+    </g>
+
+    <!-- raised greeting hand, palm forward -->
+    <g class="sb-s">
+      <path d="M78 120 56 148l6-20"/>
+      <path class="sb-f" d="M51 112c-2-9 4-14 11-14s13 5 11 14l-2 10c-1 7-5 10-9 10s-9-3-10-10z"/>
+      <path d="M51 112c-2-9 4-14 11-14s13 5 11 14l-2 10c-1 7-5 10-9 10s-9-3-10-10z"/>
+      <path d="M55 100V84M62 98V80M69 100V84"/>
+      <path d="M73 110l10-7"/>
+    </g>
+
+    <!-- relaxed arm -->
+    <g class="sb-s">
+      <path d="M140 118l10 32-4 30"/>
+      <path d="M146 180c-4 4-3 10 2 11 4 1 6-2 6-6"/>
+    </g>
+
+    <!-- legs and boots -->
+    <g class="sb-s">
+      <path class="sb-f" d="M76 182h64l-6 60h-20l-6-32-6 32H82z"/>
+      <path d="M76 182h64l-6 60h-20l-6-32-6 32H82z"/>
+      <path d="M80 242h24v10H78zM114 242h24v10h-26z"/>
+    </g>
+    <path class="sb-t" d="M92 192v46M126 192v46"/>
+  </g>
+</svg>

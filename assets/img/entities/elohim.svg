@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 300" role="img" aria-labelledby="elohim-t elohim-d" preserveAspectRatio="xMidYMid meet">
+  <title id="elohim-t">Elohim</title>
+  <desc id="elohim-d">A small, calm human-like being with long dark hair, almond eyes and a simple pale robe, standing before a soft nimbus of light.</desc>
+  <defs>
+    <linearGradient id="elohim-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="elohim-robe" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3e8ff" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="elohim-hair" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity=".06"/>
+    </linearGradient>
+    <radialGradient id="elohim-nimbus" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#f3e8ff" stop-opacity=".16"/>
+      <stop offset=".6" stop-color="#a855f7" stop-opacity=".1"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="elohim-pool" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="elohim-glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .el-s{fill:none;stroke:#a855f7;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .el-m{fill:none;stroke:#a855f7;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round;opacity:.75}
+    .el-t{fill:none;stroke:#a855f7;stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round;opacity:.4}
+    .el-n{fill:none;stroke:#a855f7;stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round;opacity:.24}
+    .el-f{fill:url(#elohim-fill)}
+  </style>
+
+  <ellipse cx="120" cy="266" rx="52" ry="10" fill="url(#elohim-pool)"/>
+
+  <!-- nimbus -->
+  <circle cx="120" cy="118" r="82" fill="url(#elohim-nimbus)"/>
+  <g class="el-n">
+    <circle cx="120" cy="118" r="74"/>
+    <circle cx="120" cy="118" r="60"/>
+    <path d="M120 28v-10M158 38l5-9M186 66l9-5M196 104h10M44 104H34M54 66l-9-5M82 38l-5-9"/>
+    <path d="M120 208v8M176 160l7 6M64 160l-7 6"/>
+  </g>
+
+  <g filter="url(#elohim-glow)">
+
+    <!-- long dark hair behind -->
+    <g class="el-m">
+      <path fill="url(#elohim-hair)" d="M120 62c-16 0-26 12-26 30 0 30-4 60 0 96l14-8c-4-30-4-62 0-88 4 6 8 8 12 8s8-2 12-8c4 26 4 58 0 88l14 8c4-36 0-66 0-96 0-18-10-30-26-30z"/>
+      <path d="M120 62c-16 0-26 12-26 30 0 30-4 60 0 96l14-8M120 62c16 0 26 12 26 30 0 30 4 60 0 96l-14-8"/>
+      <path d="M98 82c6-8 13-12 22-12s16 4 22 12"/>
+    </g>
+
+    <!-- head with refined features -->
+    <g class="el-s">
+      <path class="el-f" d="M120 68c11 0 18 10 18 24 0 16-8 28-18 28s-18-12-18-28c0-14 7-24 18-24z"/>
+      <path d="M120 68c11 0 18 10 18 24 0 16-8 28-18 28s-18-12-18-28c0-14 7-24 18-24z"/>
+    </g>
+    <g class="el-m">
+      <!-- almond eyes -->
+      <path class="el-f" d="M106 94c3-6 11-6 14 0-4 5-11 5-14 0z"/>
+      <path d="M106 94c3-6 11-6 14 0-4 5-11 5-14 0z"/>
+      <path class="el-f" d="M120 94c3-6 11-6 14 0-3 5-11 5-14 0z"/>
+      <path d="M120 94c3-6 11-6 14 0-3 5-11 5-14 0z"/>
+      <path d="M120 100v8l-3 2"/>
+      <path d="M114 114c4 2 8 2 12 0"/>
+    </g>
+    <circle cx="112" cy="93" r="2.2" fill="#a855f7" opacity=".8"/>
+    <circle cx="128" cy="93" r="2.2" fill="#a855f7" opacity=".8"/>
+
+    <!-- simple robe -->
+    <g class="el-s">
+      <path fill="url(#elohim-robe)" d="M106 132c-14 8-22 26-26 54-4 26-6 50-4 70h88c2-20 0-44-4-70-4-28-12-46-26-54z"/>
+      <path d="M106 132c-14 8-22 26-26 54-4 26-6 50-4 70h88c2-20 0-44-4-70-4-28-12-46-26-54z"/>
+      <path d="M106 132l14 18 14-18"/>
+      <path d="M84 186c22 8 50 8 72 0"/>
+    </g>
+    <g class="el-t">
+      <path d="M120 152v104M100 190c-2 22-3 44-2 66M140 190c2 22 3 44 2 66"/>
+      <path d="M88 244c22 6 42 6 64 0"/>
+    </g>
+
+    <!-- sleeves and small open hands -->
+    <g class="el-s">
+      <path d="M102 138c-12 12-18 30-20 52"/>
+      <path d="M138 138c12 12 18 30 20 52"/>
+      <path class="el-f" d="M76 190c-4 6-3 12 3 14 5 2 9-1 10-7 1-5-2-9-6-9z"/>
+      <path d="M76 190c-4 6-3 12 3 14 5 2 9-1 10-7 1-5-2-9-6-9z"/>
+      <path class="el-f" d="M164 190c4 6 3 12-3 14-5 2-9-1-10-7-1-5 2-9 6-9z"/>
+      <path d="M164 190c4 6 3 12-3 14-5 2-9-1-10-7-1-5 2-9 6-9z"/>
+    </g>
+  </g>
+</svg>

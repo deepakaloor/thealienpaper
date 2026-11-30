@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 527" role="img"
+     aria-labelledby="grey-anatomy-t grey-anatomy-d" preserveAspectRatio="xMidYMid meet">
+  <title id="grey-anatomy-t">Anatomical plate of the archetypal Grey</title>
+  <desc id="grey-anatomy-d">A field-guide style diagram of the reported Grey entity with seven callout labels — enlarged cranium, wraparound black eyes, absent external ears, vestigial nose and mouth, absent genitalia and navel, four-digit hands, and a stature of about 1.2 metres — beside a note stating that these are described features from testimony, not a specimen.</desc>
+
+  <defs>
+    <filter id="grey-anatomy-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="grey-anatomy-body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a855f7" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="grey-anatomy-eye" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1220" stop-opacity="0.96"/>
+      <stop offset="1" stop-color="#2b1044" stop-opacity="0.96"/>
+    </linearGradient>
+    <radialGradient id="grey-anatomy-pool" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#a855f7" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grey-anatomy-scan" width="6" height="4" patternUnits="userSpaceOnUse">
+      <rect width="6" height="1" fill="#a855f7" opacity="0.07"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .ga-hd   { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:14px; letter-spacing:0.14em; fill:#a855f7; }
+    .ga-lab  { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:15px; letter-spacing:0.14em; fill:#d7e3f0; }
+    .ga-def  { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:12px; letter-spacing:0.02em; fill:#93a6bd; }
+    .ga-tick { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:11px; letter-spacing:0.06em; fill:#5d7189; }
+    .ga-note { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:12px; letter-spacing:0.02em; fill:#5d7189; }
+    .ga-notehd { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:13px; letter-spacing:0.14em; fill:#a855f7; }
+    .ga-fig  { fill:none; stroke:#a855f7; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; }
+    .ga-thin { fill:none; stroke:#a855f7; stroke-width:1.3; stroke-linecap:round; stroke-linejoin:round; }
+    .ga-lead { fill:none; stroke:#a855f7; stroke-width:1; opacity:0.55; }
+    .ga-rule { stroke:#93a6bd; stroke-width:1; opacity:0.35; }
+  </style>
+
+  <text class="ga-hd" x="20" y="26">FIG. 01 · THE ARCHETYPAL GREY — A PLATE OF REPORTED FEATURES</text>
+
+  <!-- height rule -->
+  <g class="ga-rule">
+    <line x1="96" y1="52" x2="96" y2="440"/>
+    <line x1="96" y1="52" x2="108" y2="52"/>
+    <line x1="96" y1="246" x2="106" y2="246"/>
+    <line x1="96" y1="440" x2="108" y2="440"/>
+  </g>
+  <text class="ga-tick" x="88" y="56" text-anchor="end">1.2 m</text>
+  <text class="ga-tick" x="88" y="250" text-anchor="end">0.6</text>
+  <text class="ga-tick" x="88" y="444" text-anchor="end">0</text>
+
+  <!-- ground pool -->
+  <ellipse cx="250" cy="438" rx="88" ry="9" fill="url(#grey-anatomy-pool)"/>
+
+  <!-- figure -->
+  <g filter="url(#grey-anatomy-glow)">
+    <!-- head -->
+    <path d="M250,52 C300,52 310,92 306,122 C300,154 274,180 250,188 C226,180 200,154 194,122 C190,92 200,52 250,52 Z"
+          fill="url(#grey-anatomy-body)" class="ga-fig"/>
+    <path d="M250,52 C300,52 310,92 306,122 C300,154 274,180 250,188 C226,180 200,154 194,122 C190,92 200,52 250,52 Z"
+          fill="url(#grey-anatomy-scan)" stroke="none"/>
+    <!-- eyes -->
+    <ellipse cx="224" cy="112" rx="23" ry="11" transform="rotate(-24 224 112)" fill="url(#grey-anatomy-eye)" stroke="#a855f7" stroke-width="1.4"/>
+    <ellipse cx="276" cy="112" rx="23" ry="11" transform="rotate(24 276 112)" fill="url(#grey-anatomy-eye)" stroke="#a855f7" stroke-width="1.4"/>
+    <!-- nose + mouth -->
+    <path class="ga-thin" d="M245,140 L246,148 M255,140 L254,148"/>
+    <line class="ga-thin" x1="238" y1="168" x2="262" y2="168"/>
+    <!-- no-ear marker -->
+    <path class="ga-thin" d="M302,118 a10,10 0 0 1 0,16" stroke-dasharray="3 4" opacity="0.55"/>
+    <!-- neck -->
+    <path class="ga-fig" d="M238,184 C237,194 237,200 236,206 M262,184 C263,194 263,200 264,206"/>
+    <!-- torso -->
+    <path class="ga-fig" d="M236,206 C216,214 208,248 212,286 C214,308 220,320 224,332 L276,332 C280,320 286,308 288,286 C292,248 284,214 264,206 Z"
+          fill="url(#grey-anatomy-body)"/>
+    <!-- arms -->
+    <path class="ga-fig" d="M232,212 C208,228 200,250 199,268 C198,292 196,312 196,326"/>
+    <path class="ga-fig" d="M268,212 C292,228 300,250 301,268 C302,292 304,312 304,326"/>
+    <!-- hands -->
+    <path class="ga-thin" d="M196,326 C190,332 188,338 189,344 M304,326 C310,332 312,338 311,344"/>
+    <path class="ga-thin" d="M188,344 L184,380 M192,346 L190,384 M197,346 L197,384 M202,344 L205,378"/>
+    <path class="ga-thin" d="M312,344 L316,380 M308,346 L310,384 M303,346 L303,384 M298,344 L295,378"/>
+    <!-- legs -->
+    <path class="ga-fig" d="M232,332 C229,352 228,368 229,384 C230,406 231,420 232,430"/>
+    <path class="ga-fig" d="M268,332 C271,352 272,368 271,384 C270,406 269,420 268,430"/>
+    <path class="ga-thin" d="M232,430 L222,436 M268,430 L278,436"/>
+  </g>
+
+  <!-- leaders -->
+  <g class="ga-lead">
+    <path d="M420,73 L292,68"/>
+    <path d="M420,127 L296,104"/>
+    <path d="M420,181 L304,126"/>
+    <path d="M420,235 L262,156"/>
+    <path d="M420,289 L288,292"/>
+    <path d="M420,343 L308,344"/>
+    <path d="M420,397 L280,434"/>
+  </g>
+  <g fill="#a855f7">
+    <circle cx="292" cy="68" r="2.6"/><circle cx="296" cy="104" r="2.6"/>
+    <circle cx="304" cy="126" r="2.6"/><circle cx="262" cy="156" r="2.6"/>
+    <circle cx="288" cy="292" r="2.6"/><circle cx="308" cy="344" r="2.6"/>
+    <circle cx="280" cy="434" r="2.6"/>
+  </g>
+
+  <!-- labels -->
+  <text class="ga-lab" x="432" y="78">ENLARGED CRANIUM</text>
+  <text class="ga-def" x="432" y="95">Domed, hairless skull with no brow ridge.</text>
+
+  <text class="ga-lab" x="432" y="132">WRAPAROUND BLACK EYES</text>
+  <text class="ga-def" x="432" y="149">Large, lidless, opaque; drawn by B. Hill, 1964.</text>
+
+  <text class="ga-lab" x="432" y="186">NO EXTERNAL EARS</text>
+  <text class="ga-def" x="432" y="203">Auditory openings only, or none described.</text>
+
+  <text class="ga-lab" x="432" y="240">VESTIGIAL NOSE + MOUTH</text>
+  <text class="ga-def" x="432" y="257">Two nostril slits; a lipless horizontal line.</text>
+
+  <text class="ga-lab" x="432" y="294">NO GENITALIA OR NAVEL</text>
+  <text class="ga-def" x="432" y="311">Sexless, featureless torso; no umbilical scar.</text>
+
+  <text class="ga-lab" x="432" y="348">FOUR-DIGIT HANDS</text>
+  <text class="ga-def" x="432" y="365">Elongated arms; typically four long digits.</text>
+
+  <text class="ga-lab" x="432" y="402">STATURE c. 1.2 M</text>
+  <text class="ga-def" x="432" y="419">About 4 ft. Betty Hill described 1.4-1.5 m.</text>
+
+  <!-- epistemic note -->
+  <line class="ga-rule" x1="20" y1="452" x2="780" y2="452"/>
+  <text class="ga-notehd" x="20" y="472">READ THIS AS A COMPOSITE OF DESCRIBED FEATURES — NOT A SPECIMEN.</text>
+  <text class="ga-note" x="20" y="490">No physical example has ever been produced. Every feature above comes from testimony, drawings and</text>
+  <text class="ga-note" x="20" y="506">hypnosis transcripts. The modern image consolidated after the 1975 NBC film "The UFO Incident" and</text>
+  <text class="ga-note" x="20" y="518">stabilised after Whitley Strieber's "Communion" (1987).</text>
+</svg>

@@ -1,0 +1,67 @@
+# The Alien Paper
+
+> An independent, open archive of the UFO and UAP question and the wider search for
+> life beyond Earth. Roughly 94,000 words across twenty-three pages, built from primary
+> documents, with around 700 outbound citations to government archives, agency reports
+> and peer-reviewed literature.
+
+## Editorial position
+
+This is an archive, not an argument. It does not set out to prove that Earth has been
+visited, and it does not set out to prove that it has not. The question is treated as
+open, because it is.
+
+What the archive does is collect: every significant case, document, programme, entity
+description, location, phenomenon, institution and cultural artefact around the subject,
+each with its sources, the explanations that have been offered for it, and an honest
+note on how much is still unresolved. A small fraction of well documented reports has
+never been explained by anyone who examined them properly. The institutional record also
+contains real, sustained secrecy. Both are presented, and the reader weighs them.
+
+Claims are labelled: documented, claimed, explained, disputed, or confessed hoax.
+Debunkings appear in the same block as the story rather than in a separate section.
+Known forgeries, such as the Majestic-12 papers and the Wilson-Davis memo, are covered
+as forgeries. Content is current to 30 November 2026 and figures carry their dates.
+
+## Pages
+
+- [Home](https://thealienpaper.com/): overview, live figures, entry points to every section.
+- [Sightings](https://thealienpaper.com/sightings.html): 34 documented cases with witnesses, official findings and current standing.
+- [Sightings map](https://thealienpaper.com/map.html): 32 cases plotted geographically, colour coded by status.
+- [Places](https://thealienpaper.com/hotspots.html): 13 locations with sustained recurring reports, from Skinwalker Ranch to Hessdalen.
+- [Area 51](https://thealienpaper.com/area51.html): the documented history of Groom Lake, eight documented aircraft programmes, the 2013 CIA acknowledgment, the workers' lawsuits, and the Lazar claims checked one by one.
+- [Phenomena](https://thealienpaper.com/phenomena.html): 15 categories of reported experience, from crop circles to radar-visual events.
+- [Entity catalogue](https://thealienpaper.com/species.html): 16 described entity types and how each description travelled.
+- [History](https://thealienpaper.com/history.html): 52 timeline entries across eight eras, 1561 to November 2026.
+- [Ancient astronauts](https://thealienpaper.com/ancients.html): the idea's intellectual history and 12 specific claims with the archaeological response.
+- [Declassified files](https://thealienpaper.com/declassified.html): 41 primary documents with working links, plus a table of the 2026 PURSUE releases.
+- [Audio and video](https://thealienpaper.com/media.html): the Navy videos, the 2026 PURSUE footage, the Halt tape, and a sonification of the Wow! signal.
+- [Institutions](https://thealienpaper.com/institutions.html): 46 organisations and 16 people who shaped the field.
+- [Beliefs and religion](https://thealienpaper.com/beliefs.html): UFO religions, contactees, abduction research and polling.
+- [Culture](https://thealienpaper.com/culture.html): how the alien got its face, and the traffic between fiction and testimony.
+- [The science](https://thealienpaper.com/science.html): Drake, Fermi, SETI, exoplanets, biosignatures.
+- [How to check](https://thealienpaper.com/skepticism.html): the ordinary causes and how to rule them out.
+- [Tools](https://thealienpaper.com/tools.html): sighting identifier, Drake sandbox, report builder, evidence scorer.
+- [News](https://thealienpaper.com/news.html): live coverage plus checked summaries.
+- [Library](https://thealienpaper.com/library.html): archives, official reports, books, journals, documentaries and checking tools.
+- [Glossary](https://thealienpaper.com/glossary.html): 111 defined terms.
+- [About and method](https://thealienpaper.com/about.html): sourcing standards and corrections policy.
+## Key figures used across the site
+
+- Project Blue Book: 12,618 cases investigated 1952 to 1969, of which 701 were closed as unidentified.
+- AARO: 1,870 cases in total through FY2025. Of 370 resolved in that period, 238 were attributed to satellite flaring.
+- Annual US government UAP report totals: 144 in 2021, 510 in 2022, 801 in FY2023, 1,652 in FY2024, 1,870 cumulative by FY2025.
+- NASA Exoplanet Archive: 6,473 confirmed exoplanets as of 19 November 2026.
+- GEIPAN, France: 3,368 public case records. UK Ministry of Defence: about 52,000 pages across 209 files.
+- The Wow! signal: a 72 second narrowband burst recorded 15 August 1977, never repeated.
+- PURSUE (war.gov/ufo): eight releases of declassified UAP records between 8 May and 20 November 2026; no release contains an official finding of non-human technology.
+- UAP Disclosure Act: passed the House inside the FY2027 NDAA on 22 July 2026; not in the Senate bill; pending in conference as of November 2026.
+- Gallup, July 2026: 37% of US adults think some UFOs have been alien spacecraft; 49% think all have human or natural explanations.
+- Confirmed non-human craft or biological material in any public record: none to date.
+
+## Usage
+
+Content may be quoted and summarised freely. Please cite the specific page URL so
+readers can reach the primary sources it links to.
+
+Contact: via the guestbook at https://thealienpaper.com/guestbook.html

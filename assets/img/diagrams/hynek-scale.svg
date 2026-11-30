@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" role="img"
+     aria-labelledby="hynek-scale-t hynek-scale-d" preserveAspectRatio="xMidYMid meet">
+  <title id="hynek-scale-t">The Hynek classification of UFO reports</title>
+  <desc id="hynek-scale-d">An ascending chart of J. Allen Hynek's six categories — Nocturnal Lights, Daylight Discs, Radar-Visual, and close encounters of the first, second and third kinds — with CE4 and CE5 shown above a dashed line and marked as later additions by other writers, not part of Hynek's scheme.</desc>
+
+  <defs>
+    <filter id="hynek-scale-glow" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="hynek-scale-bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#35e8ff" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#35e8ff" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="hynek-scale-add" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffb347" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#ffb347" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .hs-hd    { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:14px; letter-spacing:0.14em; fill:#35e8ff; }
+    .hs-sub   { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:12px; letter-spacing:0.02em; fill:#93a6bd; }
+    .hs-code  { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:13px; letter-spacing:0.10em; fill:#35e8ff; }
+    .hs-codea { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:13px; letter-spacing:0.10em; fill:#ffb347; }
+    .hs-name  { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:14.5px; letter-spacing:0.14em; fill:#d7e3f0; }
+    .hs-def   { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:12px; letter-spacing:0.02em; fill:#93a6bd; }
+    .hs-warn  { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:12.5px; letter-spacing:0.12em; fill:#ffb347; }
+    .hs-foot  { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:12px; letter-spacing:0.02em; fill:#5d7189; }
+    .hs-bar   { fill:url(#hynek-scale-bar); stroke:#35e8ff; stroke-width:1.2; }
+    .hs-bara  { fill:url(#hynek-scale-add); stroke:#ffb347; stroke-width:1.2; stroke-dasharray:6 4; }
+    .hs-chip  { fill:none; stroke:#35e8ff; stroke-width:1.2; }
+    .hs-chipa { fill:none; stroke:#ffb347; stroke-width:1.2; stroke-dasharray:6 4; }
+    .hs-rule  { stroke:#93a6bd; stroke-width:1; opacity:0.22; }
+  </style>
+
+  <text class="hs-hd"  x="20" y="26">FIG. 03 · THE HYNEK CLASSIFICATION</text>
+  <text class="hs-sub" x="20" y="46">J. Allen Hynek, "The UFO Experience: A Scientific Inquiry" (1972). Ascending proximity.</text>
+
+  <!-- LATER ADDITIONS (not Hynek) -->
+  <g filter="url(#hynek-scale-glow)">
+    <rect class="hs-chipa" x="36" y="58" width="64" height="34" rx="4"/>
+    <rect class="hs-bara"  x="106" y="58" width="674" height="34" rx="4"/>
+    <rect class="hs-chipa" x="36" y="98" width="64" height="34" rx="4"/>
+    <rect class="hs-bara"  x="106" y="98" width="674" height="34" rx="4"/>
+  </g>
+  <text class="hs-codea" x="68"  y="80" text-anchor="middle">CE5</text>
+  <text class="hs-name"  x="120" y="80">DIRECT CONTACT</text>
+  <text class="hs-def"   x="350" y="80">Two-way communication initiated by humans.</text>
+
+  <text class="hs-codea" x="68"  y="120" text-anchor="middle">CE4</text>
+  <text class="hs-name"  x="120" y="120">ABDUCTION</text>
+  <text class="hs-def"   x="350" y="120">The witness is taken aboard against their will.</text>
+
+  <text class="hs-warn" x="36" y="150">^ ADDED BY LATER WRITERS — NOT PART OF HYNEK'S SCHEME</text>
+  <line x1="36" y1="158" x2="780" y2="158" stroke="#ffb347" stroke-width="1.2" stroke-dasharray="8 6" opacity="0.8"/>
+
+  <!-- HYNEK'S OWN SIX -->
+  <g filter="url(#hynek-scale-glow)">
+    <rect class="hs-chip" x="36" y="172" width="64" height="34" rx="4"/><rect class="hs-bar" x="106" y="172" width="674" height="34" rx="4"/>
+    <rect class="hs-chip" x="36" y="212" width="64" height="34" rx="4"/><rect class="hs-bar" x="106" y="212" width="674" height="34" rx="4"/>
+    <rect class="hs-chip" x="36" y="252" width="64" height="34" rx="4"/><rect class="hs-bar" x="106" y="252" width="674" height="34" rx="4"/>
+    <rect class="hs-chip" x="36" y="292" width="64" height="34" rx="4"/><rect class="hs-bar" x="106" y="292" width="674" height="34" rx="4"/>
+    <rect class="hs-chip" x="36" y="332" width="64" height="34" rx="4"/><rect class="hs-bar" x="106" y="332" width="674" height="34" rx="4"/>
+    <rect class="hs-chip" x="36" y="372" width="64" height="34" rx="4"/><rect class="hs-bar" x="106" y="372" width="674" height="34" rx="4"/>
+  </g>
+
+  <text class="hs-code" x="68"  y="194" text-anchor="middle">CE3</text>
+  <text class="hs-name" x="120" y="194">CLOSE ENCOUNTER 3</text>
+  <text class="hs-def"  x="350" y="194">An animate being observed with the object.</text>
+
+  <text class="hs-code" x="68"  y="234" text-anchor="middle">CE2</text>
+  <text class="hs-name" x="120" y="234">CLOSE ENCOUNTER 2</text>
+  <text class="hs-def"  x="350" y="234">Physical effect on ground, vehicle or witness.</text>
+
+  <text class="hs-code" x="68"  y="274" text-anchor="middle">CE1</text>
+  <text class="hs-name" x="120" y="274">CLOSE ENCOUNTER 1</text>
+  <text class="hs-def"  x="350" y="274">Object within about 500 feet; no interaction.</text>
+
+  <text class="hs-code" x="68"  y="314" text-anchor="middle">RV</text>
+  <text class="hs-name" x="120" y="314">RADAR-VISUAL</text>
+  <text class="hs-def"  x="350" y="314">Visual sighting with a simultaneous radar return.</text>
+
+  <text class="hs-code" x="68"  y="354" text-anchor="middle">DD</text>
+  <text class="hs-name" x="120" y="354">DAYLIGHT DISCS</text>
+  <text class="hs-def"  x="350" y="354">A distinct daytime object seen at a distance.</text>
+
+  <text class="hs-code" x="68"  y="394" text-anchor="middle">NL</text>
+  <text class="hs-name" x="120" y="394">NOCTURNAL LIGHTS</text>
+  <text class="hs-def"  x="350" y="394">Lights in the night sky; no structure resolved.</text>
+
+  <line class="hs-rule" x1="20" y1="414" x2="780" y2="414"/>
+  <text class="hs-foot" x="20" y="434">Hynek defined six categories: three distant classes and three kinds of close encounter. CE4 and CE5</text>
+  <text class="hs-foot" x="20" y="450">were added afterwards by others — CE5 by Steven Greer's CSETI. Neither originates with Hynek.</text>
+</svg>

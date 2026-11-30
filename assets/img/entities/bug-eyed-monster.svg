@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 300" role="img" aria-labelledby="bem-t bem-d" preserveAspectRatio="xMidYMid meet">
+  <title id="bem-t">Bug-Eyed Monster</title>
+  <desc id="bem-d">A pulp-magazine invader with a bulbous domed cranium, huge eyes on flexible stalks, a squat barrel body and tentacles instead of arms.</desc>
+  <defs>
+    <linearGradient id="bem-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="bem-pool" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bem-eye" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity=".04"/>
+    </radialGradient>
+    <filter id="bem-glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="bem-scan" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect width="6" height="1" fill="#a855f7" opacity=".06"/>
+    </pattern>
+  </defs>
+  <style>
+    .be-s{fill:none;stroke:#a855f7;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+    .be-m{fill:none;stroke:#a855f7;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round;opacity:.75}
+    .be-t{fill:none;stroke:#a855f7;stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round;opacity:.42}
+    .be-f{fill:url(#bem-fill)}
+    .be-x{fill:url(#bem-scan)}
+  </style>
+
+  <ellipse cx="120" cy="262" rx="80" ry="13" fill="url(#bem-pool)"/>
+
+  <g filter="url(#bem-glow)">
+
+    <!-- tentacles -->
+    <g class="be-s">
+      <path d="M70 150c-28-2-46 14-48 38-2 20 8 34 20 34 9 0 14-7 12-14-3-8-11-6-11 1"/>
+      <path d="M70 182c-22 6-36 24-34 44 1 12 8 18 15 16 6-2 8-9 4-13"/>
+      <path d="M170 150c28-2 46 14 48 38 2 20-8 34-20 34-9 0-14-7-12-14 3-8 11-6 11 1"/>
+      <path d="M170 182c22 6 36 24 34 44-1 12-8 18-15 16-6-2-8-9-4-13"/>
+      <path d="M98 228c-8 16-4 30 10 32 8 1 12-5 10-10"/>
+      <path d="M142 228c8 16 4 30-10 32-8 1-12-5-10-10"/>
+    </g>
+    <g class="be-t">
+      <circle cx="52" cy="164" r="2.6"/><circle cx="40" cy="178" r="2.6"/><circle cx="38" cy="194" r="2.6"/>
+      <circle cx="56" cy="192" r="2.6"/><circle cx="49" cy="208" r="2.6"/>
+      <circle cx="188" cy="164" r="2.6"/><circle cx="200" cy="178" r="2.6"/><circle cx="202" cy="194" r="2.6"/>
+      <circle cx="184" cy="192" r="2.6"/><circle cx="191" cy="208" r="2.6"/>
+      <circle cx="97" cy="242" r="2.4"/><circle cx="143" cy="242" r="2.4"/>
+    </g>
+
+    <!-- squat barrel body -->
+    <g class="be-s">
+      <path class="be-f" d="M70 132c-10 30-10 68 0 96h100c10-28 10-66 0-96z"/>
+      <path class="be-x" d="M70 132c-10 30-10 68 0 96h100c10-28 10-66 0-96z"/>
+      <path d="M70 132c-10 30-10 68 0 96h100c10-28 10-66 0-96z"/>
+      <path d="M64 158h112M64 202h112"/>
+    </g>
+    <g class="be-t">
+      <path d="M96 134c-4 30-4 62 0 92M120 134v92M144 134c4 30 4 62 0 92"/>
+    </g>
+
+    <!-- bulbous domed cranium -->
+    <g class="be-s">
+      <path class="be-f" d="M120 40c-34 0-58 26-58 58 0 14 4 26 10 34h96c6-8 10-20 10-34 0-32-24-58-58-58z"/>
+      <path d="M120 40c-34 0-58 26-58 58 0 14 4 26 10 34h96c6-8 10-20 10-34 0-32-24-58-58-58z"/>
+      <path d="M72 132h96"/>
+    </g>
+    <g class="be-t">
+      <path d="M120 42v66"/>
+      <path d="M96 50c-12 12-16 30-12 46M144 50c12 12 16 30 12 46"/>
+      <path d="M84 96c14-8 30-8 36 0 6-8 22-8 36 0"/>
+    </g>
+
+    <!-- wide mouth with tusks -->
+    <g class="be-m">
+      <path d="M96 116c8 8 40 8 48 0"/>
+      <path d="M104 121l-3 7M136 121l3 7"/>
+    </g>
+
+    <!-- eye stalks -->
+    <g class="be-s">
+      <path d="M90 58C74 40 56 34 44 42M98 66C82 50 62 44 48 50"/>
+      <path d="M150 58c16-18 34-24 46-16M142 66c16-16 36-22 50-16"/>
+    </g>
+    <g class="be-t">
+      <path d="M80 50l-4 8M68 42l-5 8M56 38l-4 8M160 50l4 8M172 42l5 8M184 38l4 8"/>
+    </g>
+
+    <!-- huge eyes -->
+    <g class="be-s">
+      <circle cx="34" cy="46" r="17" fill="url(#bem-eye)"/>
+      <circle cx="34" cy="46" r="17"/>
+      <circle cx="34" cy="46" r="8"/>
+      <circle cx="206" cy="46" r="17" fill="url(#bem-eye)"/>
+      <circle cx="206" cy="46" r="17"/>
+      <circle cx="206" cy="46" r="8"/>
+    </g>
+    <circle cx="34" cy="46" r="3.4" fill="#a855f7"/>
+    <circle cx="206" cy="46" r="3.4" fill="#a855f7"/>
+    <path class="be-t" d="M27 38a10 10 0 0 1 6-4M199 38a10 10 0 0 1 6-4"/>
+  </g>
+</svg>

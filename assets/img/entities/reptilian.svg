@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 300" role="img" aria-labelledby="reptilian-t reptilian-d" preserveAspectRatio="xMidYMid meet">
+  <title id="reptilian-t">The Reptilian</title>
+  <desc id="reptilian-d">Field-guide plate of the Reptilian type: a powerfully built upright bipedal figure with a scaled and plated torso, a heavy ridged brow, vertical slit pupils, clawed digits, digitigrade legs and a muscular tail counterbalancing behind.</desc>
+  <defs>
+    <linearGradient id="reptilian-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="reptilian-pool" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".30"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="reptilian-glow" x="-30%" y="-20%" width="160%" height="140%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="reptilian-scan" width="6" height="4" patternUnits="userSpaceOnUse">
+      <rect width="6" height="1" fill="#a855f7" opacity=".06"/>
+    </pattern>
+  </defs>
+  <style>
+    .rp-l{fill:none;stroke:#a855f7;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+    .rp-t{fill:none;stroke:#a855f7;stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round;opacity:.7}
+    .rp-f{fill:url(#reptilian-fill)}
+    .rp-s{fill:url(#reptilian-scan)}
+    .rp-e{fill:#0b0616;stroke:#a855f7;stroke-width:1.2}
+  </style>
+
+  <ellipse cx="122" cy="266" rx="64" ry="11" fill="url(#reptilian-pool)"/>
+
+  <g filter="url(#reptilian-glow)">
+    <!-- muscular tail, swinging out behind to the right, clear of the legs -->
+    <path class="rp-f" d="M158 172c24 8 40 26 50 50 5 12 7 24 7 34-5-4-9-12-13-22-9-22-24-40-48-46z"/>
+    <path class="rp-l" d="M158 172c24 8 40 26 50 50 5 12 7 24 7 34"/>
+    <path class="rp-l" d="M154 188c24 6 39 24 48 46 4 10 8 18 13 22"/>
+    <path class="rp-t" d="M178 194l4-5M192 210l5-4M202 230l6-3M209 250l6-2"/>
+
+    <!-- head: symmetrical, heavy ridged brow, blunt muzzle -->
+    <path class="rp-f" d="M120 34c14 0 24 8 27 22 2 8 2 16 0 24-2 10-6 18-11 22h-32c-5-4-9-12-11-22-2-8-2-16 0-24 3-14 13-22 27-22z"/>
+    <path class="rp-l" d="M120 34c14 0 24 8 27 22 2 8 2 16 0 24-2 10-6 18-11 22h-32c-5-4-9-12-11-22-2-8-2-16 0-24 3-14 13-22 27-22z"/>
+    <path class="rp-l" d="M95 60c16-7 34-7 50 0"/>
+    <path class="rp-t" d="M105 36l-3-9M120 31v-10M135 36l3-9"/>
+    <!-- eyes with vertical slit pupils -->
+    <ellipse class="rp-e" cx="108" cy="70" rx="8.5" ry="5.5"/>
+    <ellipse class="rp-e" cx="132" cy="70" rx="8.5" ry="5.5"/>
+    <path class="rp-l" d="M108 65.5v9M132 65.5v9" stroke-width="2.4"/>
+    <!-- muzzle: nostrils and wide mouth line -->
+    <path class="rp-t" d="M116 84v4M124 84v4"/>
+    <path class="rp-l" d="M106 96c9 3 19 3 28 0"/>
+    <!-- neck -->
+    <path class="rp-l" d="M108 102c-3 4-8 7-14 9M132 102c3 4 8 7 14 9"/>
+
+    <!-- heavy plated torso -->
+    <path class="rp-f" d="M96 110c10-4 38-4 48 0 15 5 22 15 24 28 2 15-2 30-8 44H80c-6-14-10-29-8-44 2-13 9-23 24-28z"/>
+    <path class="rp-s" d="M96 110c10-4 38-4 48 0 15 5 22 15 24 28 2 15-2 30-8 44H80c-6-14-10-29-8-44 2-13 9-23 24-28z"/>
+    <path class="rp-l" d="M96 110c-15 5-22 15-24 28-2 15 2 30 8 44M144 110c15 5 22 15 24 28 2 15-2 30-8 44"/>
+    <path class="rp-l" d="M80 182h80"/>
+    <path class="rp-t" d="M92 128l28 10 28-10M92 146l28 10 28-10M96 164l24 9 24-9"/>
+
+    <!-- arms with clawed digits -->
+    <path class="rp-l" d="M74 122c-6 14-9 30-10 44 0 6 0 11 1 16M166 122c6 14 9 30 10 44 0 6 0 11-1 16"/>
+    <path class="rp-l" d="M65 182l-4 15M65 182l1 16M65 182l6 14M175 182l4 15M175 182l-1 16M175 182l-6 14"/>
+
+    <!-- digitigrade legs: knee forward, hock back, long toe-standing foot -->
+    <path class="rp-l" d="M104 182l-13 26 13 26-7 22M136 182l13 26-13 26 7 22"/>
+    <path class="rp-t" d="M92 206l9 6M148 206l-9 6M104 234l-7 4M136 234l7 4"/>
+    <path class="rp-l" d="M97 256l-11 4M97 256l-4 7M97 256l6 6M143 256l11 4M143 256l4 7M143 256l-6 6"/>
+  </g>
+</svg>
