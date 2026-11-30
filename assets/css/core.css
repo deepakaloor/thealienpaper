@@ -511,6 +511,8 @@ body.cursor-hot .cursor-dot{background:var(--plasma);box-shadow:0 0 14px var(--p
   color:var(--ink-ghost);text-transform:uppercase;
 }
 .foot-blurb{font-size:.86rem;color:var(--ink-dim);max-width:38ch;margin-top:1rem;line-height:1.7}
+.foot-credit a{color:var(--ink-dim);border-bottom:1px solid rgba(140,170,200,.25);padding-bottom:1px;transition:color .25s,border-color .25s}
+.foot-credit a:hover{color:var(--bio);border-color:var(--bio)}
 
 /* ============================================================
    BEACON — back to top
@@ -573,6 +575,7 @@ body.cursor-hot .cursor-dot{background:var(--plasma);box-shadow:0 0 14px var(--p
 }
 @media (max-width:640px){
   .foot-grid{grid-template-columns:1fr;gap:2rem}
+  .foot-note{flex-direction:column;align-items:flex-start;gap:.7rem}
   .atmos-hud{display:none}
   #beacon{right:14px;bottom:14px;width:42px;height:42px}
 }
