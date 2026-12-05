@@ -108,12 +108,18 @@
     }
 
     if (saved === 'granted') loadGA();
-    else if (saved !== 'denied') banner();
+    else {
+      clearGA();                       /* tidy any _ga cookies left from an earlier yes */
+      if (saved !== 'denied') banner();
+    }
 
     $$('[data-consent-reset]').forEach(function (el) {
       el.addEventListener('click', function (e) {
         e.preventDefault();
         try { localStorage.removeItem(CONSENT_KEY); } catch (err) {}
+        /* stop gtag.js first, or it rewrites its cookies before the reload */
+        window['ga-disable-' + GA_ID] = true;
+        gtag('consent', 'update', { analytics_storage: 'denied' });
         clearGA();
         if (gaOn) { location.reload(); return; }
         banner();
