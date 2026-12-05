@@ -149,16 +149,23 @@
   </url>
   <url>
     <loc>https://thealienpaper.com/about.html</loc>
-    <lastmod>2026-08-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thealienpaper.com/assets/img/og-cover.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://thealienpaper.com/support.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
+    <image:image><image:loc>https://thealienpaper.com/assets/img/og-cover.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://thealienpaper.com/privacy.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
     <image:image><image:loc>https://thealienpaper.com/assets/img/og-cover.png</image:loc></image:image>
   </url>
 </urlset>

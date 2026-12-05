@@ -1281,3 +1281,26 @@ input[type=range]::-moz-range-thumb{
 [data-rise]:not(.is-in){content-visibility:visible}
 
 .plate img,.entity-viz img{content-visibility:auto}
+
+/* ============================================================
+   ANALYTICS CONSENT NOTICE (extras.js)
+   Above the nav (80) and beacon (70), below modals (95), the ask
+   overlay (120) and the boot screen (9999).
+   ============================================================ */
+.consent{
+  position:fixed;left:22px;bottom:22px;z-index:85;
+  width:min(560px,calc(100vw - 44px));
+  display:grid;gap:1rem;
+  padding:1.15rem 1.3rem;
+  background:rgba(5,8,15,.96);
+  border:1px solid var(--edge);
+  box-shadow:0 18px 60px rgba(0,0,0,.55);
+  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+  animation:consent-in .5s var(--ease) both;
+}
+.consent p{margin:0;color:var(--ink-soft);font-size:.9rem;line-height:1.6}
+.consent p b{color:var(--ink);font-weight:600}
+.consent-act{display:flex;flex-wrap:wrap;gap:.7rem}
+@keyframes consent-in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.consent{animation:none}}
+@media (max-width:640px){.consent{left:12px;right:12px;bottom:12px;width:auto;padding:1rem 1.05rem}}

@@ -8,7 +8,7 @@
   'use strict';
 
   /* ---------------------------------------------------------
-     CONFIG — edit these two lines and nothing else.
+     CONFIG: edit these three values and nothing else.
      RavenPix Ko-fi page (connected to PayPal, 30 Nov 2026). Every
      "buy a coffee" link and button on the site reads from this value.
      Never point this at ko-fi.com/ravenpix or ko-fi.com/wayofahon:
@@ -22,6 +22,12 @@
      still works but saves only in the reader's own browser. */
   var GUESTBOOK_ENDPOINT = '';
 
+  /* Google Analytics 4: property thealienpaper.com in the Analytics account
+     "The Alien Paper" (deepakaloor@gmail.com), created 5 Dec 2026.
+     Opt-in only: nothing is requested from Google until the reader
+     presses Accept. Leave empty to switch analytics and the notice off. */
+  var GA_ID = 'G-GV6K0ZLC8P';
+
   /* --------------------------------------------------------- */
 
   var RM = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -32,6 +38,88 @@
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
     });
   };
+
+  /* =========================================================
+     ANALYTICS CONSENT
+     Google Analytics loads only after the reader accepts. The choice
+     is kept in localStorage as tap-consent-v1 ("granted" / "denied").
+     Any element with data-consent-reset clears it and asks again.
+     ========================================================= */
+  var CONSENT_KEY = 'tap-consent-v1';
+  var gaOn = false;
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { window.dataLayer.push(arguments); }
+  function loadGA() {
+    if (gaOn || !GA_ID) return;
+    gaOn = true;
+    gtag('consent', 'update', { analytics_storage: 'granted' });
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', GA_ID);
+  }
+  function track(name, params) { if (gaOn) gtag('event', name, params || {}); }
+  function clearGA() {
+    var host = location.hostname.replace(/^www\./, '');
+    document.cookie.split(';').forEach(function (c) {
+      var n = c.split('=')[0].trim();
+      if (!/^_ga/.test(n)) return;
+      ['', '; domain=' + location.hostname, '; domain=.' + host].forEach(function (d) {
+        document.cookie = n + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + d;
+      });
+    });
+  }
+
+  (function consent() {
+    if (!GA_ID) return;
+    window.gtag = window.gtag || gtag;
+    gtag('consent', 'default', {
+      ad_storage: 'denied', analytics_storage: 'denied',
+      ad_user_data: 'denied', ad_personalization: 'denied'
+    });
+    var saved = null;
+    try { saved = localStorage.getItem(CONSENT_KEY); } catch (e) {}
+
+    function banner() {
+      if ($('.consent')) return;
+      var b = document.createElement('div');
+      b.className = 'consent';
+      b.setAttribute('role', 'region');
+      b.setAttribute('aria-label', 'Cookie choice');
+      b.innerHTML =
+        '<p><b>One question before you read on.</b> May we count visits with Google Analytics? ' +
+        'It tells us which pages people read, nothing more. Nothing is sent to Google and no ' +
+        'cookies are set unless you accept. <a class="link" href="privacy.html">Privacy and cookies</a></p>' +
+        '<div class="consent-act">' +
+        '<button type="button" class="btn btn-sm btn-solid" data-consent="granted">Accept</button>' +
+        '<button type="button" class="btn btn-sm btn-ghost" data-consent="denied">Decline</button>' +
+        '</div>';
+      document.body.appendChild(b);
+      $$('[data-consent]', b).forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var v = btn.getAttribute('data-consent');
+          try { localStorage.setItem(CONSENT_KEY, v); } catch (e) {}
+          if (v === 'granted') loadGA();
+          b.remove();
+        });
+      });
+    }
+
+    if (saved === 'granted') loadGA();
+    else if (saved !== 'denied') banner();
+
+    $$('[data-consent-reset]').forEach(function (el) {
+      el.addEventListener('click', function (e) {
+        e.preventDefault();
+        try { localStorage.removeItem(CONSENT_KEY); } catch (err) {}
+        clearGA();
+        if (gaOn) { location.reload(); return; }
+        banner();
+      });
+    });
+  })();
 
   /* =========================================================
      SUPPORT LINKS
@@ -45,6 +133,9 @@
       a.href = SUPPORT_URL;
       a.target = '_blank';
       a.rel = 'noopener';
+      a.addEventListener('click', function () {
+        track('tip_click', { tier: a.getAttribute('data-support') || 'open', page_path: location.pathname });
+      });
     });
     $$('[data-support-host]').forEach(function (el) {
       try { el.textContent = new URL(SUPPORT_URL).hostname.replace('www.', ''); }
